@@ -15,6 +15,8 @@ python Custom_OCR.py --image report.jpg
 There is also a small app where you upload photos, check the results, fix anything that is wrong and download
 the table.
 
+The project presentation (15 slides) is in [docs/Lab_Report_OCR.pptx](docs/Lab_Report_OCR.pptx). On GitHub, open it and click "View raw" to download it.
+
 ![The fields found on a vitamin report page (a validation photo)](docs/images/example_boxes.jpg)
 
 ## How it works
@@ -209,7 +211,7 @@ model/                                the YOLO model and the fine-tuned Tesserac
 results/                              every result table the notebooks write
 v1/                                   the first version of the reader and its final test, kept unchanged
 tests/                                automatic tests for the code (python -m pytest)
-docs/                                 the labelling guide, the presentation and the README images
+docs/                                 the presentation (Lab_Report_OCR.pptx), the labelling guide and the README images
 ```
 
 ## Limitations and future work
