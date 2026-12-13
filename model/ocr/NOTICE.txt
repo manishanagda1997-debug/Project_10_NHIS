@@ -1,0 +1,2 @@
+lab.traineddata is fine-tuned from the English model of tesseract-ocr/tessdata_best (Apache-2.0),
+with script files from tesseract-ocr/langdata_lstm (Apache-2.0). See 08_ocr_finetune.ipynb.

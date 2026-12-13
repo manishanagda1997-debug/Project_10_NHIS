@@ -1,0 +1,30 @@
+check,result
+images with records,100
+records,2379
+records expected,2379
+record-rule problems,0
+duplicate annotation IDs,0
+overlapping boxes,0
+boxes,2379
+boxes corrected by hand after the move (pilot and batch),1987
+boxes kept as moved,307
+YOLO boxes not matching annotations.csv,0
+base images labelled by hand,3
+pilot images checked,3
+batch images checked,94
+images not checked,0
+stroke flags on moved boxes,25
+  cleared by a box correction,21
+confirmed cuts corrected after the second check,27
+stroke flags on final boxes,5
+"  accepted, with the reason in the review log",5
+  without a decision (confirmed cuts left),0
+ruled-line candidates on final boxes,72
+  not a line (characters),23
+"  corner of a tilted line, accepted after visual review",49
+  corner of a tilted line without a decision,0
+  line separable from the characters,0
+transfer-flagged fields without a decision,0
+review log lines,196
+review log lines missing from the records,0
+images left out of detector training (uncertain box),0

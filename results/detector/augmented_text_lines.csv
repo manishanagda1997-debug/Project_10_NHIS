@@ -1,0 +1,11 @@
+,mosaic alone,mosaic alone,mosaic alone,mosaic alone,mosaic alone,mosaic alone,mosaic alone,full training settings,full training settings,full training settings,full training settings,full training settings,full training settings,full training settings
+,photo_lines,photo_p5,augmented_lines,augmented_p5,ratio,counted,meets_rule,photo_lines,photo_p5,augmented_lines,augmented_p5,ratio,counted,meets_rule
+class_name,,,,,,,,,,,,,,
+patient_info,496,7.3,2851,8.0,1.1,True,True,496,7.3,2444,7.0,0.96,True,True
+report_date,56,6.0,365,7.0,1.17,True,True,56,6.0,278,6.0,1.0,True,True
+test_name,2571,8.35,12127,8.0,0.96,True,True,2571,8.35,9032,7.0,0.84,True,False
+value,466,8.35,2903,9.0,1.08,True,True,466,8.35,2118,7.0,0.84,True,False
+unit,538,8.15,3380,8.0,0.98,True,True,538,8.15,2732,7.0,0.86,True,False
+reference_range,1108,6.26,6796,6.0,0.96,True,True,1108,6.26,5286,5.0,0.8,True,False
+technology,1047,8.15,6494,8.0,0.98,True,True,1047,8.15,4933,7.0,0.86,True,False
+lab_comment,323,9.39,1716,10.0,1.07,True,True,323,9.39,1623,9.0,0.96,True,True

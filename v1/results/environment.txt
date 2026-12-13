@@ -1,0 +1,69 @@
+Environment record
+
+Date (UTC): 2026-12-11 11:27
+Overall status: WARN
+
+System
+  python: 3.13.18
+  platform: Linux-6.6.159+-x86_64-with-glibc2.39
+  cpu: Intel(R) Xeon(R) CPU @ 2.20GHz
+  cpu_cores_logical: 2
+  cpu_cores_physical: 1
+  ram_total_gb: 13.6
+  ram_available_gb: 12.0
+  gpu: None
+  gpu_memory_gb: None
+  cuda: None
+
+Versions
+  torch: 2.14.1+cpu
+  cuda: None
+  numpy: 2.4.6
+  pandas: 2.2.3
+  pillow: 13.0.0
+  opencv: 4.14.0
+  matplotlib: 3.10.0
+  psutil: 5.9.5
+  scipy: 1.16.3
+  ultralytics: 8.4.215
+  pytesseract: 0.3.13
+  imagehash: 4.3.2
+  tesseract_engine: 5.3.4
+
+Random seed: 42
+Git: {'commit': None, 'uncommitted_files': None}
+
+Checks
+  [PASS] Python version: 3.13.18
+  [PASS] Operating system: Linux-6.6.159+-x86_64-with-glibc2.39
+  [PASS] CPU: Intel(R) Xeon(R) CPU @ 2.20GHz, 2 logical cores
+  [PASS] RAM: 12.0 GB available of 13.6 GB
+  [WARN] GPU: No GPU found, so the code falls back to the CPU
+  [PASS] Google Drive: mounted
+  [PASS] Imported code location: /content/drive/MyDrive/project_10/lab-report-ocr/src/paths.py
+  [PASS] Code fingerprints: 20 files in src/
+  [WARN] Git commit: no commit yet, so the code is not tied to a saved version
+  [PASS] Image count: 100 found, 100 expected
+  [PASS] Image readability: 100 of 100 open correctly
+  [PASS] Image dimensions: 939x631: 51, 635x1043: 28, 1068x635: 21
+  [PASS] Page groups: liver: 21, thyroid: 51, vitamin: 28
+  [PASS] Tesseract engine: 5.3.4
+  [PASS] Controlled OCR test: expected 'OCR TEST 123', read 'OCR TEST 123'
+  [PASS] Real report OCR preview: thyrocare_0_1174.jpg: 4 lines read from the results table
+  [PASS] OpenCV controlled test: size, type and black/white areas correct
+  [PASS] OpenCV real report test: size and type correct, dark share 11.5%
+  [PASS] Matplotlib plot: PNG of 7493 bytes
+  [PASS] YOLO yolov3u.yaml: 103.8 million parameters, 6 output tensor(s), all values finite: True, forward pass on cpu in 1.48 s
+  [PASS] YOLO yolov8n.yaml: 3.2 million parameters, 6 output tensor(s), all values finite: True, forward pass on cpu in 0.09 s
+  [PASS] YOLO yolo11n.yaml: 2.6 million parameters, 6 output tensor(s), all values finite: True, forward pass on cpu in 0.11 s
+  [PASS] Seed: python: seed 42, same numbers: True
+  [PASS] Seed: numpy: seed 42, same numbers: True
+  [PASS] Seed: torch_cpu: seed 42, same numbers: True
+  [N/A] Seed: torch_gpu: no GPU
+  [PASS] Writable: results: /content/drive/MyDrive/project_10/lab-report-ocr/results
+  [PASS] Writable: checkpoints: /content/drive/MyDrive/project_10/checkpoints
+  [PASS] Writable: run_outputs: /content/drive/MyDrive/project_10/run_outputs
+  [PASS] Pinned: ultralytics: installed 8.4.215, pinned 8.4.215
+  [PASS] Pinned: pytesseract: installed 0.3.13, pinned 0.3.13
+  [PASS] Pinned: imagehash: installed 4.3.2, pinned 4.3.2
+  [WARN] Library versions: torch: 2.14.1+cu130 -> 2.14.1+cpu; cuda: 13.0 -> None; pillow: 11.3.0 -> 13.0.0

@@ -1,0 +1,30 @@
+{
+ "created_utc": "2026-12-11 06:19",
+ "code_sha256": {
+  "src/pipeline.py": "0a0821839ed666b6df23506f918180a9bc00c25d8b97effe208ab93c6bf3b56d",
+  "src/evaluation.py": "a0ea944ea8c4aef0b08aca3ce2236d1f3555d0d4ea1a089177bec7900d67a7bb",
+  "src/ocr.py": "7b535c8e3cfbcf31617fe66a80921593bd1b80e26bf2b8d16770e964ede61bbe",
+  "src/detector.py": "6a785bab926308962d51e0c0005add880ba80e4cf8420d64e5d582a1daf96ee7",
+  "Custom_OCR.py": "850caed3fd0d49d85413296345b5f4b3824922734d10c1d8a94236992a744d77",
+  "code_cells": "f6992b412d6b1fe2971cc0e4ddc325b620e72a577ad53ee939efd8629b921570"
+ },
+ "inputs_sha256": {
+  "model/detector.pt": "9464f5761f672e1e685c3e5c4064ece78e62d825cf7c90afb0fb0c3ff0d68720",
+  "model/detector_record.json": "e7a4eb5ca324c6cb21f6721b4399236fdbdd62f1cb6281a3070db9413d19ad68",
+  "results/ocr/ocr_settings.json": "e6fce617ee3f86f2c83e2557069d9b76939426da1835efb40903cf5bca294e8a",
+  "data/splits/split_lock.json": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "data/labels/annotations.csv": "df6b0e98184a69b802efae34c385b7402d419a20a7dd2885a92946ee95f9e48f"
+ },
+ "validation": {
+  "photos": 15,
+  "end_to_end_macro_cer": 0.05982719611474445,
+  "fields_exact": 0.6732954545454546,
+  "association_accuracy": 1.0,
+  "recovery": {
+   "complete": 65
+  },
+  "cell_accuracy": 0.6584615384615384,
+  "rows_all_cells_right": 0.09230769230769231,
+  "seconds_per_photo_mean": 8.841192615399981
+ }
+}

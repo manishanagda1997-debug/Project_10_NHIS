@@ -1,0 +1,94 @@
+{
+ "created_utc": "2026-12-12 14:35",
+ "code_sha256": {
+  "src/ocr.py": "7b535c8e3cfbcf31617fe66a80921593bd1b80e26bf2b8d16770e964ede61bbe",
+  "code_cells": "b362a1a54d8836ccabf35edeb9c404191d42533c1b495bc6ababff2f99aeea50"
+ },
+ "inputs_sha256": {
+  "data/splits/split_lock.json": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "data/labels/annotations.csv": "df6b0e98184a69b802efae34c385b7402d419a20a7dd2885a92946ee95f9e48f",
+  "results/detector/validation_predictions.csv": "b5f1f984500561ad03816755d7bce7b27be17095457110fc331adf763aac497c",
+  "results/detector/threshold.json": "f9bcf5aa4d9c2b0d0f1f25fd5da116df022e6bed144e73c8fbe3de4ad400ad37"
+ },
+ "model_sha256": {
+  "apt": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+  "best": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba"
+ },
+ "ocr_settings_sha256": "ff863011fd7861e231a2f955c3610e4afaa6cf338f4477e1a01a8d8e24e7979d",
+ "fields": {
+  "development": 1561,
+  "validation": 352
+ },
+ "macro_cer": {
+  "development_brief": 0.13128280861508207,
+  "development_chosen": 0.05288566774388211,
+  "validation_brief": 0.16106379921652259,
+  "validation_chosen": 0.0603483484475526,
+  "page_held_out_pooled": 0.10727458699866932,
+  "validation_labelled_boxes": 0.0603483484475526,
+  "validation_detector_boxes": 0.05982719611474445
+ },
+ "page_held_out_configurations": {
+  "P1": {
+   "psm": "6",
+   "scale": 4,
+   "blur": true,
+   "threshold": "otsu",
+   "margin": 0,
+   "border": 0,
+   "model": "best",
+   "whitelist_classes": [
+    "value",
+    "unit",
+    "report_date"
+   ],
+   "rules": [
+    "letters_in_numbers",
+    "letters_in_age",
+    "litre"
+   ]
+  },
+  "P2": {
+   "psm": "6",
+   "scale": 4,
+   "blur": false,
+   "threshold": "otsu",
+   "margin": 0,
+   "border": 10,
+   "model": "best",
+   "whitelist_classes": [
+    "value",
+    "unit"
+   ],
+   "rules": [
+    "letters_in_age",
+    "litre"
+   ]
+  },
+  "P3": {
+   "psm": "7",
+   "scale": 4,
+   "blur": false,
+   "threshold": "otsu",
+   "margin": 0,
+   "border": 10,
+   "model": "best",
+   "whitelist_classes": [
+    "value",
+    "unit"
+   ],
+   "rules": [
+    "letters_in_numbers",
+    "letters_in_age",
+    "litre"
+   ]
+  }
+ },
+ "versions": {
+  "tesseract": "5.3.4",
+  "pytesseract": "0.3.13",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ }
+}

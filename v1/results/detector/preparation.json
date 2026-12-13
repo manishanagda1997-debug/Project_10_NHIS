@@ -1,0 +1,123 @@
+{
+ "created_utc": "2026-12-10 10:22",
+ "ultralytics": "8.4.215",
+ "torch": "2.14.1+cu130",
+ "gpu": "Tesla T4",
+ "train_settings": {
+  "imgsz": 1088,
+  "batch": 8,
+  "nbs": 8,
+  "epochs": 150,
+  "patience": 30,
+  "seed": 42,
+  "deterministic": true,
+  "optimizer": "AdamW",
+  "lr0": 0.000833,
+  "momentum": 0.9,
+  "warmup_bias_lr": 0.0,
+  "fliplr": 0.0,
+  "flipud": 0.0,
+  "mosaic": 0.0,
+  "close_mosaic": 0,
+  "degrees": 0.0,
+  "scale": 0.25,
+  "translate": 0.1,
+  "mixup": 0.0,
+  "copy_paste": 0.0,
+  "cache": false,
+  "workers": 2
+ },
+ "mosaic_text_rule_met": true,
+ "smallest_line_ratio_mosaic_alone": 0.9586397058823529,
+ "tracing_check": {
+  "mosaic_alone": [
+   10790,
+   10790
+  ],
+  "training_settings": [
+   7141,
+   7141
+  ]
+ },
+ "clipped_share_by_mosaic_probability": {
+  "mosaic 0.0 (training setting)": {
+   "patient_info": 0.007,
+   "report_date": 0.0,
+   "test_name": 0.22,
+   "value": 0.0,
+   "unit": 0.0,
+   "reference_range": 0.015,
+   "technology": 0.0,
+   "lab_comment": 0.02
+  },
+  "mosaic 0.25": {
+   "patient_info": 0.111,
+   "report_date": 0.029,
+   "test_name": 0.208,
+   "value": 0.024,
+   "unit": 0.039,
+   "reference_range": 0.063,
+   "technology": 0.07,
+   "lab_comment": 0.132
+  },
+  "mosaic 0.5": {
+   "patient_info": 0.218,
+   "report_date": 0.009,
+   "test_name": 0.254,
+   "value": 0.032,
+   "unit": 0.043,
+   "reference_range": 0.102,
+   "technology": 0.077,
+   "lab_comment": 0.245
+  },
+  "mosaic 1.0": {
+   "patient_info": 0.279,
+   "report_date": 0.101,
+   "test_name": 0.317,
+   "value": 0.042,
+   "unit": 0.066,
+   "reference_range": 0.075,
+   "technology": 0.104,
+   "lab_comment": 0.354
+  },
+  "real photos": {
+   "patient_info": 0.0,
+   "report_date": 0.0,
+   "test_name": 0.09,
+   "value": 0.0,
+   "unit": 0.0,
+   "reference_range": 0.028,
+   "technology": 0.0,
+   "lab_comment": 0.0
+  }
+ },
+ "tracing_mismatches": 0,
+ "crop_summary": {
+  "fields_on_canvas": 7156,
+  "whole": 6825,
+  "clipped": 316,
+  "lost": 1,
+  "outside": 14
+ },
+ "preflight_ok": true,
+ "preflight_overrides": {
+  "epochs": 2,
+  "patience": 2,
+  "close_mosaic": 0
+ },
+ "pretrained_sha256": {
+  "yolo26n.pt": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "yolo26s.pt": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "yolo11n.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "yolo11s.pt": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5"
+ },
+ "code_sha256": {
+  "src/detector.py": "6a785bab926308962d51e0c0005add880ba80e4cf8420d64e5d582a1daf96ee7",
+  "notebook_cells": "7179494848dfb98a064218853ce7b8d41c78d5004133b4ffa8b6300a9cb43887"
+ },
+ "inputs_sha256": {
+  "data/splits/split_lock.json": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "data/labels/annotations.csv": "df6b0e98184a69b802efae34c385b7402d419a20a7dd2885a92946ee95f9e48f",
+  "results/detector/dataset_manifest.csv": "ebf6a4528457108fe0886b96612df6e561951afe079827ec041ceebbed7af401"
+ }
+}

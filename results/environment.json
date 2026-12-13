@@ -1,0 +1,236 @@
+{
+  "date_utc": "2026-12-13 05:43",
+  "running_in_colab": true,
+  "system": {
+    "python": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_cores_logical": 2,
+    "cpu_cores_physical": 1,
+    "ram_total_gb": 13.6,
+    "ram_available_gb": 12.0,
+    "gpu": "Tesla T4",
+    "gpu_memory_gb": 15.6,
+    "cuda": "13.0"
+  },
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "pillow": "13.0.0",
+    "opencv": "4.14.0",
+    "matplotlib": "3.10.0",
+    "psutil": "5.9.5",
+    "scipy": "1.16.3",
+    "ultralytics": "8.4.215",
+    "pytesseract": "0.3.13",
+    "imagehash": "4.3.2",
+    "tesseract_engine": "5.3.4"
+  },
+  "random_seed": 42,
+  "git": {
+    "commit": null,
+    "uncommitted_files": null
+  },
+  "code_sha256": {
+    "__init__.py": "900772a3a6617918f6f328ad9f6b95453d98f2fa770f755aa47a664ecdbc99ac",
+    "alignment.py": "71e0846f1783f8e32233100add44d8b1427381ce462d1d89491d9482cc22d47d",
+    "app_helpers.py": "c82df835048d8eec1816dd471b1a7afd9212d3bb30f2ace3a91358f66d539ff1",
+    "config.py": "8c507dc1556209652e675edf206306348183366cec6ad3bbf207003576dbe83f",
+    "detector.py": "11fd2a657df24add2b5d2a7d3a09ee5818c84954bd6f229068a64e402b95fd09",
+    "evaluation.py": "12ba08ed7f628956e34c7d48f88b8a04a937197586706a0731ea280a9b3bdcb7",
+    "final_test.py": "f324feeac7e017c4aae5aadec0dde67a61d0683062c5be65826e34c73e311578",
+    "fingerprints.py": "3c2bdd8ec7c2d0db02ab0f3edd38b9a15fbbe410618427c75b2feb1c2195471a",
+    "known_text.py": "ca6c4620315049ae9dbe14475106275be20c7837c2d9611efebeaa11a504f066",
+    "labels.py": "f48d1c4f5125a38eb6177dacc947941284436536227e11eb38b451b8006f8369",
+    "ocr.py": "7b535c8e3cfbcf31617fe66a80921593bd1b80e26bf2b8d16770e964ede61bbe",
+    "ocr_finetune.py": "cbcfc5aeebc831129eff2e4555bd302e3122a103468dc54cc1ce538ca2bbc570",
+    "paths.py": "2fca9fcfd97c80bd3b07edfd3623d51acf4eadbe39286e62db3f80ffa359919d",
+    "pipeline.py": "f867f3983b946abaa6f283c89ce42cd54beffbc7686ce5078bf8c24678db337a",
+    "quality.py": "43eb375448c830eec2a9d97e3cb45246c44aaf9068a22de5a34d406088d4b353",
+    "run_checks.py": "d3d8f48520d1037e7069f2ce9a7beb9bc63ad853141ad653ff4f9bada4f18333",
+    "splits.py": "422b404730e8db68e874bfaf69ad420bfcf1f4dfe63b7c783c5a4cb6bf3a1c5b",
+    "tesseract_options.py": "b89510b6f35924125a9823bc59db2a22fa0bca89bc94f3448e06fd000b419a65",
+    "transfer.py": "2350378112fe554db1c74bcf8d2c186947461e2c7855e7973b537fc92758e265",
+    "utils.py": "37b6a4d2d5e6196a3fae6db5bf65e6dba8ece4820b4ffa2a35bf9d32f5d3498f"
+  },
+  "checks": [
+    {
+      "check": "Python version",
+      "status": "PASS",
+      "detail": "3.13.18"
+    },
+    {
+      "check": "Operating system",
+      "status": "PASS",
+      "detail": "Linux-6.6.159+-x86_64-with-glibc2.39"
+    },
+    {
+      "check": "CPU",
+      "status": "PASS",
+      "detail": "Intel(R) Xeon(R) CPU @ 2.00GHz, 2 logical cores"
+    },
+    {
+      "check": "RAM",
+      "status": "PASS",
+      "detail": "12.0 GB available of 13.6 GB"
+    },
+    {
+      "check": "GPU",
+      "status": "PASS",
+      "detail": "Tesla T4, 15.6 GB"
+    },
+    {
+      "check": "Google Drive",
+      "status": "PASS",
+      "detail": "mounted"
+    },
+    {
+      "check": "Imported code location",
+      "status": "PASS",
+      "detail": "/content/drive/MyDrive/project_10/lab-report-ocr/src/paths.py"
+    },
+    {
+      "check": "Code fingerprints",
+      "status": "PASS",
+      "detail": "20 files in src/"
+    },
+    {
+      "check": "Git commit",
+      "status": "WARN",
+      "detail": "no commit yet, so the code is not tied to a saved version"
+    },
+    {
+      "check": "Image count",
+      "status": "PASS",
+      "detail": "100 found, 100 expected"
+    },
+    {
+      "check": "Image readability",
+      "status": "PASS",
+      "detail": "100 of 100 open correctly"
+    },
+    {
+      "check": "Image dimensions",
+      "status": "PASS",
+      "detail": "939x631: 51, 635x1043: 28, 1068x635: 21"
+    },
+    {
+      "check": "Page groups",
+      "status": "PASS",
+      "detail": "liver: 21, thyroid: 51, vitamin: 28"
+    },
+    {
+      "check": "Tesseract engine",
+      "status": "PASS",
+      "detail": "5.3.4"
+    },
+    {
+      "check": "Controlled OCR test",
+      "status": "PASS",
+      "detail": "expected 'OCR TEST 123', read 'OCR TEST 123'"
+    },
+    {
+      "check": "Real report OCR preview",
+      "status": "PASS",
+      "detail": "thyrocare_0_1174.jpg: 4 lines read from the results table"
+    },
+    {
+      "check": "OpenCV controlled test",
+      "status": "PASS",
+      "detail": "size, type and black/white areas correct"
+    },
+    {
+      "check": "OpenCV real report test",
+      "status": "PASS",
+      "detail": "size and type correct, dark share 11.5%"
+    },
+    {
+      "check": "Matplotlib plot",
+      "status": "PASS",
+      "detail": "PNG of 7493 bytes"
+    },
+    {
+      "check": "YOLO yolov3u.yaml",
+      "status": "PASS",
+      "detail": "103.8 million parameters, 6 output tensor(s), all values finite: True, forward pass on cuda in 1.43 s"
+    },
+    {
+      "check": "YOLO yolo26n.yaml",
+      "status": "PASS",
+      "detail": "2.6 million parameters, 11 output tensor(s), all values finite: True, forward pass on cuda in 0.10 s"
+    },
+    {
+      "check": "YOLO yolo26s.yaml",
+      "status": "PASS",
+      "detail": "10.0 million parameters, 11 output tensor(s), all values finite: True, forward pass on cuda in 0.03 s"
+    },
+    {
+      "check": "YOLO yolo11n.yaml",
+      "status": "PASS",
+      "detail": "2.6 million parameters, 6 output tensor(s), all values finite: True, forward pass on cuda in 0.01 s"
+    },
+    {
+      "check": "YOLO yolo11s.yaml",
+      "status": "PASS",
+      "detail": "9.5 million parameters, 6 output tensor(s), all values finite: True, forward pass on cuda in 0.01 s"
+    },
+    {
+      "check": "Seed: python",
+      "status": "PASS",
+      "detail": "seed 42, same numbers: True"
+    },
+    {
+      "check": "Seed: numpy",
+      "status": "PASS",
+      "detail": "seed 42, same numbers: True"
+    },
+    {
+      "check": "Seed: torch_cpu",
+      "status": "PASS",
+      "detail": "seed 42, same numbers: True"
+    },
+    {
+      "check": "Seed: torch_gpu",
+      "status": "PASS",
+      "detail": "seed 42, same numbers: True"
+    },
+    {
+      "check": "Writable: results",
+      "status": "PASS",
+      "detail": "/content/drive/MyDrive/project_10/lab-report-ocr/results"
+    },
+    {
+      "check": "Writable: checkpoints",
+      "status": "PASS",
+      "detail": "/content/drive/MyDrive/project_10/checkpoints"
+    },
+    {
+      "check": "Writable: run_outputs",
+      "status": "PASS",
+      "detail": "/content/drive/MyDrive/project_10/run_outputs"
+    },
+    {
+      "check": "Pinned: ultralytics",
+      "status": "PASS",
+      "detail": "installed 8.4.215, pinned 8.4.215"
+    },
+    {
+      "check": "Pinned: pytesseract",
+      "status": "PASS",
+      "detail": "installed 0.3.13, pinned 0.3.13"
+    },
+    {
+      "check": "Pinned: imagehash",
+      "status": "PASS",
+      "detail": "installed 4.3.2, pinned 4.3.2"
+    },
+    {
+      "check": "Library versions",
+      "status": "WARN",
+      "detail": "pillow: 11.3.0 -> 13.0.0"
+    }
+  ],
+  "overall_status": "WARN"
+}

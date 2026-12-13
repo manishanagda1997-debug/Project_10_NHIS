@@ -1,0 +1,9 @@
+﻿class_name,found,loose,missed
+patient_info,20,0,0
+report_date,6,0,0
+test_name,86,0,0
+value,84,0,2
+unit,85,0,1
+reference_range,86,0,0
+technology,85,1,0
+lab_comment,10,0,0

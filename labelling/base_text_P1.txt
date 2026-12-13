@@ -1,0 +1,25 @@
+# Type the text of each field after the | exactly as printed in the image.
+# The lines below show the format with made-up example IDs.
+# Unclear character:      EXAMPLE-T01-value | 7? | uncertain: second digit is faint
+# Field not printed:      EXAMPLE-T02-unit | NOT_PRESENT
+# Several printed lines:  EXAMPLE-T03-reference_range | first line // second line
+# The micro sign to copy: µ
+# Lines that start with # are ignored.
+
+P1-patient_info | ASHIM KR SENGUPTA (25Y/M)
+P1-lab_comment | SUGGESTING THYRONORMALCY
+P1-T01-test_name | TOTAL TRIIODOTHYRONINE (T3)
+P1-T01-technology | C.L.I.A
+P1-T01-value | 76
+P1-T01-unit | ng/dl
+P1-T01-reference_range | 60-200
+P1-T02-test_name | TOTAL THYROXINE (T4)
+P1-T02-technology | C.L.I.A
+P1-T02-value | 5
+P1-T02-unit | µg/dl
+P1-T02-reference_range | 4.5-12
+P1-T03-test_name | THYROID STIMULATING HORMONE (TSH)
+P1-T03-technology | C.L.I.A
+P1-T03-value | 2.14
+P1-T03-unit | µIU/ml
+P1-T03-reference_range | 0.3-5.5

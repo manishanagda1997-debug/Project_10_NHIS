@@ -1,0 +1,50 @@
+# IMAGE line: change CHECK to checked after comparing every box and text of that image with the photo.
+# Field line: annotation_id | text visible in this image | visibility state
+# Visibility states: visible_complete, edge_truncated_readable, edge_truncated_unreadable, outside_image
+# Optional parts after the state:  | uncertain: <unclear character>   | box uncertain: <unclear edge>   | note: <remark>
+# The text starts as the base text; it keeps only the characters fully visible in this image.
+# Another field that needs a change gets its own line in the same format (IDs as in the inspection picture).
+
+IMAGE thyrocare_0_1174 | checked
+# flagged: edge
+thyrocare_0_1174-P1-T01-test_name | OTAL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_1174-P1-T02-test_name | OTAL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_1174-P1-T03-test_name | HYROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_7791 | checked
+# flagged: edge
+thyrocare_0_7791-P2-T01-test_name | LKALINE PHOSPHATASE | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T02-test_name | ILIRUBIN - TOTAL | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T03-test_name | ILIRUBIN -DIRECT | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T04-test_name | ILIRUBIN (INDIRECT) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T05-test_name | AMMA GLUTAMYL TRANSFERASE (GGT) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T06-test_name | SPARTATE AMINOTRANSFERASE (SGOT ) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T07-test_name | LANINE TRANSAMINASE (SGPT) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T08-test_name | ROTEIN - TOTAL | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T09-test_name | LBUMIN - SERUM | edge_truncated_readable
+# flagged: edge
+thyrocare_0_7791-P2-T10-test_name | ERUM ALB/GLOBULIN RATIO | edge_truncated_readable 
+# flagged: edge
+thyrocare_0_7791-P2-T11-test_name | ERUM GLOBULIN | edge_truncated_readable
+
+IMAGE thyrocare_0_5608 | checked
+# flagged: size
+thyrocare_0_5608-P3-report_date | 12 Feb 2020 | visible_complete | note: size flag checked; the box fits the date
+# flagged: edge
+thyrocare_0_5608-P3-T01-test_name | VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5608-P3-T01-reference_range | ENCY : <20 ng/ml // ICIENCY : 20-<30 ng/ml // IENCY : 30-100 ng/ml // TY : >100 ng/ml | edge_truncated_readable 
+# flagged: edge
+thyrocare_0_5608-P3-T02-test_name | IN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5608-P3-T02-reference_range | : 211 - 911 pg/ml | edge_truncated_readable 

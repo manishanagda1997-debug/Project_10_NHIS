@@ -1,0 +1,73 @@
+image,field_id,side,category,line_row,char_row,rows_between,decision,review
+thyrocare_0_123.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,505.0,506.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_1711.jpg,P1-T01-test_name,top,corner_of_tilted_line,434.0,435.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2177.jpg,P1-T01-test_name,top,corner_of_tilted_line,415.0,416.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2300.jpg,P2-T11-unit,bottom,not_a_line,,,,,
+thyrocare_0_2505.jpg,P1-T01-test_name,top,corner_of_tilted_line,421.0,422.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2691.jpg,P1-T01-test_name,top,corner_of_tilted_line,399.0,400.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2691.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,450.0,451.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2838.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_2866.jpg,P1-T01-test_name,top,corner_of_tilted_line,405.0,406.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2866.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,461.0,461.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2885.jpg,P1-T01-test_name,top,corner_of_tilted_line,397.0,397.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_2987.jpg,P3-T01-reference_range,top,not_a_line,,,,,
+thyrocare_0_3414.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_3804.jpg,P1-T01-test_name,top,corner_of_tilted_line,415.0,415.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_3804.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,474.0,475.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_3813.jpg,P2-T11-unit,bottom,not_a_line,,,,,
+thyrocare_0_4046.jpg,P3-T02-technology,bottom,not_a_line,,,,,
+thyrocare_0_447.jpg,P1-T01-test_name,top,corner_of_tilted_line,398.0,399.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_447.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,448.0,448.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_4498.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,505.0,505.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_4618.jpg,P1-T01-test_name,top,corner_of_tilted_line,401.0,402.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_4618.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,452.0,454.0,-3.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_4670.jpg,P1-T01-test_name,top,corner_of_tilted_line,420.0,421.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_4748.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_4748.jpg,P3-T01-reference_range,top,not_a_line,,,,,
+thyrocare_0_511.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,492.0,494.0,-3.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_517.jpg,P1-T01-test_name,top,corner_of_tilted_line,403.0,404.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_517.jpg,P1-T03-technology,bottom,not_a_line,,,,,
+thyrocare_0_5338.jpg,P1-T01-test_name,top,corner_of_tilted_line,413.0,414.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_5338.jpg,P1-T03-technology,bottom,not_a_line,,,,,
+thyrocare_0_5503.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_5608.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_5858.jpg,P2-T11-unit,bottom,not_a_line,,,,,
+thyrocare_0_6185.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_6222.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_640.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,484.0,484.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_6716.jpg,P1-T01-test_name,top,corner_of_tilted_line,402.0,403.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_6723.jpg,P1-T01-test_name,top,corner_of_tilted_line,426.0,427.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_6723.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,494.0,495.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_6743.jpg,P1-T01-test_name,top,corner_of_tilted_line,414.0,415.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_6743.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,475.0,476.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_6884.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,488.0,488.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_7082.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,484.0,484.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_7219.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,483.0,484.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_757.jpg,P1-T01-test_name,top,corner_of_tilted_line,415.0,416.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_757.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,475.0,476.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_757.jpg,P1-T03-technology,bottom,not_a_line,,,,,
+thyrocare_0_7571.jpg,P1-T01-test_name,top,corner_of_tilted_line,420.0,420.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_7601.jpg,P1-T01-test_name,top,corner_of_tilted_line,402.0,402.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_7601.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,454.0,455.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_8214.jpg,P1-T03-technology,bottom,not_a_line,,,,,
+thyrocare_0_8265.jpg,P3-T01-reference_range,top,not_a_line,,,,,
+thyrocare_0_8302.jpg,P2-T11-unit,bottom,not_a_line,,,,,
+thyrocare_0_838.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_8394.jpg,P1-T01-test_name,top,corner_of_tilted_line,409.0,409.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_8748.jpg,P1-T01-test_name,top,corner_of_tilted_line,398.0,399.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_8748.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,449.0,451.0,-3.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_8749.jpg,P1-T01-test_name,top,corner_of_tilted_line,403.0,403.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9076.jpg,P1-T01-test_name,top,corner_of_tilted_line,406.0,407.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9076.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,461.0,462.0,-2.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9108.jpg,P1-T01-test_name,top,corner_of_tilted_line,400.0,401.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_912.jpg,P1-T01-test_name,top,corner_of_tilted_line,402.0,403.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_912.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,455.0,455.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_912.jpg,P1-T03-technology,bottom,not_a_line,,,,,
+thyrocare_0_9445.jpg,P3-T01-technology,bottom,not_a_line,,,,,
+thyrocare_0_9445.jpg,P3-T01-reference_range,top,not_a_line,,,,,
+thyrocare_0_9447.jpg,P1-T01-test_name,top,corner_of_tilted_line,431.0,432.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9575.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,474.0,474.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9691.jpg,P1-T01-test_name,top,corner_of_tilted_line,426.0,427.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9691.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,494.0,494.0,-1.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9833.jpg,P1-T01-test_name,top,corner_of_tilted_line,395.0,396.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review
+thyrocare_0_9833.jpg,P1-T03-test_name,bottom,corner_of_tilted_line,445.0,444.0,0.0,Accepted after visual review: no upright box holds every character and leaves the line out (rule 6),accepted after visual review

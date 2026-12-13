@@ -1,0 +1,7 @@
+reading,fields,exactly_right,share
+check,12,2,0.16666666666666666
+corrected to known text,2,2,1.0
+corrected using its test row,8,8,1.0
+cut at photo edge,26,21,0.8076923076923077
+read (no known list),78,78,1.0
+read exactly,226,226,1.0

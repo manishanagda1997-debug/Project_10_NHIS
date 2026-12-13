@@ -1,0 +1,9 @@
+# Libraries installed on top of Google Colab, pinned to exact versions.
+# Colab already provides Python, PyTorch (with CUDA), NumPy, pandas, Pillow,
+# OpenCV, matplotlib, SciPy and psutil. They are not reinstalled, because replacing
+# PyTorch can break the GPU setup. Their versions are recorded in
+# results/environment_baseline.json and checked on every run.
+# The Tesseract OCR engine is a separate program: apt-get install tesseract-ocr
+ultralytics==8.4.215
+pytesseract==0.3.13
+imagehash==4.3.2

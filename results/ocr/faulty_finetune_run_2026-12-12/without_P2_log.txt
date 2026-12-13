@@ -1,0 +1,634 @@
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1001-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T01-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T01-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1174-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_123-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_123-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_123-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_123-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_123-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_123-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1433-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1711-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_1915-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2177-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2177-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2177-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2177-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2177-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2177-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2691-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T01-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T01-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2866-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_2885-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3414-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_36-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3804-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3804-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3804-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3804-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3804-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_3804-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4468-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4468-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4468-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4468-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_447-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4523-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4618-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4748-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_4790-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5074-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_517-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_532-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T01-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T01-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5338-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5503-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T02-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T02-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5879-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-T02-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-T02-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_5928-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6185-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6214-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6222-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_640-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6698-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6723-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6723-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6723-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6723-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6723-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6723-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6743-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T03-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T03-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_6884-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7075-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7082-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7082-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7082-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7082-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T01-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T01-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7219-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T02-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T02-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7571-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7601-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7601-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7601-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7601-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7601-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_7601-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8214-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8231-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T02-technology.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8265-P3-T02-technology --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8310-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_838-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8394-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T01-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T01-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-report_date.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8491-P3-report_date --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8748-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8748-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8748-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8748-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T03-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T03-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T03-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T03-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_8749-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T01-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T01-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T01-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T01-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T02-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T02-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T03-test_name.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T03-test_name --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T03-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9108-P1-T03-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_912-P1-T01-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_912-P1-T01-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_912-P1-T02-value.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_912-P1-T02-value --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_912-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_912-P1-patient_info --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-T02-reference_range.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-T02-reference_range --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-T02-unit.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-T02-unit --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-lab_comment.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-lab_comment --psm 13 lstm.train
+
+$ tesseract /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-patient_info.png /content/drive/MyDrive/project_10/run_outputs/ocr_lines/without_P2/thyrocare_0_9691-P1-patient_info --psm 13 lstm.train
+
+$ combine_tessdata -u /content/drive/MyDrive/project_10/checkpoints/tessdata_best/eng.traineddata /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.
+Extracting tessdata components from /content/drive/MyDrive/project_10/checkpoints/tessdata_best/eng.traineddata
+Wrote /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm
+Wrote /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-punc-dawg
+Wrote /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-word-dawg
+Wrote /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-number-dawg
+Wrote /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-unicharset
+Wrote /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-recoder
+Wrote /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.version
+Version:4.00.00alpha:eng:synth20170629:[1,36,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx512O1c1]
+17:lstm:size=11689099, offset=192
+18:lstm-punc-dawg:size=4322, offset=11689291
+19:lstm-word-dawg:size=3694794, offset=11693613
+20:lstm-number-dawg:size=4738, offset=15388407
+21:lstm-unicharset:size=6360, offset=15393145
+22:lstm-recoder:size=1012, offset=15399505
+23:version:size=80, offset=15400517
+
+$ dawg2wordlist /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-unicharset /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-word-dawg /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.words.txt
+Loading word list from /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-word-dawg
+Reading squished dawg
+Word list loaded.
+
+$ dawg2wordlist /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-unicharset /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-punc-dawg /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.puncs.txt
+Loading word list from /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-punc-dawg
+Reading squished dawg
+Word list loaded.
+
+$ dawg2wordlist /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-unicharset /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-number-dawg /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.numbers.txt
+Loading word list from /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-number-dawg
+Reading squished dawg
+Word list loaded.
+
+$ unicharset_extractor --output_unicharset /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/added.unicharset --norm_mode 2 /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/added_characters.txt
+Extracting unicharset from plain text file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/added_characters.txt
+Other case Μ of µ is not in unicharset
+Wrote unicharset file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/added.unicharset
+
+$ merge_unicharsets /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-unicharset /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/added.unicharset /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.unicharset
+Loaded unicharset of size 112 from file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm-unicharset
+Loaded unicharset of size 4 from file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/added.unicharset
+Wrote unicharset file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.unicharset.
+
+$ combine_lang_model --input_unicharset /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.unicharset --script_dir /content/drive/MyDrive/project_10/checkpoints/tesseract_langdata --output_dir /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter --lang lab --words /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.words.txt --puncs /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.puncs.txt --numbers /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.numbers.txt
+Loaded unicharset of size 113 from file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab.unicharset
+Setting unichar properties
+Other case É of é is not in unicharset
+Other case Μ of µ is not in unicharset
+Setting script properties
+Warning: properties incomplete for index 47 = ~
+Config file is optional, continuing...
+Failed to read data from: /content/drive/MyDrive/project_10/checkpoints/tesseract_langdata/lab/lab.config
+Null char=2
+Reducing Trie to SquishedDawg
+Reducing Trie to SquishedDawg
+Reducing Trie to SquishedDawg
+Created /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab/lab.traineddata
+$ lstmtraining --continue_from /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm --traineddata /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab/lab.traineddata --old_traineddata /content/drive/MyDrive/project_10/checkpoints/tessdata_best/eng.traineddata --model_output /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab --train_listfile /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2_list.train --max_iterations -2 --target_error_rate -1 --debug_interval 0
+Loaded file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm, unpacking...
+Warning: LSTMTrainer deserialized an LSTMRecognizer!
+Code range changed from 111 to 112!
+Num (Extended) outputs,weights in Series:
+  1,36,0,1:1, 0
+Num (Extended) outputs,weights in Series:
+  C3,3:9, 0
+  Ft16:16, 160
+Total weights = 160
+  [C3,3Ft16]:16, 160
+  Mp3,3:16, 0
+  TxyLfys64:64, 20736
+  Lfx96:96, 61824
+  RxLrx96:96, 74112
+  Lfx512:512, 1247232
+  Fc112:112, 57456
+Total weights = 1461520
+Previous null char=110 mapped to 111
+Continuing from /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/start/eng.lstm
+2 Percent improvement time=38, best error was 100 @ 0
+At iteration 38/100/100, mean rms=0.987%, delta=2.872%, BCER train=9.651%, BWER train=18.633%, skip ratio=0.000%, New best BCER = 9.651 Transitioned to stage 1 wrote best model:/content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab_9.651_38_100.checkpoint wrote checkpoint.
+2 Percent improvement time=17, best error was 9.651 @ 38
+At iteration 55/200/200, mean rms=0.763%, delta=1.758%, BCER train=6.266%, BWER train=13.442%, skip ratio=0.000%, New best BCER = 6.266 wrote best model:/content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab_6.266_55_200.checkpoint wrote checkpoint.
+2 Percent improvement time=39, best error was 9.651 @ 38
+At iteration 77/300/300, mean rms=0.720%, delta=1.548%, BCER train=5.973%, BWER train=14.294%, skip ratio=0.000%, New best BCER = 5.973 wrote best model:/content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab_5.973_77_300.checkpoint wrote checkpoint.
+2 Percent improvement time=53, best error was 9.651 @ 38
+At iteration 91/400/400, mean rms=0.647%, delta=1.298%, BCER train=5.106%, BWER train=12.783%, skip ratio=0.000%, New best BCER = 5.106 wrote best model:/content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab_5.106_91_400.checkpoint wrote checkpoint.
+2 Percent improvement time=64, best error was 9.651 @ 38
+At iteration 102/500/500, mean rms=0.593%, delta=1.125%, BCER train=4.583%, BWER train=11.677%, skip ratio=0.000%, New best BCER = 4.583 wrote best model:/content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab_4.583_102_500.checkpoint wrote checkpoint.
+2 Percent improvement time=71, best error was 9.651 @ 38
+At iteration 109/540/540, mean rms=0.587%, delta=1.090%, BCER train=4.561%, BWER train=11.815%, skip ratio=0.000%, New best BCER = 4.561 wrote checkpoint.
+Finished! Selected model with minimal training error rate (BCER) = 4.561
+
+$ lstmtraining --stop_training --continue_from /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab_checkpoint --traineddata /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/starter/lab/lab.traineddata --model_output /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/passes_2/lab.traineddata
+Loaded file /content/drive/MyDrive/project_10/checkpoints/ocr_finetune/without_P2/checkpoints/lab_checkpoint, unpacking...
+

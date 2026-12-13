@@ -1,0 +1,19 @@
+{
+ "attempts": [
+  {
+   "checked_utc": "2026-12-12 08:19:48",
+   "result": "matches the locked split",
+   "differences": [],
+   "input_files_with_other_hashes": [],
+   "notebook_cells_sha256": "7d244b79b35e5a494eca42420ddda4189de4911ade76094035f445c7846ffed7",
+   "locked_manifest_notebook_cells_sha256": "69f7890b2c495eb1f6cfa88b45b5cb4fe8430f7131745a92be8afeab395827e3",
+   "src/splits.py": "422b404730e8db68e874bfaf69ad420bfcf1f4dfe63b7c783c5a4cb6bf3a1c5b",
+   "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+   }
+  }
+ ],
+ "note": "Each run of 03_splits.ipynb after the split was locked rebuilds the split and compares it with the locked files. The locked manifest keeps the fingerprint of the notebook that created the split."
+}

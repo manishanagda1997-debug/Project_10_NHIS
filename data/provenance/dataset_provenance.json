@@ -1,0 +1,1042 @@
+{
+  "created_utc": "2026-12-12 08:00",
+  "manifest_version": 1,
+  "source": "Dataset folder shared by the project mentor",
+  "image_count": 100,
+  "files": [
+    {
+      "image": "thyrocare_0_1001.jpg",
+      "sha256": "e9889ecd237da7f421c78d4805f29e5f922b858c957eb618bd2c62a00d5d28c5",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_1174.jpg",
+      "sha256": "044b11d6948f4153d1e61d39453e066f1644e81ccc296495081d784765526cad",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_122.jpg",
+      "sha256": "ddaa3970d7350947e77571de55655b577d05fe600714317e7fb303b4413bbcff",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_123.jpg",
+      "sha256": "1070385e44e0486e50447bd69b3306b431d78ff539b17ac6bca6a810b053e4ac",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_1248.jpg",
+      "sha256": "e09f27bb6239b7d3d75971cff44c1c396fdda372bdd7f9e75876e3fa7efa26b8",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_1374.jpg",
+      "sha256": "953524cb5cbb61882cdc6ccf37e78423a027d81f2e012d1f5d9840544222fda1",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_1433.jpg",
+      "sha256": "d38b4b8c3bd0df23d76e614a23ec93b4c827cc16e60f06c3b697fbe4a047a527",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_1711.jpg",
+      "sha256": "01618f47264fe9b962f6da1b167c2fa885377757869163553972e37db1720679",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_1861.jpg",
+      "sha256": "313a0ecf2a1db5532413a121afed1935d8d9707a9943a5641ed23ba4260f2b7d",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_1915.jpg",
+      "sha256": "4282888bfbb3530c8db9e6b8c3cc331027e9ef1d901928f9238159b08661bded",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_2177.jpg",
+      "sha256": "6516f266bd979016300e9e3346b8a62333a4243536472dc05a728088100ee866",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_2300.jpg",
+      "sha256": "1a2df4fcdb6d57f48a12f761d66b67eeaf9d270204031c1a850184de70b7086b",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_2505.jpg",
+      "sha256": "4e9bca9d25fc9b07563336fda5392eb5a24a07aacaf45057d46c7b509a71d80e",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_2649.jpg",
+      "sha256": "4791ad419d9d2b743ed62d311b40c40b02fe3b45ec54eba5d2e4ba9d66922595",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_2691.jpg",
+      "sha256": "2dc0619e42b80536af2d78932ac8ce09eaa6f97c50e1810c548167bb7130030d",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_2737.jpg",
+      "sha256": "45f847be4547253b69d200af090e18c2b6dd318b2bd864ae70f8a90b9baf3a1d",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_2838.jpg",
+      "sha256": "4db8f26ce1f667dec39c3e86ea5681ac5449e3c87559a09b6fb1808b7b3f8fc0",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_2841.jpg",
+      "sha256": "ee2baaf22f5c5df259eb43c1036a61dd5a4f51e5e6505d215e548f68ea5a9743",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_2866.jpg",
+      "sha256": "0446abc5f0c7d22f600c0cd5e830a67f0b4c423714ae74bacfa684cf5aac200a",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_2885.jpg",
+      "sha256": "9cf6ec5ad70022b60c90902b54b43b83c3fe900a0d5745c449ef66737b49e3a0",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_2987.jpg",
+      "sha256": "c00c18a0df2627954b7b4039a107b7bdfe7f9fdcccdbe36b99ea6293bfcdea8f",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_3333.jpg",
+      "sha256": "d2cb213298faa54728c64ee86541c00bb44a59c5a2e9a5d3a8e4f1b41feeae96",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_3414.jpg",
+      "sha256": "67a432bab21a0c817344f0ff0c9a1b00425afdc0f51492be34130e209428e0fd",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_3439.jpg",
+      "sha256": "38efe5d908c658611343ec2670fc7978509b4530e576e627d8b6b968a241eaed",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_3558.jpg",
+      "sha256": "4116387ed104254af2d515229fa17233f9b2e65fc7ae3f40a3900611f58a5391",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_36.jpg",
+      "sha256": "c68df659d7e1f5d28c10ec97be005fb530ab0bc0dbeb43a91856803a5a6361b0",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_3753.jpg",
+      "sha256": "8b99352cf1b236a106960eb3c199ce088910a4d99a5a66c446acefe473c5b4de",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_3804.jpg",
+      "sha256": "c3b98e8d80804500a94d5323e113a77f0282f0fcce48c707a78333a8c8ddff96",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_3813.jpg",
+      "sha256": "c6c786b8e34d7a1d9b637e84508835355d01a90409122deaefa0d8fde783c83a",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_4046.jpg",
+      "sha256": "26bfe18b07ea179723f81c9663d7181ae6e9145b9dd2d40686dc62738651dc87",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_421.jpg",
+      "sha256": "774af208fef796a4a51ae3ca544c625158764de42552e4d8955fa4732fe2fbb8",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_4385.jpg",
+      "sha256": "21c363de9b4391445ab5896c35cdbb982b4837adb40a559b0b3064e9a519ff5b",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_4468.jpg",
+      "sha256": "7f66992a96855a7ef586868cb27389fa1203b1deb5a5c80277f08192b3f43a3a",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_447.jpg",
+      "sha256": "94acc3ef781b4b5f3ea5f45717fc771b11841cbee2b629c87248b4d06c923bc0",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_4498.jpg",
+      "sha256": "7d63c627810afc1326648af0bd4867ceff5563910e1dcfc5f804cae4cfa38327",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_4523.jpg",
+      "sha256": "8c22bbd8b5756775a6f379801ab582a49d0e54d46b7070c5e8115a52fabd55cd",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_4557.jpg",
+      "sha256": "f954e0d83216b061c7bb1745ca3cbad0b32a9fe8303faf60bcfcec1381403107",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_4618.jpg",
+      "sha256": "14a3ffcd54e23d71ab0a7dc0171b337a6485573b83cc16c59c24135722366d48",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_4670.jpg",
+      "sha256": "bacc1d1981fc72cbfaf81267aa15a0dc88eb3c65c18ddffc02cec62a97b514ff",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_4683.jpg",
+      "sha256": "0fdffee56b6eedb6bdea359184e4554258d26395486e1f030a9eb4269274735c",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_4748.jpg",
+      "sha256": "2e00d82a26f0fc88c081916e88f075d6d8725a81a1fa6d6df2af83181cee0dbb",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_4790.jpg",
+      "sha256": "efd6c498677a6e5abb2664d2b30447c7e3123d509f504d3acea45d1b571f4b20",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_4979.jpg",
+      "sha256": "ea1c966612a78c2eb32af31e6e9736fe3d8819d2dd9038cdf17e0328b8b86ab7",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_5074.jpg",
+      "sha256": "67e90cc3e84b5eb7f6ef33e588af102a308ad4f237557fe24acad87de4dec7e1",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_511.jpg",
+      "sha256": "2e8c598322dfc3d1dc409713f9f1ffa9dad8b983ccd6497e73088666bd0810be",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_517.jpg",
+      "sha256": "f30e4492be6bb0f728c2e068fc35e0e190f9c962b96ad6d9d9937e89086dd5ce",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_532.jpg",
+      "sha256": "96ea4f5deafdae8271132f62332673856a61cf0d154172981080b67940c1ca40",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_5338.jpg",
+      "sha256": "e10f9ea6750bbb36e34b99adc10844641a029f3b244c88f403d50dd3b0a214d5",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_5357.jpg",
+      "sha256": "c396166592c47f83c5119fef486c12255f92f4fbf51ec3758b299ed1c22847f3",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_5503.jpg",
+      "sha256": "1711f5519ec747eda6f30ede75fdce65692817fe897b6b5144a581be8b489241",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_5608.jpg",
+      "sha256": "ae09409046735a1aae1014ecdf6730782a2eff447dd253814237ce428377f27d",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_5640.jpg",
+      "sha256": "05f1eaea9bbec1c21c8e80cb1eceb8dc0d19318bf8849e18f6e7d4dd70609e96",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_5816.jpg",
+      "sha256": "f2425b81fce4ff7c10f10a963cdf6662b3790333b0a62ed00845f062273a76d7",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_5858.jpg",
+      "sha256": "df644a5a4186c4f001afe698c691f8f9bb29eba236333ddb48bc544a0603b39e",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_5879.jpg",
+      "sha256": "6105e0d861f3525c5b46e383ff8e2f704127ec9b8777e1ec2f60206c6d29f908",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_5896.jpg",
+      "sha256": "cb772f6696b94194e9dbd6b064430e59b9d288e02b3c4b9f42c989aa163c5b35",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_5928.jpg",
+      "sha256": "6eb0a5fed7bf1ce14ec5b01794d2393ab37e7519a37606eb90e921eab63e8ee1",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_6185.jpg",
+      "sha256": "2ceb0635a5588ce9e0c8a1921d0461b490e742f067d3a67ced1067bb407548b2",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_6214.jpg",
+      "sha256": "983aab33e79878770f3ec4b5a0af6dfeef657a3c2bed086bb88dfe8e61876fc4",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_6222.jpg",
+      "sha256": "936f939315418437f8196451e0792cb350ee8b9edc7305798e5420fe6bbe5139",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_640.jpg",
+      "sha256": "318c0dfd78d4163e0a242c65dfb63661bd16e96e51df6aaeff743353c95cc8af",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_657.jpg",
+      "sha256": "35cfaa3a4b49334c52cb1de23c56f76f9898450291f0a93bcbd7d6f73f83368b",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_6698.jpg",
+      "sha256": "f7e7838da9b59e79c0c42f219a7eb6bc0865e63b38b9395b893fef91346b8977",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_6716.jpg",
+      "sha256": "26792f68920c825315a4b94b32323c089eb2c4510e96566051c39274cd0ac686",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_6723.jpg",
+      "sha256": "5857d8c62d1d7b6f6cadcbfd100552579168f5c2995b6a4031235ff4e1750696",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_6743.jpg",
+      "sha256": "26cadde6f8a8289a6ee71ca62ee6e37799fb74f898c34dc5c35eb0713867fa8c",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_6884.jpg",
+      "sha256": "1a07b21599a34af669fe9a92927c9d01b3da75d415f8971178895a2796dd3149",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_7075.jpg",
+      "sha256": "a64632c45229b20125fd1121fca54e66ee6e59c756deda9007249de59383fd3c",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_7082.jpg",
+      "sha256": "5fe9f60abfbcefa544c533b0226e2289b7ade22f514d1dd8549139fadbb0ed66",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_7083.jpg",
+      "sha256": "74ce463e0509866367ef7d4842ad9d2ca5bab706aad1e530ba05e8fd3ddbb8db",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_7109.jpg",
+      "sha256": "f81f9ae79674571e8b4843cedc56225adf147865e11e8e1549c04930ef82bb70",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_7219.jpg",
+      "sha256": "4842734ad699447c822ebd71905544ffca23c5440fa9412bac64e666c001c3bf",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_757.jpg",
+      "sha256": "9ef7ba8d5f3af3809e0547771fb3de2df5a6935e7fe3a92539eb710e26a2eb56",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_7571.jpg",
+      "sha256": "a7b9190053946ace427a1cd6d1174d7e999da7ed7e07d1bcb92d368bf8fd004e",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_7601.jpg",
+      "sha256": "113d6d84b1cadb0736f592e511b1af3c79fc4891ee6c8db98da385523573c7ff",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_7635.jpg",
+      "sha256": "b8597c454658cbe8c77aae3400829b5b291abc0b11601b84f1594b1a7ea168a3",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_7758.jpg",
+      "sha256": "9bbf584f49202c4d1236f3a79251890fe98c59619babe3b785389007406e8397",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_7791.jpg",
+      "sha256": "7b48d16f116d270f2287d26e6682e00ac16f2f34a26cce90ebab362308d3544e",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_7805.jpg",
+      "sha256": "a0473844c74058ecf52de3cb83024900c82b52cd1bbbf6d67a90387761ef18d9",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_8214.jpg",
+      "sha256": "4acecc2e8eb2628d302a1914f8bf7d647f9427e6f14a13690ffab51e4a379a43",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_8231.jpg",
+      "sha256": "3c862aa404c5a6ce8bfac9f9abd7db56175b0b8ede49768ba9ddea828cedb35b",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_8251.jpg",
+      "sha256": "90cfd438592dae1fdfcfe9de00e20440fce60866a3e0801659934a894c2b2ee8",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_8265.jpg",
+      "sha256": "9ece60ffe3aada386f967ea26fbb0a689532c370bee675ff6f028820b25f95bf",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_8302.jpg",
+      "sha256": "f70c6123eec3f854b0134369870c2ce75d370ac1b5fb316964de9e8ebfb05ecc",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_8310.jpg",
+      "sha256": "7e97973081311b9d3dcafcf8d49299f5381bc5caaf0d08d9045ef9b8fe03d08b",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_838.jpg",
+      "sha256": "2d8e5c46c6cc294fade3857fa11839092d4fc9d15ec65f0acaceb16c46fb54df",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_8394.jpg",
+      "sha256": "87d8ba77814bab61fa7efb6e6a63f4a76c1d2de222a0c3467f3392c05427e1e4",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_8491.jpg",
+      "sha256": "2323dbc6477588d03374f9c2404525d6ade12259e3a65fd0d6b15e5a30d3e86a",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_8748.jpg",
+      "sha256": "9eb8413ba4d0048c78f54153e5a62a7e2f70775a20cf07bd9f6a1ea653cf78e0",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_8749.jpg",
+      "sha256": "edd20a28f1a5048ca56ddb2a86ecb90a82caf39582a0efb9fc74dbf7f1ac08ed",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_9047.jpg",
+      "sha256": "93d11595190f75f330639696c788a596582730553e977bb022294b1f461bab56",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_9076.jpg",
+      "sha256": "7d756732afc31b00fe122918ccd39340806b456e151685eb08c6ecd3566c594c",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_9108.jpg",
+      "sha256": "c6f747cd53d01ce9fc83c2e8968f5f1fa4357c4211161f3c17f5078c1f73ab4b",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_912.jpg",
+      "sha256": "b0b0c05ceabde47740daab44d1bdc0c4aa6f93cb5ca2865eafac15d9ccddde36",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_9207.jpg",
+      "sha256": "b53618b44048bc0165cb079b19844038501160808d895b56d2c219f121d70df3",
+      "width": 1068,
+      "height": 635
+    },
+    {
+      "image": "thyrocare_0_9445.jpg",
+      "sha256": "cf3e6058991e9ee24d2e063f6f617cc1ada099c2a81e9e07231e1623f480bc34",
+      "width": 635,
+      "height": 1043
+    },
+    {
+      "image": "thyrocare_0_9447.jpg",
+      "sha256": "e78f67665e8ed94750cfd6e70213673ffb25d08855e1f7078b24ec1c7e5797ad",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_9575.jpg",
+      "sha256": "6c6bf819167961a7119c159cb9e95e43a7305630f88e4fce8e71e226fc9eeee2",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_9691.jpg",
+      "sha256": "3061586d8193bbccf19d64f9e9bf101a57f83f281d7fac90583305e42175742a",
+      "width": 939,
+      "height": 631
+    },
+    {
+      "image": "thyrocare_0_9833.jpg",
+      "sha256": "5319e4772ed4e54c334d731329034ffd095d98127bbca7da3c67ba1f22cb8dd9",
+      "width": 939,
+      "height": 631
+    }
+  ],
+  "reports": {
+    "R1": "thyroid page; patient line prints age 25, sex M",
+    "R2": "liver and vitamin pages; patient line prints age 58, sex M on both pages"
+  },
+  "pages": {
+    "P1": {
+      "page_type": "thyroid",
+      "report_id": "R1",
+      "images": 51
+    },
+    "P2": {
+      "page_type": "liver",
+      "report_id": "R2",
+      "images": 21
+    },
+    "P3": {
+      "page_type": "vitamin",
+      "report_id": "R2",
+      "images": 28
+    }
+  },
+  "group_definitions": {
+    "dependency_group": "all images of one source page; same-page images share a common low-frequency appearance that reacts to light, but the measurements do not establish the photo lineage of individual pairs, so every image of a page is treated as possibly sharing an original photo",
+    "report_note": "P2 and P3 belong to the same report R2 and share the patient details",
+    "validity": {
+      "min_inlier_ratio": 0.2,
+      "max_reproj_error": 3.0,
+      "min_overlap_coefficient": 0.3
+    }
+  },
+  "dependency_groups": {
+    "P1": 51,
+    "P2": 21,
+    "P3": 28
+  },
+  "low_frequency_evidence": [
+    {
+      "comparison": "same page: liver",
+      "pairs": 210,
+      "lowest": 0.9992,
+      "median": 1.0,
+      "highest": 1.0
+    },
+    {
+      "comparison": "same page: thyroid",
+      "pairs": 1270,
+      "lowest": 0.9972,
+      "median": 0.9999,
+      "highest": 1.0
+    },
+    {
+      "comparison": "same page: vitamin",
+      "pairs": 378,
+      "lowest": 0.9997,
+      "median": 0.9999,
+      "highest": 1.0
+    },
+    {
+      "comparison": "different pages",
+      "pairs": 115,
+      "lowest": 0.4698,
+      "median": 0.5865,
+      "highest": 0.8252
+    }
+  ],
+  "light_sensitivity_check": [
+    {
+      "change": "corners 10%",
+      "page": "liver",
+      "min": 0.9946,
+      "max": 0.9966
+    },
+    {
+      "change": "corners 10%",
+      "page": "thyroid",
+      "min": 0.9839,
+      "max": 0.9903
+    },
+    {
+      "change": "corners 10%",
+      "page": "vitamin",
+      "min": 0.9884,
+      "max": 0.9914
+    },
+    {
+      "change": "ramp 10%",
+      "page": "liver",
+      "min": 0.8692,
+      "max": 0.9111
+    },
+    {
+      "change": "ramp 10%",
+      "page": "thyroid",
+      "min": 0.7764,
+      "max": 0.8221
+    },
+    {
+      "change": "ramp 10%",
+      "page": "vitamin",
+      "min": 0.8792,
+      "max": 0.9037
+    },
+    {
+      "change": "ramp 20%",
+      "page": "liver",
+      "min": 0.6192,
+      "max": 0.7101
+    },
+    {
+      "change": "ramp 20%",
+      "page": "thyroid",
+      "min": 0.5034,
+      "max": 0.5661
+    },
+    {
+      "change": "ramp 20%",
+      "page": "vitamin",
+      "min": 0.7511,
+      "max": 0.7885
+    },
+    {
+      "change": "ramp 5%",
+      "page": "liver",
+      "min": 0.9654,
+      "max": 0.9772
+    },
+    {
+      "change": "ramp 5%",
+      "page": "thyroid",
+      "min": 0.9292,
+      "max": 0.9474
+    },
+    {
+      "change": "ramp 5%",
+      "page": "vitamin",
+      "min": 0.956,
+      "max": 0.9665
+    }
+  ],
+  "manual_reviews": [
+    {
+      "image_a": "thyrocare_0_2691.jpg",
+      "image_b": "thyrocare_0_511.jpg",
+      "relation": "lineage",
+      "decision": "unresolved",
+      "reason": "Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+    },
+    {
+      "image_a": "thyrocare_0_2691.jpg",
+      "image_b": "thyrocare_0_9447.jpg",
+      "relation": "lineage",
+      "decision": "unresolved",
+      "reason": "Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+    },
+    {
+      "image_a": "thyrocare_0_511.jpg",
+      "image_b": "thyrocare_0_9833.jpg",
+      "relation": "lineage",
+      "decision": "unresolved",
+      "reason": "Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+    },
+    {
+      "image_a": "thyrocare_0_912.jpg",
+      "image_b": "thyrocare_0_9447.jpg",
+      "relation": "lineage",
+      "decision": "unresolved",
+      "reason": "Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+    },
+    {
+      "image_a": "thyrocare_0_9447.jpg",
+      "image_b": "thyrocare_0_9833.jpg",
+      "relation": "lineage",
+      "decision": "unresolved",
+      "reason": "Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+    }
+  ],
+  "review_states_of_failed_pairs": {
+    "match": 0,
+    "non_match": 0,
+    "unresolved": 5,
+    "pending": 0
+  },
+  "alignment_evidence": [
+    {
+      "page": "liver",
+      "pairs": 210,
+      "spearman_detail_vs_reproj": -0.8036,
+      "detail_min": 0.3056,
+      "detail_median": 0.8987,
+      "largest_gap_in_detail": 0.1179,
+      "gap_position": 0.4444
+    },
+    {
+      "page": "thyroid",
+      "pairs": 1275,
+      "spearman_detail_vs_reproj": -0.786,
+      "detail_min": 0.0899,
+      "detail_median": 0.8815,
+      "largest_gap_in_detail": 0.0396,
+      "gap_position": 0.0899
+    },
+    {
+      "page": "vitamin",
+      "pairs": 378,
+      "spearman_detail_vs_reproj": -0.8013,
+      "detail_min": 0.1862,
+      "detail_median": 0.8382,
+      "largest_gap_in_detail": 0.117,
+      "gap_position": 0.1862
+    }
+  ],
+  "base_images": [
+    {
+      "page": "liver",
+      "base_image": "thyrocare_0_7635.jpg",
+      "candidates": 5,
+      "coverage_of_union": 0.954,
+      "aligned_blur_score": 401.8,
+      "content_scale": 0.941
+    },
+    {
+      "page": "thyroid",
+      "base_image": "thyrocare_0_5074.jpg",
+      "candidates": 11,
+      "coverage_of_union": 0.94,
+      "aligned_blur_score": 145.9,
+      "content_scale": 0.783
+    },
+    {
+      "page": "vitamin",
+      "base_image": "thyrocare_0_532.jpg",
+      "candidates": 7,
+      "coverage_of_union": 0.952,
+      "aligned_blur_score": 429.7,
+      "content_scale": 0.953
+    }
+  ],
+  "base_image_checks": [
+    {
+      "base_image": "thyrocare_0_5074.jpg",
+      "page": "thyroid",
+      "field": "patient name",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_5074.jpg",
+      "page": "thyroid",
+      "field": "patient age",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_5074.jpg",
+      "page": "thyroid",
+      "field": "patient sex",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_5074.jpg",
+      "page": "thyroid",
+      "field": "test names",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_5074.jpg",
+      "page": "thyroid",
+      "field": "values",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_5074.jpg",
+      "page": "thyroid",
+      "field": "units",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_5074.jpg",
+      "page": "thyroid",
+      "field": "reference ranges",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_7635.jpg",
+      "page": "liver",
+      "field": "patient name",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_7635.jpg",
+      "page": "liver",
+      "field": "patient age",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_7635.jpg",
+      "page": "liver",
+      "field": "patient sex",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_7635.jpg",
+      "page": "liver",
+      "field": "test names",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_7635.jpg",
+      "page": "liver",
+      "field": "values",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_7635.jpg",
+      "page": "liver",
+      "field": "units",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_7635.jpg",
+      "page": "liver",
+      "field": "reference ranges",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "patient name",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "patient age",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "patient sex",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "test names",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "values",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "units",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "reference ranges",
+      "fully_visible": "yes",
+      "note": ""
+    },
+    {
+      "base_image": "thyrocare_0_532.jpg",
+      "page": "vitamin",
+      "field": "report date",
+      "fully_visible": "yes",
+      "note": ""
+    }
+  ],
+  "excluded_from_calculations": [],
+  "code_sha256": {
+    "requirements.txt": "3ff3034240b622d90275eb09f09c9fedd171abacf4ab39713a489424b9c7f1a1",
+    "src/__init__.py": "900772a3a6617918f6f328ad9f6b95453d98f2fa770f755aa47a664ecdbc99ac",
+    "src/alignment.py": "71e0846f1783f8e32233100add44d8b1427381ce462d1d89491d9482cc22d47d",
+    "src/app_helpers.py": "c82df835048d8eec1816dd471b1a7afd9212d3bb30f2ace3a91358f66d539ff1",
+    "src/config.py": "8c507dc1556209652e675edf206306348183366cec6ad3bbf207003576dbe83f",
+    "src/detector.py": "11fd2a657df24add2b5d2a7d3a09ee5818c84954bd6f229068a64e402b95fd09",
+    "src/evaluation.py": "12ba08ed7f628956e34c7d48f88b8a04a937197586706a0731ea280a9b3bdcb7",
+    "src/final_test.py": "f324feeac7e017c4aae5aadec0dde67a61d0683062c5be65826e34c73e311578",
+    "src/fingerprints.py": "3c2bdd8ec7c2d0db02ab0f3edd38b9a15fbbe410618427c75b2feb1c2195471a",
+    "src/known_text.py": "ca6c4620315049ae9dbe14475106275be20c7837c2d9611efebeaa11a504f066",
+    "src/labels.py": "f48d1c4f5125a38eb6177dacc947941284436536227e11eb38b451b8006f8369",
+    "src/ocr.py": "7b535c8e3cfbcf31617fe66a80921593bd1b80e26bf2b8d16770e964ede61bbe",
+    "src/ocr_finetune.py": "da6aea8ac2e6f01c6c013b4c713ab97a5397d0a70c614b0e94cec05e275c64c6",
+    "src/paths.py": "2fca9fcfd97c80bd3b07edfd3623d51acf4eadbe39286e62db3f80ffa359919d",
+    "src/pipeline.py": "f867f3983b946abaa6f283c89ce42cd54beffbc7686ce5078bf8c24678db337a",
+    "src/quality.py": "43eb375448c830eec2a9d97e3cb45246c44aaf9068a22de5a34d406088d4b353",
+    "src/run_checks.py": "d3d8f48520d1037e7069f2ce9a7beb9bc63ad853141ad653ff4f9bada4f18333",
+    "src/splits.py": "422b404730e8db68e874bfaf69ad420bfcf1f4dfe63b7c783c5a4cb6bf3a1c5b",
+    "src/tesseract_options.py": "b89510b6f35924125a9823bc59db2a22fa0bca89bc94f3448e06fd000b419a65",
+    "src/transfer.py": "2350378112fe554db1c74bcf8d2c186947461e2c7855e7973b537fc92758e265",
+    "src/utils.py": "37b6a4d2d5e6196a3fae6db5bf65e6dba8ece4820b4ffa2a35bf9d32f5d3498f",
+    "tests/test_alignment.py": "d522ee64d9436a8cd5095b92c8971c200d16380168324fc9810db3ef54e72853",
+    "tests/test_app_helpers.py": "cb03ca1faf7bcadb232b7ffb31dc4b02920301126f47df58a928c747852b47b8",
+    "tests/test_detector.py": "e6ed04df374a982a99186b71819773a0a103b17c5aa939ccbcba69fbd03149d2",
+    "tests/test_evaluation.py": "529f86dd736ec7997e7987203d6b3121aab0fcd7885ed105f44a1df9369f99aa",
+    "tests/test_final_test.py": "14f2822a4d15d66b70bf6ea3835113874677b7706935fa370df358b73f59033d",
+    "tests/test_fingerprints.py": "60b236b3ffc2727eeb7817a6daa93096191d7b6b2c699e7dd77a21fed07b1403",
+    "tests/test_known_text.py": "23959a169a79a0e230e804ab8ade77b74843595caea02872b48b7e26329f0d04",
+    "tests/test_labels.py": "dfc7e988addba0d144690c4aa6372a897f1512f4de033e5d2604e1155ee0a237",
+    "tests/test_ocr.py": "637036e6413b9ee35190f64367946a3ae5f94600295039c395111f861c6ab81a",
+    "tests/test_ocr_finetune.py": "582e76ed772f901a4db5ebf4853ee666b7dcd55469f4ae56c3fa592256d4b0bd",
+    "tests/test_pipeline.py": "320c05935cc8a5686ba05a6c78d7ca38867ea95910ea2b2a276226ce6b8bf100",
+    "tests/test_run_checks.py": "82d1a75636d7c6f6cb8939ed227b17dfca9c441bced543a1521e6590acbbb044",
+    "tests/test_splits.py": "eafdba993331fa4104b44469614d710d3ebf507571b8ba4efa254e6cdb31e49a",
+    "tests/test_tesseract_options.py": "43c96098e366765a6816b379e9a0b592eb5c665c073506be978b4fe99817776f",
+    "tests/test_transfer.py": "24cdedcf0d502a32740c72cb54d984e6fe1a9a9c638b0fba5a1e17bde8d8a308",
+    "tests/test_utils.py": "6e65324fcf559a11c9eca654986341dea585598cd49794defe836918e2237180"
+  },
+  "notebook_source_sha256": "42799ac52610e19977b02cdc1da43d80c75d784f145b35689c7a6b9816b35188"
+}

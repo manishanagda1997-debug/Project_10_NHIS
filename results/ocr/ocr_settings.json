@@ -1,0 +1,83 @@
+{
+ "created_utc": "2026-12-12 19:32",
+ "settings": {
+  "psm": "6",
+  "scale": 4,
+  "blur": false,
+  "threshold": "otsu",
+  "margin": 0,
+  "border": 10,
+  "model": "final",
+  "whitelist_classes": [
+   "value",
+   "unit"
+  ],
+  "rules": []
+ },
+ "whitelists": {
+  "value": "0123456789.,<>",
+  "unit": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789µ/%^.()-"
+ },
+ "cleanup_rules": [],
+ "confidence_cutoff": 82.0,
+ "model": {
+  "name": "final",
+  "file": "model/ocr/lab.traineddata",
+  "sha256": "b9e71fe83979f4ab9ff42707213a0767c63ec1175db0374465e8a41c701f8f44",
+  "source": "fine-tuned in 08_ocr_finetune.ipynb from tessdata_best English (8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba), 10 passes"
+ },
+ "reading_key": "5eefe1cd2f2f29c78f67a5ab137ce2011742c22ee5ad59755477bb85dcb40986",
+ "stock_configuration": {
+  "created_utc": "2026-12-12 14:35",
+  "settings": {
+   "psm": "6",
+   "scale": 4,
+   "blur": false,
+   "threshold": "otsu",
+   "margin": 0,
+   "border": 10,
+   "model": "best",
+   "whitelist_classes": [
+    "value",
+    "unit"
+   ],
+   "rules": [
+    "letters_in_numbers",
+    "letters_in_age",
+    "litre"
+   ]
+  },
+  "whitelists": {
+   "value": "0123456789.,<>",
+   "unit": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789µ/%^.()-"
+  },
+  "cleanup_rules": [
+   "letters_in_numbers",
+   "letters_in_age",
+   "litre"
+  ],
+  "confidence_cutoff": 73.0,
+  "model": {
+   "name": "best",
+   "file": "eng.traineddata",
+   "sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+   "source": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/eng.traineddata (Apache-2.0)"
+  },
+  "reading_key": "b6657257420c3042e6d0ad8e1cc37a30badc46f9ed2a917cdd1e12253d2e3df6",
+  "margin_chosen_on_validation_detector_boxes": false,
+  "versions": {
+   "tesseract": "5.3.4",
+   "pytesseract": "0.3.13",
+   "opencv": "4.14.0",
+   "numpy": "2.4.6",
+   "pandas": "2.2.3"
+  }
+ },
+ "versions": {
+  "tesseract": "5.3.4",
+  "pytesseract": "0.3.13",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ }
+}

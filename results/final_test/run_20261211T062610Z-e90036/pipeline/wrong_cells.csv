@@ -1,0 +1,159 @@
+﻿image,test_row_id,column,truth,outcome,predicted_cell,raw_text,text,ocr_confidence,flagged
+thyrocare_0_1374.jpg,P2-T04,unit,mg/dl,found,maq/dl,maq/di,maq/dl,65.0,True
+thyrocare_0_1374.jpg,P2-T05,test_name,GAMMA GLUTAMYL TRANSFERASE (GGT),found,GAMMA GLUTAMYL TRANSFERASE (GG),GAMMA GLUTAMYL TRANSFERASE (GG),GAMMA GLUTAMYL TRANSFERASE (GG),0.0,True
+thyrocare_0_1374.jpg,P2-T05,unit,U/l,found,u/l,u/i,u/l,26.0,True
+thyrocare_0_1374.jpg,P2-T05,reference_range,< 55,found,< SS,< SS,< SS,58.0,True
+thyrocare_0_1374.jpg,P2-T06,unit,U/l,found,u/l,u/I,u/l,6.0,True
+thyrocare_0_1374.jpg,P2-T08,unit,gm/dl,found,gm/d,gm/d,gm/d,0.0,True
+thyrocare_0_1374.jpg,P2-T10,reference_range,0.9 - 2,found,09-2,09-2,09-2,92.0,False
+thyrocare_0_2505.jpg,P1-T01,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,39.0,True
+thyrocare_0_2505.jpg,P1-T02,unit,µg/dl,found,ug/dl,ug/dl,ug/dl,40.0,True
+thyrocare_0_2505.jpg,P1-T02,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,60.0,True
+thyrocare_0_2505.jpg,P1-T03,unit,µIU/ml,found,plu/md,plu/md,plu/md,0.0,True
+thyrocare_0_2505.jpg,P1-T03,technology,C.L.I.A,found,C.L.IA,C.L.IA,C.L.IA,56.0,True
+thyrocare_0_2649.jpg,P2-T02,unit,mg/dl,found,mq/dl,mq/dl,mq/dl,20.0,True
+thyrocare_0_2649.jpg,P2-T03,reference_range,< 0.3,found,< 0.3%,< 0.3%,< 0.3%,23.0,True
+thyrocare_0_2649.jpg,P2-T04,unit,mg/dl,found,mq/d,mq/d,mq/d,0.0,True
+thyrocare_0_2649.jpg,P2-T05,test_name,GAMMA GLUTAMYL TRANSFERASE (GGT),found,AMMA GLUTAMYL TRANSFERASE (GGI),AMMA GLUTAMYL TRANSFERASE (GGI),AMMA GLUTAMYL TRANSFERASE (GGI),2.0,True
+thyrocare_0_2649.jpg,P2-T05,unit,U/l,found,ui,ui,ui,5.0,True
+thyrocare_0_2649.jpg,P2-T06,unit,U/l,found,u/l,u/i,u/l,25.0,True
+thyrocare_0_2649.jpg,P2-T10,reference_range,0.9 - 2,found,09-2,09-2,09-2,94.0,False
+thyrocare_0_2649.jpg,P2-T11,unit,gm/dL,found,qm/dL,qm/dL,qm/dL,67.0,True
+thyrocare_0_2987.jpg,P3-T01,test_name,25-OH VITAMIN D (TOTAL),found,25-ON VITAMIN D (TOTAL),25-ON VITAMIN D (TOTAL),25-ON VITAMIN D (TOTAL),34.0,True
+thyrocare_0_2987.jpg,P3-T01,reference_range,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : >100 ng/ml",found,OEFIOBNCY : <20 ng/ml INSUFFICIENCY : 20-<30 ng/ml SUFFICIENCY : 30-100 ng/ml TOXITY : >100 ng/mi,"OEFIOBNCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXITY : >100 ng/mi",OEFIOBNCY : <20 ng/ml INSUFFICIENCY : 20-<30 ng/ml SUFFICIENCY : 30-100 ng/ml TOXITY : >100 ng/mi,6.0,True
+thyrocare_0_2987.jpg,P3-T01,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,58.0,True
+thyrocare_0_2987.jpg,P3-T02,reference_range,Normal : 211 - 911 pg/ml,found,Normal © 231 - 914 po/mi,Normal © 231 - 914 po/mi,Normal © 231 - 914 po/mi,16.0,True
+thyrocare_0_2987.jpg,P3-T02,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,53.0,True
+thyrocare_0_3333.jpg,P1-T01,test_name,TRIIODOTHYRONINE (T3),found,L TRIIODOTHYRONINE (T3),L TRIIODOTHYRONINE (T3),L TRIIODOTHYRONINE (T3),50.0,True
+thyrocare_0_3333.jpg,P1-T01,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,57.0,True
+thyrocare_0_3333.jpg,P1-T02,unit,µg/dl,found,vg/dl,vg/dl,vg/dl,29.0,True
+thyrocare_0_3333.jpg,P1-T02,technology,C.L.I.A,found,C.LL1A,C.LL1A,C.LL1A,63.0,True
+thyrocare_0_3333.jpg,P1-T03,test_name,OID STIMULATING HORMONE (TSH),found,ID STIMULATING HORMONE (TSH),ID STIMULATING HORMONE (TSH),ID STIMULATING HORMONE (TSH),11.0,True
+thyrocare_0_3333.jpg,P1-T03,unit,µIU/ml,found,plu/ml,plu/mi,plu/ml,66.0,True
+thyrocare_0_3753.jpg,P3-T01,value,21,missed,,,,,
+thyrocare_0_3753.jpg,P3-T01,reference_range,"NCY : <20 ng/ml
+CIENCY : 20-<30 ng/ml
+ENCY : 30-100 ng/ml
+Y : >100 ng/ml",found,NCY : <20 ngsmit CIPNCY : 20-<30 ng/ml ENCY : 30-100 ng/ml ry ; »100 nasmi,"NCY : <20 ngsmit
+CIPNCY : 20-<30 ng/ml
+ENCY : 30-100 ng/ml
+ry ; »100 nasmi",NCY : <20 ngsmit CIPNCY : 20-<30 ng/ml ENCY : 30-100 ng/ml ry ; »100 nasmi,0.0,True
+thyrocare_0_3753.jpg,P3-T01,technology,C.L.I.A,found,C.L.IA,C.L.IA,C.L.IA,87.0,False
+thyrocare_0_3753.jpg,P3-T02,test_name,IN B-12,found,IIN B-12,IIN B-12,IIN B-12,60.0,True
+thyrocare_0_3753.jpg,P3-T02,value,551,found,33,33,33,0.0,True
+thyrocare_0_3753.jpg,P3-T02,reference_range,: 211 - 911 pg/ml,found,: 211-91) pg/mi,: 211-91) pg/mi,: 211-91) pg/mi,31.0,True
+thyrocare_0_3753.jpg,P3-T02,technology,C.L.I.A,found,C.L.1LA,C.L.1LA,C.L.1LA,26.0,True
+thyrocare_0_3813.jpg,P2-T04,unit,mg/dl,found,mq/d,mq/d,mq/d,0.0,True
+thyrocare_0_3813.jpg,P2-T05,test_name,GAMMA GLUTAMYL TRANSFERASE (GGT),found,GAMMA GLUTAMYL TRANSFERASE (GG),GAMMA GLUTAMYL TRANSFERASE (GG),GAMMA GLUTAMYL TRANSFERASE (GG),0.0,True
+thyrocare_0_3813.jpg,P2-T10,reference_range,0.9 - 2,found,09-2,09-2,09-2,94.0,False
+thyrocare_0_4385.jpg,P1-T01,test_name,AL TRIIODOTHYRONINE (T3),found,‘AL TRIIODOTHYRONINE (73),‘AL TRIIODOTHYRONINE (73),‘AL TRIIODOTHYRONINE (73),50.0,True
+thyrocare_0_4385.jpg,P1-T02,test_name,TAL THYROXINE (T4),found,AL THYROXINE (74),AL THYROXINE (74),AL THYROXINE (74),71.0,True
+thyrocare_0_4385.jpg,P1-T02,value,5,found,,,,-1.0,True
+thyrocare_0_4385.jpg,P1-T02,unit,µg/dl,found,puq/dl,puq/dl,puq/dl,4.0,True
+thyrocare_0_4385.jpg,P1-T02,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,7.0,True
+thyrocare_0_4385.jpg,P1-T03,unit,µIU/ml,found,plu/ml,plu/ml,plu/ml,9.0,True
+thyrocare_0_4385.jpg,P1-T03,technology,C.L.I.A,found,C.L.L.A,C.L.L.A,C.L.L.A,45.0,True
+thyrocare_0_4498.jpg,P1-T01,test_name,TAL TRIIODOTHYRONINE (T3),found,"""TAL TRIIODOTHYRONINE (T3)","""TAL TRIIODOTHYRONINE (T3)","""TAL TRIIODOTHYRONINE (T3)",40.0,True
+thyrocare_0_4498.jpg,P1-T01,technology,C.L.I.A,found,C.L.IA,C.L.IA,C.L.IA,37.0,True
+thyrocare_0_4498.jpg,P1-T02,unit,µg/dl,found,ug/dl,ug/dl,ug/dl,18.0,True
+thyrocare_0_4498.jpg,P1-T02,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,27.0,True
+thyrocare_0_4498.jpg,P1-T03,test_name,YROID STIMULATING HORMONE (TSH),found,IYROID STIMULATING HORMONE (TSH),IYROID STIMULATING HORMONE (TSH),IYROID STIMULATING HORMONE (TSH),76.0,False
+thyrocare_0_4498.jpg,P1-T03,unit,µIU/ml,found,pIU/md,pIU/md,pIU/md,2.0,True
+thyrocare_0_4498.jpg,P1-T03,technology,C.L.I.A,found,C.L.LILA,C.L.LILA,C.L.LILA,38.0,True
+thyrocare_0_4557.jpg,P3-T01,reference_range,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : >100 ng/ml",found,DEFICIENCY : <20 n/m INSUFFICIENCY : 20-<30 ng/mi SUFFIGQENCY : 30-100 ng/mi roxxiary : > 100 ng/mi,"DEFICIENCY : <20 n/m
+INSUFFICIENCY : 20-<30 ng/mi
+SUFFIGQENCY : 30-100 ng/mi
+roxxiary : > 100 ng/mi",DEFICIENCY : <20 n/m INSUFFICIENCY : 20-<30 ng/mi SUFFIGQENCY : 30-100 ng/mi roxxiary : > 100 ng/mi,0.0,True
+thyrocare_0_4557.jpg,P3-T01,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,80.0,False
+thyrocare_0_4557.jpg,P3-T02,test_name,VITAMIN B-12,found,VITAMIN 8-12,VITAMIN 8-12,VITAMIN 8-12,91.0,False
+thyrocare_0_4557.jpg,P3-T02,unit,pg/ml,found,pg/mt,pg/mt,pg/mt,31.0,True
+thyrocare_0_4557.jpg,P3-T02,reference_range,Normal : 211 - 911 pg/ml,found,Normal © 218 - 911 pg/ml,Normal © 218 - 911 pg/ml,Normal © 218 - 911 pg/ml,18.0,True
+thyrocare_0_4557.jpg,P3-T02,technology,C.L.I.A,found,C.LLA,C.LLA,C.LLA,62.0,True
+thyrocare_0_5608.jpg,P3-T01,test_name,VITAMIN D (TOTAL),found,| VETAMIN D (TOTAL),| VETAMIN D (TOTAL),| VETAMIN D (TOTAL),82.0,False
+thyrocare_0_5608.jpg,P3-T01,value,21,missed,,,,,
+thyrocare_0_5608.jpg,P3-T01,unit,ng/ml,missed,,,,,
+thyrocare_0_5608.jpg,P3-T01,reference_range,"ENCY : <20 ng/ml
+ICIENCY : 20-<30 ng/ml
+IENCY : 30-100 ng/ml
+TY : >100 ng/ml",found,ENCY 1 <20 ng/mi ACIEMCY ©: 20-<30 ng/ml JENCY : 30-100 num IY : »100 n/m,"ENCY 1 <20 ng/mi
+ACIEMCY ©: 20-<30 ng/ml
+JENCY : 30-100 num
+IY : »100 n/m",ENCY 1 <20 ng/mi ACIEMCY ©: 20-<30 ng/ml JENCY : 30-100 num IY : »100 n/m,0.0,True
+thyrocare_0_5608.jpg,P3-T01,technology,C.L.I.A,found,C.L.X.A,C.L.X.A,C.L.X.A,62.0,True
+thyrocare_0_5608.jpg,P3-T02,test_name,IN B-12,found,SIN B-12,SIN B-12,SIN B-12,10.0,True
+thyrocare_0_5608.jpg,P3-T02,unit,pg/ml,found,pg/mt,pg/mt,pg/mt,12.0,True
+thyrocare_0_5608.jpg,P3-T02,reference_range,: 211 - 911 pg/ml,found,I: 238-911 pg/me,I: 238-911 pg/me,I: 238-911 pg/me,14.0,True
+thyrocare_0_5608.jpg,P3-T02,technology,C.L.I.A,found,C.L.1.A,C.L.1.A,C.L.1.A,40.0,True
+thyrocare_0_657.jpg,P2-T02,unit,mg/dl,found,mq/dl,mq/di,mq/dl,25.0,True
+thyrocare_0_657.jpg,P2-T03,unit,mg/dl,found,ma/dl,ma/dl,ma/dl,51.0,True
+thyrocare_0_657.jpg,P2-T03,reference_range,< 0.3,found,<0.3,<0.3,<0.3,89.0,False
+thyrocare_0_657.jpg,P2-T04,unit,mg/dl,found,mq/d,mq/d,mq/d,0.0,True
+thyrocare_0_657.jpg,P2-T05,test_name,GAMMA GLUTAMYL TRANSFERASE (GGT),found,S5AMMA GLUTAMYL TRANSFERASE (GGT),S5AMMA GLUTAMYL TRANSFERASE (GGT),S5AMMA GLUTAMYL TRANSFERASE (GGT),19.0,True
+thyrocare_0_657.jpg,P2-T05,reference_range,< 55,found,<55,<55,<55,71.0,True
+thyrocare_0_657.jpg,P2-T06,unit,U/l,found,ui,ui,ui,28.0,True
+thyrocare_0_657.jpg,P2-T06,reference_range,< 35,found,<35,<35,<35,90.0,False
+thyrocare_0_657.jpg,P2-T09,reference_range,3.2-4.8,found,3.2-48,3.2-48,3.2-48,69.0,True
+thyrocare_0_657.jpg,P2-T10,reference_range,0.9 - 2,found,09-2,09-2,09-2,95.0,False
+thyrocare_0_6716.jpg,P1-T01,technology,C.L.I.A,found,C.L.IA,C.L.IA,C.L.IA,34.0,True
+thyrocare_0_6716.jpg,P1-T02,unit,µg/dl,found,ua/dl,ua/dl,ua/dl,0.0,True
+thyrocare_0_6716.jpg,P1-T02,technology,C.L.I.A,found,C.L.1A,C.L.1A,C.L.1A,47.0,True
+thyrocare_0_6716.jpg,P1-T03,unit,µIU/ml,found,ulu/ml,ulu/mi,ulu/ml,23.0,True
+thyrocare_0_6716.jpg,P1-T03,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,54.0,True
+thyrocare_0_7083.jpg,P3-T01,test_name,25-OH VITAMIN D (TOTAL),found,25-OM VITAMIN D (TOTAL),25-OM VITAMIN D (TOTAL),25-OM VITAMIN D (TOTAL),51.0,True
+thyrocare_0_7083.jpg,P3-T01,reference_range,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : >100 ng/ml",found,DEFICIENCY | <20 ng/mi INSUFFICIENCY : 20-<30 ng/ml SUFFICIENCY 30-100 ng/mi TOCITY : >100 ng,"DEFICIENCY | <20 ng/mi
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY 30-100 ng/mi
+TOCITY : >100 ng",DEFICIENCY | <20 ng/mi INSUFFICIENCY : 20-<30 ng/ml SUFFICIENCY 30-100 ng/mi TOCITY : >100 ng,11.0,True
+thyrocare_0_7083.jpg,P3-T01,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,85.0,False
+thyrocare_0_7083.jpg,P3-T02,reference_range,Normal : 211 - 911 pg/ml,found,Normal : 211-551 p/m,Normal : 211-551 p/m,Normal : 211-551 p/m,0.0,True
+thyrocare_0_7083.jpg,P3-T02,technology,C.L.I.A,found,C.LTA,C.LTA,C.LTA,35.0,True
+thyrocare_0_7805.jpg,P1-T01,technology,C.L.I.A,found,CLIA,CLIA,CLIA,33.0,True
+thyrocare_0_7805.jpg,P1-T02,unit,µg/dl,found,ug/dl,ug/dl,ug/dl,24.0,True
+thyrocare_0_7805.jpg,P1-T02,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,76.0,False
+thyrocare_0_7805.jpg,P1-T03,unit,µIU/ml,found,plu/ml,plu/mi,plu/ml,3.0,True
+thyrocare_0_7805.jpg,P1-T03,technology,C.L.I.A,found,C.LLA,C.LLA,C.LLA,48.0,True
+thyrocare_0_9076.jpg,P1-T01,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,66.0,True
+thyrocare_0_9076.jpg,P1-T02,test_name,TOTAL THYROXINE (T4),found,TOTAL THYROXINE (74),TOTAL THYROXINE (74),TOTAL THYROXINE (74),19.0,True
+thyrocare_0_9076.jpg,P1-T02,unit,µg/dl,found,pug/dl,pug/dl,pug/dl,0.0,True
+thyrocare_0_9076.jpg,P1-T02,technology,C.L.I.A,found,C.L.1.A,C.L.1.A,C.L.1.A,68.0,True
+thyrocare_0_9076.jpg,P1-T03,unit,µIU/ml,found,plu/ml,plu/mi,plu/ml,48.0,True
+thyrocare_0_9076.jpg,P1-T03,technology,C.L.I.A,found,C.L.LA,C.L.LA,C.L.LA,65.0,True
+thyrocare_0_9445.jpg,P3-T01,reference_range,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : >100 ng/ml",found,DEFICIENCY | <20 hg/m INSUFFICIENCY © 20-<30 ng/mi SUFFICIENCY : 30-100 ng/mi Toaty ; »100 ng/ml,"DEFICIENCY | <20 hg/m
+INSUFFICIENCY © 20-<30 ng/mi
+SUFFICIENCY : 30-100 ng/mi
+Toaty ; »100 ng/ml",DEFICIENCY | <20 hg/m INSUFFICIENCY © 20-<30 ng/mi SUFFICIENCY : 30-100 ng/mi Toaty ; »100 ng/ml,0.0,True
+thyrocare_0_9445.jpg,P3-T01,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,70.0,True
+thyrocare_0_9445.jpg,P3-T02,value,551,found,351,351,351,85.0,False
+thyrocare_0_9445.jpg,P3-T02,reference_range,Normal : 211 - 911 pg/ml,found,Normal © 218 ~- 911 po/ymd,Normal © 218 ~- 911 po/ymd,Normal © 218 ~- 911 po/ymd,7.0,True
+thyrocare_0_9445.jpg,P3-T02,technology,C.L.I.A,loose,C.LIA,C.LIA,C.LIA,70.0,True
+thyrocare_0_9447.jpg,P1-T01,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,75.0,False
+thyrocare_0_9447.jpg,P1-T02,unit,µg/dl,found,ug/dl,ug/dl,ug/dl,0.0,True
+thyrocare_0_9447.jpg,P1-T02,technology,C.L.I.A,found,C.LILA,C.LILA,C.LILA,38.0,True
+thyrocare_0_9447.jpg,P1-T03,unit,µIU/ml,found,plu/ml,plu/mi,plu/ml,17.0,True
+thyrocare_0_9447.jpg,P1-T03,technology,C.L.I.A,found,CLIA,CLIA,CLIA,68.0,True
+thyrocare_0_9575.jpg,P1-T01,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,40.0,True
+thyrocare_0_9575.jpg,P1-T02,unit,µg/dl,found,pg/dl,pg/dl,pg/dl,0.0,True
+thyrocare_0_9575.jpg,P1-T02,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,88.0,False
+thyrocare_0_9575.jpg,P1-T03,unit,µIU/ml,found,plu/ml,plu/mi,plu/ml,51.0,True
+thyrocare_0_9575.jpg,P1-T03,technology,C.L.I.A,found,C.LIA,C.LIA,C.LIA,64.0,True
+thyrocare_0_9833.jpg,P1-T02,test_name,TAL THYROXINE (T4),found,TAL THYROXINE (74),TAL THYROXINE (74),TAL THYROXINE (74),80.0,False
+thyrocare_0_9833.jpg,P1-T02,value,5,found,,,,-1.0,True
+thyrocare_0_9833.jpg,P1-T02,unit,µg/dl,found,uq/dl,uq/dl,uq/dl,48.0,True
+thyrocare_0_9833.jpg,P1-T02,technology,C.L.I.A,found,C.LL1.A,C.LL1.A,C.LL1.A,17.0,True
+thyrocare_0_9833.jpg,P1-T03,unit,µIU/ml,found,plu/ond,plu/ond,plu/ond,15.0,True
+thyrocare_0_9833.jpg,P1-T03,technology,C.L.I.A,found,C.L.IA,C.L.IA,C.L.IA,39.0,True

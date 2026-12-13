@@ -1,0 +1,46 @@
+{
+ "created_utc": "2026-12-10 19:05",
+ "settings": {
+  "psm": "6",
+  "scale": 4,
+  "blur": false,
+  "threshold": "otsu",
+  "margin": 0,
+  "border": 10,
+  "model": "best",
+  "whitelist_classes": [
+   "value",
+   "unit"
+  ],
+  "rules": [
+   "letters_in_numbers",
+   "letters_in_age",
+   "litre"
+  ]
+ },
+ "whitelists": {
+  "value": "0123456789.,<>",
+  "unit": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789µ/%^.()-"
+ },
+ "cleanup_rules": [
+  "letters_in_numbers",
+  "letters_in_age",
+  "litre"
+ ],
+ "confidence_cutoff": 73.0,
+ "model": {
+  "name": "best",
+  "file": "eng.traineddata",
+  "sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+  "source": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/eng.traineddata (Apache-2.0)"
+ },
+ "reading_key": "b6657257420c3042e6d0ad8e1cc37a30badc46f9ed2a917cdd1e12253d2e3df6",
+ "margin_chosen_on_validation_detector_boxes": false,
+ "versions": {
+  "tesseract": "5.3.4",
+  "pytesseract": "0.3.13",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ }
+}

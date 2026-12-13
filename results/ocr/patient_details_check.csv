@@ -1,0 +1,103 @@
+role,box_id,truth,raw_text,text,parsed,patient_name,age_years,sex,patient_name_right,age_years_right,sex_right,field,iso_date,iso_date_right
+development,thyrocare_0_5074-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_7635-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_532-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_1174-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_123-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_1433-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_1711-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_2177-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_2691-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_2866-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_2885-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_3804-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_4468-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_447-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_4618-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_4790-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_517-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_5338-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_5879-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_640-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_6723-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_6743-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_6884-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_7075-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_7082-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_7219-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_7571-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_7601-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8214-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8394-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8748-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8749-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_9108-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_912-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_9691-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+development,thyrocare_0_1861-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_2300-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_2737-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_2841-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (S8Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_3558-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_421-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_5640-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_5816-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_5858-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_7109-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8251-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8302-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (S8Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_9207-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (S8Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_1001-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_1915-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_3414-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIN SENGUPTA (S8Y/M),ASHIN SENGUPTA (58Y/M),True,ASHIN SENGUPTA,58.0,M,False,True,True,patient_info,,
+development,thyrocare_0_36-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_4523-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_4748-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58V/M),ASHIM SENGUPTA (58V/M),False,,,,False,False,False,patient_info,,
+development,thyrocare_0_5503-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_5928-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASMIM SENGUPTA (S8Y/M),ASMIM SENGUPTA (58Y/M),True,ASMIM SENGUPTA,58.0,M,False,True,True,patient_info,,
+development,thyrocare_0_6185-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (38Y/M),ASHIM SENGUPTA (38Y/M),True,ASHIM SENGUPTA,38.0,M,True,False,True,patient_info,,
+development,thyrocare_0_6214-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_6222-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASMIM SENGUPTA (SBY/M),ASMIM SENGUPTA (SBY/M),False,,,,False,False,False,patient_info,,
+development,thyrocare_0_6698-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (S58Y/M),ASHIM SENGUPTA (558Y/M),False,,,,False,False,False,patient_info,,
+development,thyrocare_0_8231-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (SBY/M),ASHIM SENGUPTA (SBY/M),False,,,,False,False,False,patient_info,,
+development,thyrocare_0_8265-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8310-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIN SENGUPTA (SKY/M),ASHIN SENGUPTA (SKY/M),False,,,,False,False,False,patient_info,,
+development,thyrocare_0_838-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_8491-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_7791-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (S8Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_122-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_1248-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_3439-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_4670-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_4683-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_511-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_757-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_7758-P1-patient_info,ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),ASHIM KR SENGUPTA (25Y/M),True,ASHIM KR SENGUPTA,25.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_4979-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_9047-P2-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_2838-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASIN SCNGUPTA (S8Y/M),ASIN SCNGUPTA (58Y/M),True,ASIN SCNGUPTA,58.0,M,False,True,True,patient_info,,
+validation,thyrocare_0_4046-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIN SENGUPTA (58Y/M),ASHIN SENGUPTA (58Y/M),True,ASHIN SENGUPTA,58.0,M,False,True,True,patient_info,,
+validation,thyrocare_0_5357-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (S8Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+validation,thyrocare_0_5896-P3-patient_info,ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),ASHIM SENGUPTA (58Y/M),True,ASHIM SENGUPTA,58.0,M,True,True,True,patient_info,,
+development,thyrocare_0_532-P3-report_date,12 Feb 2020,12 Fab 2020,12 Fab 2020,False,,,,,,,report_date,,False
+development,thyrocare_0_1001-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_1915-P3-report_date,12 Feb 2020,12 Fab 2020,12 Fab 2020,False,,,,,,,report_date,,False
+development,thyrocare_0_3414-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_36-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_4523-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_4748-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_5503-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_5928-P3-report_date,12 Feb 2020,12 Fed 2020,12 Fed 2020,False,,,,,,,report_date,,False
+development,thyrocare_0_6185-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_6214-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_6222-P3-report_date,12 Feb 2020,12 Fab 2020,12 Fab 2020,False,,,,,,,report_date,,False
+development,thyrocare_0_6698-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_8231-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_8265-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_8310-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_838-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+development,thyrocare_0_8491-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+validation,thyrocare_0_2838-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+validation,thyrocare_0_4046-P3-report_date,12 Feb 2020,12 feb 2020,12 feb 2020,True,,,,,,,report_date,2020-02-12,True
+validation,thyrocare_0_5357-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True
+validation,thyrocare_0_5896-P3-report_date,12 Feb 2020,12 Feb 2020,12 Feb 2020,True,,,,,,,report_date,2020-02-12,True

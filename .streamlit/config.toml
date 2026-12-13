@@ -1,0 +1,16 @@
+# Settings of app.py. Streamlit reads this file when the app is started from the project folder
+# (streamlit run app.py), and the app stops if these values are not in force.
+
+[browser]
+# No usage statistics are sent to Streamlit.
+gatherUsageStats = false
+
+[client]
+# No deploy button: the app is meant to run only on the computer that starts it.
+toolbarMode = "minimal"
+
+[server]
+# The app listens only on the computer that runs it.
+address = "localhost"
+# Largest upload in megabytes; app.py checks every file again.
+maxUploadSize = 20

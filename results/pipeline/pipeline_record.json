@@ -1,0 +1,57 @@
+{
+ "created_utc": "2026-12-12 19:45",
+ "code_sha256": {
+  "src/pipeline.py": "f867f3983b946abaa6f283c89ce42cd54beffbc7686ce5078bf8c24678db337a",
+  "src/evaluation.py": "12ba08ed7f628956e34c7d48f88b8a04a937197586706a0731ea280a9b3bdcb7",
+  "src/ocr.py": "7b535c8e3cfbcf31617fe66a80921593bd1b80e26bf2b8d16770e964ede61bbe",
+  "src/detector.py": "11fd2a657df24add2b5d2a7d3a09ee5818c84954bd6f229068a64e402b95fd09",
+  "src/known_text.py": "ca6c4620315049ae9dbe14475106275be20c7837c2d9611efebeaa11a504f066",
+  "src/paths.py": "2fca9fcfd97c80bd3b07edfd3623d51acf4eadbe39286e62db3f80ffa359919d",
+  "src/utils.py": "37b6a4d2d5e6196a3fae6db5bf65e6dba8ece4820b4ffa2a35bf9d32f5d3498f",
+  "src/fingerprints.py": "3c2bdd8ec7c2d0db02ab0f3edd38b9a15fbbe410618427c75b2feb1c2195471a",
+  "Custom_OCR.py": "1880c5a68221510f7d6a3f26dc6255f270ebcda3ba62274f4e51c3500de8869f",
+  "code_cells": "396dea0c57d4e83355ed69f923ebbac2a9525d75f1ec5836d3655f65dbd48ea1"
+ },
+ "inputs_sha256": {
+  "model/detector.pt": "a29b16d8b55bbe5c809ebb7983e48d8a15443d06cf3a54881689d0f15484e52a",
+  "model/detector_record.json": "3b73851d189714042b896ba87a2718ec2bc6fbffd6b0c0734aa37a65e297fb41",
+  "results/ocr/ocr_settings.json": "501840385f065973ab196b069da565c375d8e8e274b5293763490090a5e41127",
+  "data/splits/split_lock.json": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "data/labels/annotations.csv": "df6b0e98184a69b802efae34c385b7402d419a20a7dd2885a92946ee95f9e48f",
+  "data/known_text.json": "b2557712ab3b17a3676a0358d0c88c79857fe376224f12de72847c9d7d3647d9",
+  "data/splits/splits.csv": "1a27b6ca562e0d07ec98461af89eddadda656701f51d0b596130b6a99d87a252",
+  "ocr_model_file": {
+   "path": "model/ocr/lab.traineddata",
+   "sha256": "b9e71fe83979f4ab9ff42707213a0767c63ec1175db0374465e8a41c701f8f44"
+  }
+ },
+ "validation_images_sha256": {
+  "thyrocare_0_122.jpg": "ddaa3970d7350947e77571de55655b577d05fe600714317e7fb303b4413bbcff",
+  "thyrocare_0_1248.jpg": "e09f27bb6239b7d3d75971cff44c1c396fdda372bdd7f9e75876e3fa7efa26b8",
+  "thyrocare_0_2838.jpg": "4db8f26ce1f667dec39c3e86ea5681ac5449e3c87559a09b6fb1808b7b3f8fc0",
+  "thyrocare_0_3439.jpg": "38efe5d908c658611343ec2670fc7978509b4530e576e627d8b6b968a241eaed",
+  "thyrocare_0_4046.jpg": "26bfe18b07ea179723f81c9663d7181ae6e9145b9dd2d40686dc62738651dc87",
+  "thyrocare_0_4670.jpg": "bacc1d1981fc72cbfaf81267aa15a0dc88eb3c65c18ddffc02cec62a97b514ff",
+  "thyrocare_0_4683.jpg": "0fdffee56b6eedb6bdea359184e4554258d26395486e1f030a9eb4269274735c",
+  "thyrocare_0_4979.jpg": "ea1c966612a78c2eb32af31e6e9736fe3d8819d2dd9038cdf17e0328b8b86ab7",
+  "thyrocare_0_511.jpg": "2e8c598322dfc3d1dc409713f9f1ffa9dad8b983ccd6497e73088666bd0810be",
+  "thyrocare_0_5357.jpg": "c396166592c47f83c5119fef486c12255f92f4fbf51ec3758b299ed1c22847f3",
+  "thyrocare_0_5896.jpg": "cb772f6696b94194e9dbd6b064430e59b9d288e02b3c4b9f42c989aa163c5b35",
+  "thyrocare_0_757.jpg": "9ef7ba8d5f3af3809e0547771fb3de2df5a6935e7fe3a92539eb710e26a2eb56",
+  "thyrocare_0_7758.jpg": "9bbf584f49202c4d1236f3a79251890fe98c59619babe3b785389007406e8397",
+  "thyrocare_0_7791.jpg": "7b48d16f116d270f2287d26e6682e00ac16f2f34a26cce90ebab362308d3544e",
+  "thyrocare_0_9047.jpg": "93d11595190f75f330639696c788a596582730553e977bb022294b1f461bab56"
+ },
+ "validation": {
+  "photos": 15,
+  "end_to_end_macro_cer": 0.010242160856309758,
+  "fields_exact": 0.9573863636363636,
+  "association_accuracy": 1.0,
+  "recovery": {
+   "complete": 65
+  },
+  "cell_accuracy": 0.96,
+  "rows_all_cells_right": 0.8153846153846154,
+  "seconds_per_photo_mean": 12.611451984333288
+ }
+}

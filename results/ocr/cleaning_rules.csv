@@ -1,0 +1,13 @@
+rule,classes,fields,changed,fixed,broken,kept,selection
+letters_in_numbers,"value, reference_range",578,4,2,0,True,main
+letters_in_age,patient_info,65,6,5,0,True,main
+litre,unit,289,76,76,0,True,main
+letters_in_numbers,"value, reference_range",380,11,11,0,True,without P1
+letters_in_age,patient_info,32,6,6,0,True,without P1
+litre,unit,190,42,42,0,True,without P1
+letters_in_numbers,"value, reference_range",270,1,0,0,False,without P2
+letters_in_age,patient_info,51,3,2,0,True,without P2
+litre,unit,135,46,46,0,True,without P2
+letters_in_numbers,"value, reference_range",506,4,2,0,True,without P3
+letters_in_age,patient_info,47,3,3,0,True,without P3
+litre,unit,253,69,69,0,True,without P3

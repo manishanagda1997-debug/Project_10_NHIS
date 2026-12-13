@@ -1,0 +1,20 @@
+# Type the text of each field after the | exactly as printed in the image.
+# The lines below show the format with made-up example IDs.
+# Unclear character:      EXAMPLE-T01-value | 7? | uncertain: second digit is faint
+# Field not printed:      EXAMPLE-T02-unit | NOT_PRESENT
+# Several printed lines:  EXAMPLE-T03-reference_range | first line // second line
+# The micro sign to copy: µ
+# Lines that start with # are ignored.
+
+P3-patient_info | ASHIM SENGUPTA (58Y/M)
+P3-report_date | 12 Feb 2020
+P3-T01-test_name | 25-OH VITAMIN D (TOTAL)
+P3-T01-technology | C.L.I.A
+P3-T01-value | 21
+P3-T01-unit | ng/ml
+P3-T01-reference_range | DEFICIENCY : <20 ng/ml // INSUFFICIENCY : 20-<30 ng/ml // SUFFICIENCY : 30-100 ng/ml // TOXICITY : >100 ng/ml
+P3-T02-test_name | VITAMIN B-12
+P3-T02-technology | C.L.I.A
+P3-T02-value | 551
+P3-T02-unit | pg/ml
+P3-T02-reference_range | Normal : 211 - 911 pg/ml

@@ -1,0 +1,9 @@
+class_name,train,validation,test
+lab_comment,33,8,10
+patient_info,65,15,20
+reference_range,289,65,86
+report_date,18,4,6
+technology,289,65,86
+test_name,289,65,86
+unit,289,65,86
+value,289,65,86

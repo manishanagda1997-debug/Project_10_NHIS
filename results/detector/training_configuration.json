@@ -1,0 +1,103 @@
+{
+ "train_settings": {
+  "imgsz": 1088,
+  "batch": 8,
+  "nbs": 8,
+  "epochs": 150,
+  "patience": 30,
+  "seed": 42,
+  "deterministic": true,
+  "optimizer": "AdamW",
+  "lr0": 0.000833,
+  "momentum": 0.9,
+  "warmup_bias_lr": 0.0,
+  "fliplr": 0.0,
+  "flipud": 0.0,
+  "mosaic": 0.0,
+  "close_mosaic": 0,
+  "degrees": 0.0,
+  "scale": 0.25,
+  "translate": 0.1,
+  "mixup": 0.0,
+  "copy_paste": 0.0,
+  "cache": false,
+  "workers": 2
+ },
+ "optimizer_updates": [
+  {
+   "dataset": "fold_P1",
+   "images": 32,
+   "batch": 8,
+   "nbs": 8,
+   "accumulate": 1,
+   "batches_per_epoch": 4,
+   "last_batch_images": 8,
+   "updates_per_epoch": 4.0,
+   "updates_at_most": 600
+  },
+  {
+   "dataset": "fold_P2",
+   "images": 51,
+   "batch": 8,
+   "nbs": 8,
+   "accumulate": 1,
+   "batches_per_epoch": 7,
+   "last_batch_images": 3,
+   "updates_per_epoch": 7.0,
+   "updates_at_most": 1050
+  },
+  {
+   "dataset": "fold_P3",
+   "images": 47,
+   "batch": 8,
+   "nbs": 8,
+   "accumulate": 1,
+   "batches_per_epoch": 6,
+   "last_batch_images": 7,
+   "updates_per_epoch": 6.0,
+   "updates_at_most": 900
+  },
+  {
+   "dataset": "main",
+   "images": 65,
+   "batch": 8,
+   "nbs": 8,
+   "accumulate": 1,
+   "batches_per_epoch": 9,
+   "last_batch_images": 1,
+   "updates_per_epoch": 9.0,
+   "updates_at_most": 1350
+  }
+ ],
+ "fold_classes": {
+  "fold_P1": [
+   "patient_info",
+   "report_date",
+   "test_name",
+   "value",
+   "unit",
+   "reference_range",
+   "technology"
+  ],
+  "fold_P2": [
+   "patient_info",
+   "report_date",
+   "test_name",
+   "value",
+   "unit",
+   "reference_range",
+   "technology",
+   "lab_comment"
+  ],
+  "fold_P3": [
+   "patient_info",
+   "test_name",
+   "value",
+   "unit",
+   "reference_range",
+   "technology",
+   "lab_comment"
+  ]
+ },
+ "batch_confirmed_by_gpu_check": true
+}

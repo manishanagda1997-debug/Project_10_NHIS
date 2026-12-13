@@ -1,0 +1,53 @@
+{
+ "created_utc": "2026-12-12 19:32",
+ "code_sha256": {
+  "src/ocr.py": "7b535c8e3cfbcf31617fe66a80921593bd1b80e26bf2b8d16770e964ede61bbe",
+  "src/ocr_finetune.py": "cbcfc5aeebc831129eff2e4555bd302e3122a103468dc54cc1ce538ca2bbc570",
+  "code_cells": "0e553cc9995a0a413a658b8b220f9ef1f89b418424251ed09fc59edd5cdfc14c"
+ },
+ "start_model_sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba",
+ "langdata_sha256": {
+  "Greek.unicharset": "c491485b52424626035c76ca27e5fd4824367f03577c386020618ee8ad8aa842",
+  "Latin.unicharset": "2c5344876ec1edfc3187530949c76b93aab97c6031fa94a48bf85f40a3c7e128",
+  "radical-stroke.txt": "9b441331169924e640233ae3abff9b4ac7019e33978a074c9d322f89afab1b89"
+ },
+ "chosen_passes": 10,
+ "decision": {
+  "fine_tuned_kept": true,
+  "validation_macro_cer": {
+   "stock": 0.0603483484475526,
+   "fine_tuned": 0.01243973807248554
+  },
+  "lower_on_validation": true,
+  "unseen_by_page": {
+   "P1": {
+    "stock_cer": 0.04395288710140764,
+    "fine_tuned_cer": 0.018098247629991383,
+    "not_worse": true
+   },
+   "P2": {
+    "stock_cer": 0.02183663833805477,
+    "fine_tuned_cer": 0.006491973559962228,
+    "not_worse": true
+   },
+   "P3": {
+    "stock_cer": 0.5742599742599742,
+    "fine_tuned_cer": 0.5523809523809524,
+    "not_worse": true
+   }
+  },
+  "not_worse_on_every_page": true,
+  "unseen_pooled_cer_reported_only": {
+   "stock": 0.14089756198561001,
+   "fine_tuned": 0.12045136911848439
+  }
+ },
+ "ocr_settings_sha256": "501840385f065973ab196b069da565c375d8e8e274b5293763490090a5e41127",
+ "versions": {
+  "tesseract": "5.3.4",
+  "pytesseract": "0.3.13",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ }
+}

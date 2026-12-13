@@ -1,0 +1,38 @@
+﻿image,test_row_id,column,correct,class_name,truth,outcome,box_id,raw_text,text,ocr_confidence,flagged
+thyrocare_0_122.jpg,P1-T02,unit,False,unit,µg/dl,found,thyrocare_0_122-002,ug/dl,ug/dl,8.0,True
+thyrocare_0_122.jpg,P1-T03,unit,False,unit,µIU/ml,found,thyrocare_0_122-000,ulU/ml,ulU/ml,71.0,True
+thyrocare_0_1248.jpg,P1-T02,unit,False,unit,µg/dl,found,thyrocare_0_1248-002,ug/dl,ug/dl,84.0,True
+thyrocare_0_1248.jpg,P1-T03,test_name,False,test_name,HYROID STIMULATING HORMONE (TSH),found,thyrocare_0_1248-010,YROID STIMULATING HORMONE (TSH),YROID STIMULATING HORMONE (TSH),75.0,False
+thyrocare_0_1248.jpg,P1-T03,unit,False,unit,µIU/ml,found,thyrocare_0_1248-008,ulU/ml,ulU/ml,90.0,True
+thyrocare_0_2838.jpg,P3-T01,reference_range,False,reference_range,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : >100 ng/ml",found,thyrocare_0_2838-001,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20- < 30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : » 100 ng/ml",DEFICIENCY : <20 ng/ml INSUFFICIENCY : 20- < 30 ng/ml SUFFICIENCY : 30-100 ng/ml TOXICITY : » 100 ng/ml,6.0,True
+thyrocare_0_4046.jpg,P3-T01,reference_range,False,reference_range,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : >100 ng/ml",found,thyrocare_0_4046-001,"DEFICIENCY : <20 ng/ml
+INSUFFIGIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+ONCTY 100 ng/ml",DEFICIENCY : <20 ng/ml INSUFFIGIENCY : 20-<30 ng/ml SUFFICIENCY : 30-100 ng/ml ONCTY 100 ng/ml,22.0,True
+thyrocare_0_5357.jpg,P3-T01,reference_range,False,reference_range,"ICIENCY : <20 ng/ml
+UFFICIENCY : 20-<30 ng/ml
+FICIENCY : 30-100 ng/ml
+ICITY : >100 ng/ml",found,thyrocare_0_5357-001,"ICIENCY : <20 ng/mf
+UFFICIENCY : 20-<30 ng/ml
+FICIENCY : 30-100 ng/ml
+CITY . » 100 ng/ml",ICIENCY : <20 ng/mf UFFICIENCY : 20-<30 ng/ml FICIENCY : 30-100 ng/ml CITY . » 100 ng/ml,21.0,True
+thyrocare_0_5357.jpg,P3-T02,test_name,False,test_name,AMIN B-12,found,thyrocare_0_5357-000,raMIN B-12,MIN B-12,82.0,False
+thyrocare_0_5896.jpg,P3-T01,reference_range,False,reference_range,"FICIENCY : <20 ng/ml
+SUFFICIENCY : 20-<30 ng/ml
+FFICIENCY : 30-100 ng/ml
+XICITY : >100 ng/ml",found,thyrocare_0_5896-001,"BFICIENCY : 20 ng/ml
+SUFFICIENCY : 20-< 30 ng/ml
+SFFICIENMCY T° 30-100 ng/ml
+MXICITY . > 100 ng/ml",BFICIENCY : 20 ng/ml SUFFICIENCY : 20-< 30 ng/ml SFFICIENMCY T° 30-100 ng/ml MXICITY . > 100 ng/ml,12.0,True
+thyrocare_0_5896.jpg,P3-T02,reference_range,False,reference_range,rmal : 211 - 911 pg/ml,found,thyrocare_0_5896-011,smal : 211 - 911 pg/ml,mal : 211 - 911 pg/ml,44.0,False
+thyrocare_0_7791.jpg,P2-T01,test_name,False,test_name,LKALINE PHOSPHATASE,found,thyrocare_0_7791-032,ALKALINE PHOSPHATASE,ALKALINE PHOSPHATASE,13.0,False
+thyrocare_0_7791.jpg,P2-T02,test_name,False,test_name,ILIRUBIN - TOTAL,found,thyrocare_0_7791-037,BILIRUBIN - TOTAL,BILIRUBIN - TOTAL,56.0,False

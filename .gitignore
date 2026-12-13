@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Archives, except the makesense exports that notebook 02 reads
+*.zip
+!labelling/**/*.zip
+data/new_captures/
+
+# Pictures that the notebooks generate again
+labelling/batch/pictures/
+labelling/split_review/
+
+# Ground truth that holds patient names stays private
+data/ground_truth/*private*
+
+# Training runs and large weight files
+runs/
+*.pt
+!model/*.pt
+!v1/model/*.pt
+*.onnx
+
+# Outputs of Custom_OCR.py and other local runs
+output/
+outputs/
+*.tmp
+*.log
+
+# Stock OCR models are downloaded by setup_app.py; only the fine-tuned model from notebook 08 is committed
+*.traineddata
+!model/ocr/lab.traineddata
+
+# Streamlit secrets and local settings
+.streamlit/secrets.toml

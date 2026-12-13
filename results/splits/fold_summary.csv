@@ -1,0 +1,4 @@
+held_out_page,training_images,validation_images,held_out_images,classes_not_in_training,held_out_boxes_of_those_classes,report_shared_with_training
+P1,32,7,41,lab_comment,41,False
+P2,51,12,17,none,0,True
+P3,47,11,22,report_date,22,True

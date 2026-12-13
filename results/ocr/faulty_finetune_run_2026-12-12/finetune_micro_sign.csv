@@ -1,0 +1,7 @@
+part,reader,fields,sign_in_place,exact,cer
+"1. µ texts seen in training, validation photos",stock,16,0.0,0.0,0.4090909090909091
+"2. units without µ, validation photos",stock,49,,0.5918367346938775,0.1085972850678733
+"1. µ texts seen in training, validation photos",fine-tuned,16,0.375,0.3125,0.17045454545454544
+"2. units without µ, validation photos",fine-tuned,49,,1.0,0.0
+"3. run without P1, µ fields of P1",stock,82,0.0,0.0,0.43680709534368073
+"3. run without P1, µ fields of P1",fine-tuned without P1,82,0.0,0.0,0.2727272727272727

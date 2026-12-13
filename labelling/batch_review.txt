@@ -1,0 +1,346 @@
+# IMAGE line: change checked to checkeded after comparing every box and text of that image with the photo.
+# Field line: annotation_id | text visible in this image | visibility state
+# Visibility states: visible_complete, edge_truncated_readable, edge_truncated_unreadable, outside_image
+# Optional parts after the state:  | uncertain: <unclear character>   | box uncertain: <unclear edge>   | note: <remark>
+# The text starts as the base text; it keeps only the characters fully visible in this image.
+# Another field that needs a change gets its own line in the same format (IDs as in the inspection picture).
+# Orange boxes in the pictures: a stroke-check flag on the moved box edge. Inspect each one in makesense: correct confirmed cuts, and record any accepted flag with its reason in the review log.
+
+IMAGE thyrocare_0_1001 | checked
+# flagged: edge
+thyrocare_0_1001-P3-T02-reference_range | Normal : 211 - 911 pg/ml | visible_complete
+
+IMAGE thyrocare_0_122 | checked
+# flagged: edge
+thyrocare_0_122-P1-T03-test_name | THYROID STIMULATING HORMONE (TSH) | visible_complete
+
+IMAGE thyrocare_0_123 | checked
+# flagged: edge
+thyrocare_0_123-P1-T01-test_name | TAL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_123-P1-T02-test_name | TAL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_123-P1-T03-test_name | YROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_1248 | checked
+# flagged: edge
+thyrocare_0_1248-P1-T01-test_name | TAL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_1248-P1-T02-test_name | TAL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_1248-P1-T03-test_name | HYROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_1374 | checked
+# orange: P2-T03-reference_range (right edge)
+
+IMAGE thyrocare_0_1433 | checked
+
+IMAGE thyrocare_0_1711 | checked
+# flagged: edge
+thyrocare_0_1711-P1-T01-test_name | TAL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_1711-P1-T02-test_name | TAL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_1711-P1-T03-test_name | HYROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_1861 | checked
+
+IMAGE thyrocare_0_1915 | checked
+
+IMAGE thyrocare_0_2177 | checked
+# flagged: edge
+thyrocare_0_2177-P1-T01-test_name | TOTAL TRIIODOTHYRONINE (T3) | visible_complete
+
+IMAGE thyrocare_0_2300 | checked
+# orange: P2-T03-reference_range (right edge)
+
+IMAGE thyrocare_0_2505 | checked
+
+IMAGE thyrocare_0_2649 | checked
+
+IMAGE thyrocare_0_2691 | checked
+# flagged: edge
+thyrocare_0_2691-P1-T01-test_name | AL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_2691-P1-T02-test_name | AL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_2691-P1-T03-test_name | ROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_2737 | checked
+
+IMAGE thyrocare_0_2838 | checked
+# orange: P3-T01-value (bottom edge)
+# orange: P3-T01-reference_range (top edge)
+
+IMAGE thyrocare_0_2841 | checked
+
+IMAGE thyrocare_0_2866 | checked
+
+IMAGE thyrocare_0_2885 | checked
+# orange: P1-T01-reference_range (left edge)
+
+IMAGE thyrocare_0_2987 | checked
+# orange: P3-T01-reference_range (top edge)
+
+IMAGE thyrocare_0_3333 | checked
+# flagged: edge
+thyrocare_0_3333-P1-T01-test_name | TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_3333-P1-T02-test_name | L THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_3333-P1-T03-test_name | OID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_3414 | checked
+
+IMAGE thyrocare_0_3439 | checked
+
+IMAGE thyrocare_0_3558 | checked
+# orange: P2-T03-reference_range (right edge)
+
+IMAGE thyrocare_0_36 | checked
+# flagged: edge
+thyrocare_0_36-P3-T01-test_name | VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_36-P3-T01-reference_range | ENCY : <20 ng/ml // ICIENCY : 20-<30 ng/ml // IENCY : 30-100 ng/ml // TY : >100 ng/ml | edge_truncated_readable
+# flagged: edge
+thyrocare_0_36-P3-T02-test_name | IN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_36-P3-T02-reference_range | : 211 - 911 pg/ml | edge_truncated_readable
+
+IMAGE thyrocare_0_3753 | checked
+# orange: P3-T01-value (bottom edge)
+# flagged: edge
+thyrocare_0_3753-P3-T01-test_name | VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_3753-P3-T01-reference_range | NCY : <20 ng/ml // CIENCY : 20-<30 ng/ml // ENCY : 30-100 ng/ml // Y : >100 ng/ml | edge_truncated_readable
+# flagged: edge
+thyrocare_0_3753-P3-T02-test_name | IN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_3753-P3-T02-reference_range | : 211 - 911 pg/ml | edge_truncated_readable
+
+IMAGE thyrocare_0_3804 | checked
+
+IMAGE thyrocare_0_3813 | checked
+# orange: P2-T03-reference_range (right edge)
+
+IMAGE thyrocare_0_4046 | checked
+
+IMAGE thyrocare_0_421 | checked
+
+IMAGE thyrocare_0_4385 | checked
+# flagged: edge
+thyrocare_0_4385-P1-T01-test_name | AL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_4385-P1-T02-test_name | TAL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_4385-P1-T03-test_name | ROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_4468 | checked
+
+IMAGE thyrocare_0_447 | checked
+
+IMAGE thyrocare_0_4498 | checked
+# flagged: edge
+thyrocare_0_4498-P1-T01-test_name | TAL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_4498-P1-T02-test_name | TAL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_4498-P1-T03-test_name | YROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_4523 | checked
+# flagged: edge
+thyrocare_0_4523-P3-T01-test_name | VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_4523-P3-T01-reference_range | NCY : <20 ng/ml // CIENCY : 20-<30 ng/ml // ENCY : 30-100 ng/ml // Y : >100 ng/ml | edge_truncated_readable
+# flagged: edge
+thyrocare_0_4523-P3-T02-test_name | IN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_4523-P3-T02-reference_range | : 211 - 911 pg/ml | edge_truncated_readable
+
+IMAGE thyrocare_0_4557 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_4618 | checked
+
+IMAGE thyrocare_0_4670 | checked
+
+IMAGE thyrocare_0_4683 | checked
+
+IMAGE thyrocare_0_4748 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_4790 | checked
+
+IMAGE thyrocare_0_4979 | checked
+
+IMAGE thyrocare_0_511 | checked
+
+IMAGE thyrocare_0_517 | checked
+
+IMAGE thyrocare_0_5338 | checked
+
+IMAGE thyrocare_0_5357 | checked
+# orange: P3-T01-value (bottom edge)
+# flagged: edge
+thyrocare_0_5357-P3-T01-test_name | OH VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5357-P3-T01-reference_range | ICIENCY : <20 ng/ml // UFFICIENCY : 20-<30 ng/ml // FICIENCY : 30-100 ng/ml // ICITY : >100 ng/ml | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5357-P3-T02-test_name | AMIN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5357-P3-T02-reference_range | mal : 211 - 911 pg/ml | edge_truncated_readable
+
+IMAGE thyrocare_0_5503 | checked
+
+IMAGE thyrocare_0_5640 | checked
+
+IMAGE thyrocare_0_5816 | checked
+
+IMAGE thyrocare_0_5858 | checked
+
+IMAGE thyrocare_0_5879 | checked
+
+IMAGE thyrocare_0_5896 | checked
+# orange: P3-T01-reference_range (top edge)
+# flagged: edge
+thyrocare_0_5896-P3-T01-test_name | 5-OH VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5896-P3-T01-reference_range | FICIENCY : <20 ng/ml // SUFFICIENCY : 20-<30 ng/ml // FFICIENCY : 30-100 ng/ml // XICITY : >100 ng/ml | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5896-P3-T02-test_name | ITAMIN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_5896-P3-T02-reference_range | rmal : 211 - 911 pg/ml | edge_truncated_readable
+
+IMAGE thyrocare_0_5928 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_6185 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_6214 | checked
+# flagged: edge
+thyrocare_0_6214-P3-T01-test_name | H VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_6214-P3-T01-reference_range | CIENCY : <20 ng/ml // FFICIENCY : 20-<30 ng/ml // ICIENCY : 30-100 ng/ml // CITY : >100 ng/ml | edge_truncated_readable
+# flagged: edge
+thyrocare_0_6214-P3-T02-test_name | AMIN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_6214-P3-T02-reference_range | al : 211 - 911 pg/ml | edge_truncated_readable
+
+IMAGE thyrocare_0_6222 | checked
+
+IMAGE thyrocare_0_640 | checked
+# flagged: edge
+thyrocare_0_640-P1-T01-test_name | AL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_640-P1-T02-test_name | AL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_640-P1-T03-test_name | ROID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_657 | checked
+
+IMAGE thyrocare_0_6698 | checked
+# orange: P3-T01-value (bottom edge)
+# flagged: edge
+thyrocare_0_6698-P3-T01-test_name | VITAMIN D (TOTAL) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_6698-P3-T01-reference_range | ENCY : <20 ng/ml // FICIENCY : 20-<30 ng/ml // IENCY : 30-100 ng/ml // ITY : >100 ng/ml | edge_truncated_readable
+# flagged: edge
+thyrocare_0_6698-P3-T02-test_name | MIN B-12 | edge_truncated_readable
+# flagged: edge
+thyrocare_0_6698-P3-T02-reference_range | l : 211 - 911 pg/ml | edge_truncated_readable
+
+IMAGE thyrocare_0_6716 | checked
+
+IMAGE thyrocare_0_6723 | checked
+
+IMAGE thyrocare_0_6743 | checked
+
+IMAGE thyrocare_0_6884 | checked
+
+IMAGE thyrocare_0_7075 | checked
+
+IMAGE thyrocare_0_7082 | checked
+
+IMAGE thyrocare_0_7083 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_7109 | checked
+
+IMAGE thyrocare_0_7219 | checked
+
+IMAGE thyrocare_0_757 | checked
+
+IMAGE thyrocare_0_7571 | checked
+
+IMAGE thyrocare_0_7601 | checked
+# flagged: edge
+thyrocare_0_7601-P1-T01-test_name | TOTAL TRIIODOTHYRONINE (T3) | visible_complete
+
+IMAGE thyrocare_0_7758 | checked
+
+IMAGE thyrocare_0_7805 | checked
+
+IMAGE thyrocare_0_8214 | checked
+
+IMAGE thyrocare_0_8231 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_8251 | checked
+
+IMAGE thyrocare_0_8265 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_8302 | checked
+# orange: P2-T03-reference_range (right edge)
+# orange: P2-T06-unit (bottom edge)
+
+IMAGE thyrocare_0_8310 | checked
+
+IMAGE thyrocare_0_838 | checked
+
+IMAGE thyrocare_0_8394 | checked
+
+IMAGE thyrocare_0_8491 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_8748 | checked
+
+IMAGE thyrocare_0_8749 | checked
+
+IMAGE thyrocare_0_9047 | checked
+# orange: P2-T03-reference_range (right edge)
+
+IMAGE thyrocare_0_9076 | checked
+
+IMAGE thyrocare_0_9108 | checked
+# orange: P1-T03-technology (left edge)
+# flagged: edge
+thyrocare_0_9108-P1-T01-test_name | L TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_9108-P1-T02-test_name | L THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_9108-P1-T03-test_name | OID STIMULATING HORMONE (TSH) | edge_truncated_readable
+
+IMAGE thyrocare_0_912 | checked
+# flagged: edge
+thyrocare_0_912-P1-T01-test_name | TOTAL TRIIODOTHYRONINE (T3) | visible_complete
+
+IMAGE thyrocare_0_9207 | checked
+
+IMAGE thyrocare_0_9445 | checked
+# orange: P3-T01-value (bottom edge)
+
+IMAGE thyrocare_0_9447 | checked
+
+IMAGE thyrocare_0_9575 | checked
+
+IMAGE thyrocare_0_9691 | checked
+
+IMAGE thyrocare_0_9833 | checked
+# flagged: edge
+thyrocare_0_9833-P1-T01-test_name | TAL TRIIODOTHYRONINE (T3) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_9833-P1-T02-test_name | TAL THYROXINE (T4) | edge_truncated_readable
+# flagged: edge
+thyrocare_0_9833-P1-T03-test_name | YROID STIMULATING HORMONE (TSH) | edge_truncated_readable

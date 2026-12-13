@@ -1,0 +1,11 @@
+,mosaic alone,mosaic alone,mosaic alone,mosaic alone,full training settings,full training settings,full training settings,full training settings
+,fields,median,p5,median_over_scale,fields,median,p5,median_over_scale
+class_name,,,,,,,,
+patient_info,344,1.0,0.909,1.0,294,1.0,0.769,1.0
+report_date,112,1.0,0.889,1.0,88,1.0,0.778,1.018
+test_name,1335,1.0,0.933,1.0,1033,0.941,0.769,1.0
+value,1796,1.0,0.909,1.0,1324,1.0,0.737,1.0
+unit,1757,1.0,0.909,1.0,1324,1.0,0.728,0.988
+reference_range,1741,1.0,0.933,1.0,1293,1.0,0.771,1.007
+technology,1703,1.0,0.909,1.0,1323,1.0,0.762,0.998
+lab_comment,154,1.0,1.0,1.0,145,1.0,0.786,1.007

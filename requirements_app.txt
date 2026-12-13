@@ -1,0 +1,14 @@
+# Libraries for app.py, setup_app.py and Custom_OCR.py on a computer of your own (Python 3.11 or later).
+# They are pinned to the versions of the Colab runs (results/environment_baseline.json). requirements.txt
+# lists the libraries installed on top of Colab; the lines below add the ones that Colab already provides.
+# The Tesseract OCR engine is a separate program: install Tesseract 5 and check that
+# "tesseract --version" works in a terminal.
+-r requirements.txt
+torch==2.14.1
+numpy==2.4.6
+pandas==2.2.3
+pillow==11.3.0
+opencv-python==4.14.0.94
+scipy==1.16.3
+matplotlib==3.10.0
+streamlit==1.68.0

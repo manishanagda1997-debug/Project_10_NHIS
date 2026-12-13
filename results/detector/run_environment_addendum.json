@@ -1,0 +1,38 @@
+{
+ "runs": {
+  "YOLO26n_main_s42": "9464f5761f672e1e685c3e5c4064ece78e62d825cf7c90afb0fb0c3ff0d68720",
+  "YOLO26s_main_s42": "2547ad05441e0afa8b2592ce508701d04845285b69ef1391e496ca56350e99eb",
+  "YOLO11n_main_s42": "30fd9b83229fce70c8d88e70331979394f1e5cc1d7742b219eb48015b2ccfa8f",
+  "YOLO11s_main_s42": "7bd314d427eb93c9a27f900b76d700141df9b6cfa0af159182985e81c2374a06",
+  "YOLO26n_main_s1": "d84e5612fd16e0c2407f34f62128c96e34927dcd94862433687123e0122cdc88",
+  "YOLO26n_main_s2": "0acad5fad17ab5e672789608392910de0f7795a4013e644d12bf77d57975d6ff"
+ },
+ "training_session": {
+  "date_utc": "2026-12-10 11:43",
+  "gpu": "Tesla T4"
+ },
+ "versions": {
+  "ultralytics": {
+   "value": "8.4.215",
+   "source": "measured in the training session (training_record.json)"
+  },
+  "torch": {
+   "value": "2.14.1+cu130",
+   "source": "measured in the training session (training_record.json)"
+  },
+  "opencv": {
+   "value": "4.14.0",
+   "source": "not measured in the training session; value from results/environment.json (notebook 00, an earlier Colab session on the same day)"
+  },
+  "numpy": {
+   "value": "2.4.6",
+   "source": "not measured in the training session; value from results/environment.json (notebook 00, an earlier Colab session on the same day)"
+  }
+ },
+ "environment_record": {
+  "file": "results/environment.json",
+  "date_utc": "2026-12-10 08:09",
+  "sha256": "69b46d45a686fa1decd072c0ca2bb5eb2258606d8c11f32d160b25b3478085fd"
+ },
+ "note": "OpenCV and NumPy are provided by Colab and are not pinned in requirements.txt. The training session closed before they could be measured."
+}

@@ -1,0 +1,52 @@
+{
+ "status": "locked",
+ "locked_on": "2026-12-10",
+ "note": "The split is fixed. Every later stage checks these hashes before it uses the split and stops if any file differs.",
+ "sha256": {
+  "data/splits/splits.csv": "1a27b6ca562e0d07ec98461af89eddadda656701f51d0b596130b6a99d87a252",
+  "data/splits/split_manifest.json": "9217a237e7520ed1b08563a820c03742b6597db6eb6cf9706bf9d2342a41d654",
+  "data/provenance/split_pair_reviews.txt": "b7ca6a5fa40cbd17a08636c69a2948057642a4ff4681281a51c1a7cbe2dce6e1"
+ },
+ "counts": {
+  "P1": {
+   "train": 33,
+   "validation": 8,
+   "test": 10
+  },
+  "P2": {
+   "train": 14,
+   "validation": 3,
+   "test": 4
+  },
+  "P3": {
+   "train": 18,
+   "validation": 4,
+   "test": 6
+  }
+ },
+ "test_images": [
+  "thyrocare_0_1374.jpg",
+  "thyrocare_0_2505.jpg",
+  "thyrocare_0_2649.jpg",
+  "thyrocare_0_2987.jpg",
+  "thyrocare_0_3333.jpg",
+  "thyrocare_0_3753.jpg",
+  "thyrocare_0_3813.jpg",
+  "thyrocare_0_4385.jpg",
+  "thyrocare_0_4498.jpg",
+  "thyrocare_0_4557.jpg",
+  "thyrocare_0_5608.jpg",
+  "thyrocare_0_657.jpg",
+  "thyrocare_0_6716.jpg",
+  "thyrocare_0_7083.jpg",
+  "thyrocare_0_7805.jpg",
+  "thyrocare_0_9076.jpg",
+  "thyrocare_0_9445.jpg",
+  "thyrocare_0_9447.jpg",
+  "thyrocare_0_9575.jpg",
+  "thyrocare_0_9833.jpg"
+ ],
+ "limitations": [
+  "Validation image thyrocare_0_1248.jpg shows no visible difference from training images thyrocare_0_123.jpg and thyrocare_0_1711.jpg. Validation scores on P1 may therefore be optimistic, and early stopping may be affected. The final test is not affected."
+ ]
+}

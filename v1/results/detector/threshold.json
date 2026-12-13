@@ -1,0 +1,25 @@
+{
+ "threshold": 0.7,
+ "model": "YOLO26n",
+ "run": "YOLO26n_main_s42",
+ "scores": [
+  {
+   "output": "detector at the threshold",
+   "micro_f1": 1.0,
+   "macro_f1": 1.0,
+   "tp": 352,
+   "fp": 0,
+   "fn": 0,
+   "other_class_predictions": 0
+  },
+  {
+   "output": "pipeline: threshold and one box per image",
+   "micro_f1": 1.0,
+   "macro_f1": 1.0,
+   "tp": 352,
+   "fp": 0,
+   "fn": 0,
+   "other_class_predictions": 0
+  }
+ ]
+}

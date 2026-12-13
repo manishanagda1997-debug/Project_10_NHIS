@@ -1,0 +1,161 @@
+{
+ "created_utc": "2026-12-12 15:18",
+ "run": "YOLO26n_main_s42",
+ "weights_sha256": "a29b16d8b55bbe5c809ebb7983e48d8a15443d06cf3a54881689d0f15484e52a",
+ "training_key": "704eb4c4cd5bb36b",
+ "evaluation_key": "d84ad253dc17ac29",
+ "improvement": {
+  "attempted": false,
+  "cer_labelled_boxes": 0.0603483484475526,
+  "cer_detector_boxes_baseline": 0.05982719611474445,
+  "difference": -0.000521152332808153,
+  "trigger": "difference > 0.01",
+  "map50_95_to_beat": 0.8482090630233469,
+  "accepted": false,
+  "reason": "difference -0.0005 is not above 0.01"
+ },
+ "threshold": 0.46,
+ "threshold_plateau": {
+  "best_micro_f1": 1.0,
+  "tied_low": 0.23,
+  "tied_high": 0.7,
+  "tied_values": 48,
+  "midpoint_exact": 0.46499999999999997,
+  "selected": 0.46,
+  "micro_f1_at_selected": 1.0
+ },
+ "imgsz": 1088,
+ "classes": [
+  "patient_info",
+  "report_date",
+  "test_name",
+  "value",
+  "unit",
+  "reference_range",
+  "technology",
+  "lab_comment"
+ ],
+ "train_settings": {
+  "imgsz": 1088,
+  "batch": 8,
+  "nbs": 8,
+  "epochs": 150,
+  "patience": 30,
+  "seed": 42,
+  "deterministic": true,
+  "optimizer": "AdamW",
+  "lr0": 0.000833,
+  "momentum": 0.9,
+  "warmup_bias_lr": 0.0,
+  "fliplr": 0.0,
+  "flipud": 0.0,
+  "mosaic": 0.0,
+  "close_mosaic": 0,
+  "degrees": 0.0,
+  "scale": 0.25,
+  "translate": 0.1,
+  "mixup": 0.0,
+  "copy_paste": 0.0,
+  "cache": false,
+  "workers": 2
+ },
+ "ultralytics": "8.4.215",
+ "provenance": {
+  "dataset_manifest_sha256": "ebf6a4528457108fe0886b96612df6e561951afe079827ec041ceebbed7af401",
+  "split_lock_sha256": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "pretrained_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+  "src/detector.py": "11fd2a657df24add2b5d2a7d3a09ee5818c84954bd6f229068a64e402b95fd09",
+  "training_code_sha256": "98597da3357153c2a36d170a57f07ed0c5ffc6756836b2ad52d902afb7b5aa36",
+  "evaluation_code_sha256": "da2d41cd26989c0c3c0abf5bc816eb588091003bc8fbd70172caa25a87a29dea",
+  "training_versions": {
+   "ultralytics": {
+    "value": "8.4.215",
+    "source": "measured in the training session (training_record.json)"
+   },
+   "torch": {
+    "value": "2.14.1+cu130",
+    "source": "measured in the training session (training_record.json)"
+   },
+   "opencv": {
+    "value": "4.14.0",
+    "source": "not measured in the training session; value from results/environment.json (notebook 00, an earlier Colab session on the same day)"
+   },
+   "numpy": {
+    "value": "2.4.6",
+    "source": "not measured in the training session; value from results/environment.json (notebook 00, an earlier Colab session on the same day)"
+   }
+  },
+  "session_versions": {
+   "ultralytics": "8.4.215",
+   "torch": "2.14.1+cu130",
+   "opencv": "4.14.0",
+   "numpy": "2.4.6"
+  },
+  "source_notebooks": [
+   "05_detector_training.ipynb",
+   "07_detector_final.ipynb"
+  ],
+  "code_cells_07": "a303c8844af639bdcdb4c8066014ae260a967d2161668e7d088b56edc6d287c8"
+ },
+ "validation": {
+  "map50_95": 0.8324721089113855,
+  "micro_f1": 1.0
+ },
+ "evaluation_settings": {
+  "split": "val",
+  "batch": 8,
+  "conf": 0.001,
+  "iou": 0.7,
+  "imgsz": 1088
+ },
+ "page_held_out": [
+  {
+   "held_out_page": "P1",
+   "run": "YOLO26n_fold_P1_s42",
+   "training_images": 32,
+   "validation_images": 7,
+   "held_out_images": 41,
+   "threshold": 0.31,
+   "micro_f1": 0.5906735751295337,
+   "macro_f1": 0.5755675530824039,
+   "map50_95_trained_classes": 0.5288902227894391,
+   "map50_95_ultralytics_all_classes": 0.4533344766766621,
+   "untrained_classes": "lab_comment",
+   "other_class_predictions": 0,
+   "median_iou": 0.8574040866912126,
+   "median_coverage": 0.9398298870994704
+  },
+  {
+   "held_out_page": "P2",
+   "run": "YOLO26n_fold_P2_s42",
+   "training_images": 51,
+   "validation_images": 12,
+   "held_out_images": 17,
+   "threshold": 0.38,
+   "micro_f1": 0.4697452229299363,
+   "macro_f1": 0.5241627018424772,
+   "map50_95_trained_classes": 0.5381786320284706,
+   "map50_95_ultralytics_all_classes": 0.5381786320284704,
+   "untrained_classes": "none",
+   "other_class_predictions": 0,
+   "median_iou": 0.8724781112110614,
+   "median_coverage": 0.9376353337166288
+  },
+  {
+   "held_out_page": "P3",
+   "run": "YOLO26n_fold_P3_s42",
+   "training_images": 47,
+   "validation_images": 11,
+   "held_out_images": 22,
+   "threshold": 0.07,
+   "micro_f1": 0.16897506925207756,
+   "macro_f1": 0.299614328528747,
+   "map50_95_trained_classes": 0.17116028655938706,
+   "map50_95_ultralytics_all_classes": 0.14670881705090316,
+   "untrained_classes": "report_date",
+   "other_class_predictions": 0,
+   "median_iou": 0.8181094365956454,
+   "median_coverage": 0.9993558137313179
+  }
+ ]
+}

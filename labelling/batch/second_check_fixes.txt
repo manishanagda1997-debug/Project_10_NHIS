@@ -1,0 +1,34 @@
+Second check: boxes to fix in makesense.
+Move only the named edge, only as far as needed, and leave every other box as it is.
+
+[ ]  1. thyrocare_0_1001  B-12 range ('Normal : 211 - 911 pg/ml'): move the TOP edge down until the heading 'Reference Range :' (including the tail of its g) is outside the box; the first line of the range stays inside
+[ ]  2. thyrocare_0_1861  unit 'gm/dL' (last row): move the BOTTOM edge up until the grey table line is outside the box; the tail of the g stays inside
+[ ]  3. thyrocare_0_2649  unit 'gm/dL' (last row): move the BOTTOM edge up until the grey table line is outside the box; the tail of the g stays inside
+[ ]  4. thyrocare_0_2838  Vitamin D range block (4 lines): move the TOP edge down until the heading 'Reference Range :' (including the tail of its g) is outside the box; the first line of the range stays inside
+[ ]  5. thyrocare_0_2838  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ]  6. thyrocare_0_2838  B-12 range ('Normal : 211 - 911 pg/ml'): move the TOP edge down until the heading 'Reference Range :' (including the tail of its g) is outside the box; the first line of the range stays inside
+[ ]  7. thyrocare_0_2841  unit 'gm/dL' (last row): move the BOTTOM edge up until the grey table line is outside the box; the tail of the g stays inside
+[ ]  8. thyrocare_0_2987  Vitamin D range block (4 lines): move the TOP edge down until the heading 'Reference Range :' (including the tail of its g) is outside the box; the first line of the range stays inside
+[ ]  9. thyrocare_0_3753  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 10. thyrocare_0_4468  TOTAL TRIIODOTHYRONINE (T3): move the TOP edge down until the blue table line above is outside the box
+[ ] 11. thyrocare_0_4557  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 12. thyrocare_0_4748  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 13. thyrocare_0_511  TOTAL TRIIODOTHYRONINE (T3): move the TOP edge down until the blue table line above is outside the box
+[ ] 14. thyrocare_0_5357  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 15. thyrocare_0_5896  Vitamin D range block (4 lines): move the TOP edge down until the heading 'Reference Range :' (including the tail of its g) is outside the box; the first line of the range stays inside
+[ ] 16. thyrocare_0_5928  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 17. thyrocare_0_6185  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 18. thyrocare_0_6222  B-12 range ('Normal : 211 - 911 pg/ml'): move the TOP edge down until the heading 'Reference Range :' (including the tail of its g) is outside the box; the first line of the range stays inside
+[ ] 19. thyrocare_0_640  THYROID STIMULATING HORMONE (TSH): move the LEFT edge left to the photo edge (drag it a little past the edge; makesense stops it there), so the half-cut letter is inside
+[ ] 20. thyrocare_0_657  unit 'gm/dL' (last row): move the BOTTOM edge up until the grey table line is outside the box; the tail of the g stays inside
+[ ] 21. thyrocare_0_6698  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 22. thyrocare_0_7075  THYROID STIMULATING HORMONE (TSH): move the BOTTOM edge up until the blue table line below is outside the box
+[ ] 23. thyrocare_0_7083  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 24. thyrocare_0_7219  TOTAL TRIIODOTHYRONINE (T3): move the TOP edge down until the blue table line above is outside the box
+[ ] 25. thyrocare_0_8231  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 26. thyrocare_0_8265  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 27. thyrocare_0_8491  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 28. thyrocare_0_9207  unit 'gm/dL' (last row): move the BOTTOM edge up until the grey table line is outside the box; the tail of the g stays inside
+[ ] 29. thyrocare_0_9445  value '21': move the BOTTOM edge up until the underline is outside the box; the digits stay inside
+[ ] 30. thyrocare_0_9445  B-12 range ('Normal : 211 - 911 pg/ml'): move the TOP edge down until the heading 'Reference Range :' (including the tail of its g) is outside the box; the first line of the range stays inside
+[ ] 31. thyrocare_0_9691  THYROID STIMULATING HORMONE (TSH): move the TOP edge down until the bottom of the line above (TOTAL THYROXINE (T4)) is outside the box

@@ -1,0 +1,89 @@
+annotation_id,image,page_id,field_id,class_id,class_name,test_row_id,x1,y1,x2,y2,raw_text,visibility_status,transcription_status,uncertainty_note,box_status,box_source
+thyrocare_0_5074-P1-patient_info,thyrocare_0_5074.jpg,P1,P1-patient_info,0,patient_info,,202,270,390,283,ASHIM KR SENGUPTA (25Y/M),visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-lab_comment,thyrocare_0_5074.jpg,P1,P1-lab_comment,7,lab_comment,,176,462,388,478,SUGGESTING THYRONORMALCY,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T01-test_name,thyrocare_0_5074.jpg,P1,P1-T01-test_name,2,test_name,P1-T01,65,402,287,417,TOTAL TRIIODOTHYRONINE (T3),visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T01-technology,thyrocare_0_5074.jpg,P1,P1-T01-technology,6,technology,P1-T01,383,397,428,408,C.L.I.A,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T01-value,thyrocare_0_5074.jpg,P1,P1-T01-value,3,value,P1-T01,505,394,521,406,76,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T01-unit,thyrocare_0_5074.jpg,P1,P1-T01-unit,4,unit,P1-T01,594,392,628,405,ng/dl,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T01-reference_range,thyrocare_0_5074.jpg,P1,P1-T01-reference_range,5,reference_range,P1-T01,650,392,695,403,60-200,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T02-test_name,thyrocare_0_5074.jpg,P1,P1-T02-test_name,2,test_name,P1-T02,67,421,228,435,TOTAL THYROXINE (T4),visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T02-technology,thyrocare_0_5074.jpg,P1,P1-T02-technology,6,technology,P1-T02,384,416,429,427,C.L.I.A,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T02-value,thyrocare_0_5074.jpg,P1,P1-T02-value,3,value,P1-T02,505,413,515,424,5,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T02-unit,thyrocare_0_5074.jpg,P1,P1-T02-unit,4,unit,P1-T02,594,410,627,424,µg/dl,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T02-reference_range,thyrocare_0_5074.jpg,P1,P1-T02-reference_range,5,reference_range,P1-T02,649,410,692,421,4.5-12,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T03-test_name,thyrocare_0_5074.jpg,P1,P1-T03-test_name,2,test_name,P1-T03,68,437,344,453,THYROID STIMULATING HORMONE (TSH),visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T03-technology,thyrocare_0_5074.jpg,P1,P1-T03-technology,6,technology,P1-T03,385,434,429,445,C.L.I.A,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T03-value,thyrocare_0_5074.jpg,P1,P1-T03-value,3,value,P1-T03,506,431,536,442,2.14,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T03-unit,thyrocare_0_5074.jpg,P1,P1-T03-unit,4,unit,P1-T03,594,428,639,441,µIU/ml,visible_complete,certain,,certain,manual
+thyrocare_0_5074-P1-T03-reference_range,thyrocare_0_5074.jpg,P1,P1-T03-reference_range,5,reference_range,P1-T03,650,428,697,439,0.3-5.5,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-patient_info,thyrocare_0_7635.jpg,P2,P2-patient_info,0,patient_info,,244,211,429,225,ASHIM SENGUPTA (58Y/M),visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T01-test_name,thyrocare_0_7635.jpg,P2,P2-T01-test_name,2,test_name,P2-T01,100,351,294,364,ALKALINE PHOSPHATASE,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T01-technology,thyrocare_0_7635.jpg,P2,P2-T01-technology,6,technology,P2-T01,498,350,600,365,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T01-value,thyrocare_0_7635.jpg,P2,P2-T01-value,3,value,P2-T01,680,352,697,363,67,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T01-unit,thyrocare_0_7635.jpg,P2,P2-T01-unit,4,unit,P2-T01,789,353,814,365,U/L,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T01-reference_range,thyrocare_0_7635.jpg,P2,P2-T01-reference_range,5,reference_range,P2-T01,886,352,948,366,45 - 129,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T02-test_name,thyrocare_0_7635.jpg,P2,P2-T02-test_name,2,test_name,P2-T02,99,372,248,385,BILIRUBIN - TOTAL,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T02-technology,thyrocare_0_7635.jpg,P2,P2-T02-technology,6,technology,P2-T02,498,371,600,385,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T02-value,thyrocare_0_7635.jpg,P2,P2-T02-value,3,value,P2-T02,679,372,712,386,0.57,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T02-unit,thyrocare_0_7635.jpg,P2,P2-T02-unit,4,unit,P2-T02,791,373,835,387,mg/dl,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T02-reference_range,thyrocare_0_7635.jpg,P2,P2-T02-reference_range,5,reference_range,P2-T02,888,373,941,385,0.3-1.2,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T03-test_name,thyrocare_0_7635.jpg,P2,P2-T03-test_name,2,test_name,P2-T03,99,393,251,406,BILIRUBIN -DIRECT,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T03-technology,thyrocare_0_7635.jpg,P2,P2-T03-technology,6,technology,P2-T03,498,392,601,405,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T03-value,thyrocare_0_7635.jpg,P2,P2-T03-value,3,value,P2-T03,681,392,714,406,0.18,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T03-unit,thyrocare_0_7635.jpg,P2,P2-T03-unit,4,unit,P2-T03,791,393,833,408,mg/dl,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T03-reference_range,thyrocare_0_7635.jpg,P2,P2-T03-reference_range,5,reference_range,P2-T03,888,393,927,405,< 0.3,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T04-test_name,thyrocare_0_7635.jpg,P2,P2-T04-test_name,2,test_name,P2-T04,99,415,274,429,BILIRUBIN (INDIRECT),visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T04-technology,thyrocare_0_7635.jpg,P2,P2-T04-technology,6,technology,P2-T04,498,413,595,426,CALCULATED,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T04-value,thyrocare_0_7635.jpg,P2,P2-T04-value,3,value,P2-T04,680,414,713,426,0.39,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T04-unit,thyrocare_0_7635.jpg,P2,P2-T04-unit,4,unit,P2-T04,791,414,833,428,mg/dl,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T04-reference_range,thyrocare_0_7635.jpg,P2,P2-T04-reference_range,5,reference_range,P2-T04,888,414,926,427,0-0.9,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T05-test_name,thyrocare_0_7635.jpg,P2,P2-T05-test_name,2,test_name,P2-T05,99,435,411,451,GAMMA GLUTAMYL TRANSFERASE (GGT),visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T05-technology,thyrocare_0_7635.jpg,P2,P2-T05-technology,6,technology,P2-T05,499,434,601,447,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T05-value,thyrocare_0_7635.jpg,P2,P2-T05-value,3,value,P2-T05,680,433,713,447,34.3,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T05-unit,thyrocare_0_7635.jpg,P2,P2-T05-unit,4,unit,P2-T05,791,434,813,448,U/l,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T05-reference_range,thyrocare_0_7635.jpg,P2,P2-T05-reference_range,5,reference_range,P2-T05,891,434,925,446,< 55,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T06-test_name,thyrocare_0_7635.jpg,P2,P2-T06-test_name,2,test_name,P2-T06,96,455,424,471,ASPARTATE AMINOTRANSFERASE (SGOT ),visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T06-technology,thyrocare_0_7635.jpg,P2,P2-T06-technology,6,technology,P2-T06,498,455,602,469,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T06-value,thyrocare_0_7635.jpg,P2,P2-T06-value,3,value,P2-T06,681,454,714,469,33.1,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T06-unit,thyrocare_0_7635.jpg,P2,P2-T06-unit,4,unit,P2-T06,792,455,813,468,U/l,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T06-reference_range,thyrocare_0_7635.jpg,P2,P2-T06-reference_range,5,reference_range,P2-T06,890,454,923,468,< 35,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T07-test_name,thyrocare_0_7635.jpg,P2,P2-T07-test_name,2,test_name,P2-T07,95,478,352,492,ALANINE TRANSAMINASE (SGPT),visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T07-technology,thyrocare_0_7635.jpg,P2,P2-T07-technology,6,technology,P2-T07,498,476,600,489,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T07-value,thyrocare_0_7635.jpg,P2,P2-T07-value,3,value,P2-T07,680,476,714,490,38.9,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T07-unit,thyrocare_0_7635.jpg,P2,P2-T07-unit,4,unit,P2-T07,792,476,813,490,U/l,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T07-reference_range,thyrocare_0_7635.jpg,P2,P2-T07-reference_range,5,reference_range,P2-T07,891,475,925,488,< 45,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T08-test_name,thyrocare_0_7635.jpg,P2,P2-T08-test_name,2,test_name,P2-T08,96,502,232,514,PROTEIN - TOTAL,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T08-technology,thyrocare_0_7635.jpg,P2,P2-T08-technology,6,technology,P2-T08,498,497,601,511,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T08-value,thyrocare_0_7635.jpg,P2,P2-T08-value,3,value,P2-T08,682,497,715,510,7.14,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T08-unit,thyrocare_0_7635.jpg,P2,P2-T08-unit,4,unit,P2-T08,792,497,835,512,gm/dl,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T08-reference_range,thyrocare_0_7635.jpg,P2,P2-T08-reference_range,5,reference_range,P2-T08,890,495,944,509,5.7-8.2,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T09-test_name,thyrocare_0_7635.jpg,P2,P2-T09-test_name,2,test_name,P2-T09,94,523,238,536,ALBUMIN - SERUM,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T09-technology,thyrocare_0_7635.jpg,P2,P2-T09-technology,6,technology,P2-T09,498,519,602,532,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T09-value,thyrocare_0_7635.jpg,P2,P2-T09-value,3,value,P2-T09,682,517,714,531,3.93,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T09-unit,thyrocare_0_7635.jpg,P2,P2-T09-unit,4,unit,P2-T09,793,516,835,532,gm/dl,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T09-reference_range,thyrocare_0_7635.jpg,P2,P2-T09-reference_range,5,reference_range,P2-T09,891,516,944,529,3.2-4.8,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T10-test_name,thyrocare_0_7635.jpg,P2,P2-T10-test_name,2,test_name,P2-T10,94,544,327,561,SERUM ALB/GLOBULIN RATIO,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T10-technology,thyrocare_0_7635.jpg,P2,P2-T10-technology,6,technology,P2-T10,498,540,595,554,CALCULATED,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T10-value,thyrocare_0_7635.jpg,P2,P2-T10-value,3,value,P2-T10,683,539,716,553,1.22,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T10-unit,thyrocare_0_7635.jpg,P2,P2-T10-unit,4,unit,P2-T10,793,539,830,553,Ratio,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T10-reference_range,thyrocare_0_7635.jpg,P2,P2-T10-reference_range,5,reference_range,P2-T10,891,536,942,550,0.9 - 2,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T11-test_name,thyrocare_0_7635.jpg,P2,P2-T11-test_name,2,test_name,P2-T11,93,567,234,580,SERUM GLOBULIN,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T11-technology,thyrocare_0_7635.jpg,P2,P2-T11-technology,6,technology,P2-T11,497,561,600,575,PHOTOMETRY,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T11-value,thyrocare_0_7635.jpg,P2,P2-T11-value,3,value,P2-T11,683,560,715,573,3.21,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T11-unit,thyrocare_0_7635.jpg,P2,P2-T11-unit,4,unit,P2-T11,794,559,840,575,gm/dL,visible_complete,certain,,certain,manual
+thyrocare_0_7635-P2-T11-reference_range,thyrocare_0_7635.jpg,P2,P2-T11-reference_range,5,reference_range,P2-T11,893,558,946,572,2.5-3.4,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-patient_info,thyrocare_0_532.jpg,P3,P3-patient_info,0,patient_info,,114,184,233,195,ASHIM SENGUPTA (58Y/M),visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-report_date,thyrocare_0_532.jpg,P3,P3-report_date,1,report_date,,207,807,267,816,12 Feb 2020,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T01-test_name,thyrocare_0_532.jpg,P3,P3-T01-test_name,2,test_name,P3-T01,27,286,172,297,25-OH VITAMIN D (TOTAL),visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T01-technology,thyrocare_0_532.jpg,P3,P3-T01-technology,6,technology,P3-T01,268,284,306,295,C.L.I.A,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T01-value,thyrocare_0_532.jpg,P3,P3-T01-value,3,value,P3-T01,406,284,420,294,21,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T01-unit,thyrocare_0_532.jpg,P3,P3-T01-unit,4,unit,P3-T01,481,283,516,294,ng/ml,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T01-reference_range,thyrocare_0_532.jpg,P3,P3-T01-reference_range,5,reference_range,P3-T01,26,309,168,354,"DEFICIENCY : <20 ng/ml
+INSUFFICIENCY : 20-<30 ng/ml
+SUFFICIENCY : 30-100 ng/ml
+TOXICITY : >100 ng/ml",visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T02-test_name,thyrocare_0_532.jpg,P3,P3-T02-test_name,2,test_name,P3-T02,26,402,106,412,VITAMIN B-12,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T02-technology,thyrocare_0_532.jpg,P3,P3-T02-technology,6,technology,P3-T02,270,401,303,410,C.L.I.A,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T02-value,thyrocare_0_532.jpg,P3,P3-T02-value,3,value,P3-T02,407,399,426,409,551,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T02-unit,thyrocare_0_532.jpg,P3,P3-T02-unit,4,unit,P3-T02,481,398,511,409,pg/ml,visible_complete,certain,,certain,manual
+thyrocare_0_532-P3-T02-reference_range,thyrocare_0_532.jpg,P3,P3-T02-reference_range,5,reference_range,P3-T02,27,425,143,435,Normal : 211 - 911 pg/ml,visible_complete,certain,,certain,manual

@@ -1,0 +1,31 @@
+image,field_id,side,pixels,box,reason,category
+thyrocare_0_1374.jpg,P2-T03-reference_range,right,1,moved,,still flagged
+thyrocare_0_2300.jpg,P2-T03-reference_range,right,1,moved,,cleared by correction
+thyrocare_0_2838.jpg,P3-T01-value,bottom,2,moved,,cleared by correction
+thyrocare_0_2838.jpg,P3-T01-reference_range,top,2,moved,,cleared by correction
+thyrocare_0_2885.jpg,P1-T01-reference_range,left,1,moved,,cleared by correction
+thyrocare_0_2987.jpg,P3-T01-reference_range,top,2,moved,,cleared by correction
+thyrocare_0_3558.jpg,P2-T03-reference_range,right,1,moved,,still flagged
+thyrocare_0_3753.jpg,P3-T01-value,bottom,5,moved,,cleared by correction
+thyrocare_0_3813.jpg,P2-T03-reference_range,right,1,moved,,still flagged
+thyrocare_0_4557.jpg,P3-T01-value,bottom,4,moved,,cleared by correction
+thyrocare_0_4748.jpg,P3-T01-value,bottom,3,moved,,cleared by correction
+thyrocare_0_5357.jpg,P3-T01-value,bottom,1,moved,,cleared by correction
+thyrocare_0_5896.jpg,P3-T01-reference_range,top,1,moved,,cleared by correction
+thyrocare_0_5928.jpg,P3-T01-value,bottom,1,moved,,cleared by correction
+thyrocare_0_6185.jpg,P3-T01-value,bottom,1,moved,,cleared by correction
+thyrocare_0_6698.jpg,P3-T01-value,bottom,6,moved,,cleared by correction
+thyrocare_0_7083.jpg,P3-T01-value,bottom,2,moved,,cleared by correction
+thyrocare_0_8231.jpg,P3-T01-value,bottom,1,moved,,cleared by correction
+thyrocare_0_8265.jpg,P3-T01-value,bottom,1,moved,,cleared by correction
+thyrocare_0_8302.jpg,P2-T03-reference_range,right,1,moved,,cleared by correction
+thyrocare_0_8302.jpg,P2-T06-unit,bottom,1,moved,,cleared by correction
+thyrocare_0_8491.jpg,P3-T01-value,bottom,2,moved,,cleared by correction
+thyrocare_0_9047.jpg,P2-T03-reference_range,right,1,moved,,still flagged
+thyrocare_0_9108.jpg,P1-T03-technology,left,4,moved,,cleared by correction
+thyrocare_0_9445.jpg,P3-T01-value,bottom,3,moved,,cleared by correction
+thyrocare_0_1374.jpg,P2-T03-reference_range,right,1,final,"Accepted: the mark past the right edge is an ink blot printed against the 3, which is fully inside the box",accepted
+thyrocare_0_3558.jpg,P2-T03-reference_range,right,1,final,"Accepted: the mark past the right edge is an ink blot printed against the 3, which is fully inside the box",accepted
+thyrocare_0_3813.jpg,P2-T03-reference_range,right,1,final,"Accepted: the mark past the right edge is an ink blot printed against the 3, which is fully inside the box",accepted
+thyrocare_0_9047.jpg,P2-T03-reference_range,right,1,final,"Accepted: the mark past the right edge is an ink blot printed against the 3, which is fully inside the box",accepted
+thyrocare_0_9207.jpg,P2-T03-reference_range,right,1,final,"Accepted: the mark past the right edge is an ink blot printed against the 3, which is fully inside the box",accepted

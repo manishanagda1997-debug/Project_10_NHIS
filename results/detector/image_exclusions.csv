@@ -1,0 +1,13 @@
+grouping,group,images,images_left_out_of_training,uncertain_boxes_left_out_of_scoring
+split,test,20,0,0
+split,train,65,0,0
+split,validation,15,0,0
+fold_P1,held_out,41,0,0
+fold_P1,train,32,0,0
+fold_P1,validation,7,0,0
+fold_P2,held_out,17,0,0
+fold_P2,train,51,0,0
+fold_P2,validation,12,0,0
+fold_P3,held_out,22,0,0
+fold_P3,train,47,0,0
+fold_P3,validation,11,0,0

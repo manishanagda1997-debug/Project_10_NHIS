@@ -1,0 +1,57 @@
+{
+ "created_utc": "2026-12-10 11:43",
+ "ultralytics": "8.4.215",
+ "torch": "2.14.1+cu130",
+ "gpu": "Tesla T4",
+ "chosen_model": "YOLO26n",
+ "chosen_run": "YOLO26n_main_s42",
+ "threshold": 0.7,
+ "seed_spread": 0.01573695411196141,
+ "train_settings": {
+  "imgsz": 1088,
+  "batch": 8,
+  "nbs": 8,
+  "epochs": 150,
+  "patience": 30,
+  "seed": 42,
+  "deterministic": true,
+  "optimizer": "AdamW",
+  "lr0": 0.000833,
+  "momentum": 0.9,
+  "warmup_bias_lr": 0.0,
+  "fliplr": 0.0,
+  "flipud": 0.0,
+  "mosaic": 0.0,
+  "close_mosaic": 0,
+  "degrees": 0.0,
+  "scale": 0.25,
+  "translate": 0.1,
+  "mixup": 0.0,
+  "copy_paste": 0.0,
+  "cache": false,
+  "workers": 2
+ },
+ "run_code": {
+  "src/detector.py": "6a785bab926308962d51e0c0005add880ba80e4cf8420d64e5d582a1daf96ee7",
+  "training_code": "98597da3357153c2a36d170a57f07ed0c5ffc6756836b2ad52d902afb7b5aa36",
+  "ultralytics": "8.4.215",
+  "torch": "2.14.1+cu130"
+ },
+ "weights_sha256": {
+  "YOLO26n_main_s42": "9464f5761f672e1e685c3e5c4064ece78e62d825cf7c90afb0fb0c3ff0d68720",
+  "YOLO26s_main_s42": "2547ad05441e0afa8b2592ce508701d04845285b69ef1391e496ca56350e99eb",
+  "YOLO11n_main_s42": "30fd9b83229fce70c8d88e70331979394f1e5cc1d7742b219eb48015b2ccfa8f",
+  "YOLO11s_main_s42": "7bd314d427eb93c9a27f900b76d700141df9b6cfa0af159182985e81c2374a06",
+  "YOLO26n_main_s1": "d84e5612fd16e0c2407f34f62128c96e34927dcd94862433687123e0122cdc88",
+  "YOLO26n_main_s2": "0acad5fad17ab5e672789608392910de0f7795a4013e644d12bf77d57975d6ff"
+ },
+ "code_sha256": {
+  "src/detector.py": "6a785bab926308962d51e0c0005add880ba80e4cf8420d64e5d582a1daf96ee7",
+  "notebook_cells": "fb9b99112b06d004bdc849d43f815b9aa1bbc2f337a95525eff72e3df4f162eb"
+ },
+ "inputs_sha256": {
+  "data/splits/split_lock.json": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "results/detector/preparation.json": "961062fe543e9b98723ed90096467d92f3dc96c15917f7948f1b15bc0e7abd53",
+  "results/detector/dataset_manifest.csv": "ebf6a4528457108fe0886b96612df6e561951afe079827ec041ceebbed7af401"
+ }
+}

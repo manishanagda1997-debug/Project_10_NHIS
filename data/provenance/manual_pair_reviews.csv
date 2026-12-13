@@ -1,0 +1,6 @@
+image_a,image_b,relation,decision,reason
+thyrocare_0_2691.jpg,thyrocare_0_511.jpg,lineage,unresolved,"Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+thyrocare_0_2691.jpg,thyrocare_0_9447.jpg,lineage,unresolved,"Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+thyrocare_0_511.jpg,thyrocare_0_9833.jpg,lineage,unresolved,"Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+thyrocare_0_912.jpg,thyrocare_0_9447.jpg,lineage,unresolved,"Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."
+thyrocare_0_9447.jpg,thyrocare_0_9833.jpg,lineage,unresolved,"Insufficient photo-specific evidence: low fine-detail correlation, possibly from zoom or from a separate photo."

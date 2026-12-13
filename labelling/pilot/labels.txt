@@ -1,0 +1,8 @@
+patient_info
+report_date
+test_name
+value
+unit
+reference_range
+technology
+lab_comment

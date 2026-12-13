@@ -1,0 +1,632 @@
+{
+ "run_id": "20261211T062610Z-e90036",
+ "complete": true,
+ "created_utc": "2026-12-11 06:31:39",
+ "files": [
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/detector/per_class.csv",
+   "bytes": 428,
+   "sha256": "84a1bfb89afd103831fdf7c5d82f994e76390dbed891befd8f149ee4c3d3fe64"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/detector/prediction_table.csv",
+   "bytes": 61025,
+   "sha256": "11f7370fb241228029a00171b53a0dc349a7ce473f33a131e9392a3591046cc7"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/detector/raw.csv",
+   "bytes": 85104,
+   "sha256": "fe981d40d6d178c7f83d2ad2c709c6b66176fc9eb6a26f9ac35c1689ee1b179f"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/detector/truth_table.csv",
+   "bytes": 62440,
+   "sha256": "40de33f97eb44c85aa97001346dd2befdcea3926883089b16f8d70fd78359a92"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/inputs_sha256.json",
+   "bytes": 5839,
+   "sha256": "3d2be3e3df8f23ba859ef050bdc7aa098e06a8ae471c003a9ce04fc7cbaf3c1e"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/association.csv",
+   "bytes": 14500,
+   "sha256": "b45252ee699f5f3fcbd59eb30c8160f34d0028e5ba7516610765b1b9c14c49b2"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/box_counts.csv",
+   "bytes": 130,
+   "sha256": "22169c76e5e2b525160a51a996911a0f7b49768299965039a2792aaca44edda5"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/cell_table.csv",
+   "bytes": 206,
+   "sha256": "c1f9a686aecd6e6c874f0380a6bef8dc41c0074554f5cdeda3c7c05213dafd5f"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/cells.csv",
+   "bytes": 18421,
+   "sha256": "0e7c60b150b6954151a7f30a958676fe78acce3388d79b58d05d9a6452442767"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/end_to_end.csv",
+   "bytes": 553,
+   "sha256": "6f94af0ca89ac3e68f38252c7f0682293a0c6feab1e74cf530c16479b9775b1d"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/fields.csv",
+   "bytes": 99209,
+   "sha256": "676538a8c275dbf2a4a514ce3ac0f0e3aeaf8945d5fc2e6bf59f9da77c0a946b"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/labelled_counts.csv",
+   "bytes": 173,
+   "sha256": "d0e35caeb29f4eada17acd89be30c46059e7793809242bf3ab1196b55b66612e"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/per_photo.csv",
+   "bytes": 2084,
+   "sha256": "d98d38afe0cf1fd22b3515212a5acc67b256d4cd02a8ca7a874ee6b9c8309618"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/recovery.csv",
+   "bytes": 3554,
+   "sha256": "8df760200af2547bed3ee61bd6e55645ba0ee472705abe23ef5cf7a915bcc45d"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/report_fields.csv",
+   "bytes": 2754,
+   "sha256": "e298116737d27a856730429138da49a57fe39c27bd61a4c16cbe490ee86ef711"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/scored.csv",
+   "bytes": 100978,
+   "sha256": "86361cad4d9d4f07b2fad3406a7ec355d6b3b32d23dfd5e4a5de45b6609fd885"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/tests.csv",
+   "bytes": 14081,
+   "sha256": "7006113edd0f7285501f6f7dd84a7867d876e9e3c911b4acb4b5338fc7062a71"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/timing.csv",
+   "bytes": 2414,
+   "sha256": "000ea5966ad46e2073ef4be8112654a12f4791079497ed689b1702201bf22762"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/pipeline/wrong_cells.csv",
+   "bytes": 13324,
+   "sha256": "73f06b5e21262518061d953a9e9bd2d51ff24c7bedb9168207aa276f4998ed77"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/reader/field_reads.csv",
+   "bytes": 96263,
+   "sha256": "5335cd323fa5eda7106c382f9d9e02ee4795cdca85af91b7f8a020049d2c6e45"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/reader/flags.csv",
+   "bytes": 568,
+   "sha256": "f73b486723584f13466f0c7eb9fb8e9917a9de2253c6c59ab9182db34afcf22a"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/reader/summary.csv",
+   "bytes": 547,
+   "sha256": "8a6f448e2a4bf5a095e73ed5d8ba9653882dd70b1272e5197d5ba50acb95b39c"
+  },
+  {
+   "path": "lab-report-ocr/results/final_test/run_20261211T062610Z-e90036/summary.json",
+   "bytes": 1932,
+   "sha256": "fc02facb5c5ca072382fd678a472ec57cb090567dc1cdeade1cd7021e0c96a42"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/data.yaml",
+   "bytes": 276,
+   "sha256": "8adc86802fc44af0af6d31e8543a628bb8a350569d71d298e0227b24f8618ce1"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_1374.jpg",
+   "bytes": 73532,
+   "sha256": "953524cb5cbb61882cdc6ccf37e78423a027d81f2e012d1f5d9840544222fda1"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_2505.jpg",
+   "bytes": 59520,
+   "sha256": "4e9bca9d25fc9b07563336fda5392eb5a24a07aacaf45057d46c7b509a71d80e"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_2649.jpg",
+   "bytes": 68571,
+   "sha256": "4791ad419d9d2b743ed62d311b40c40b02fe3b45ec54eba5d2e4ba9d66922595"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_2987.jpg",
+   "bytes": 59214,
+   "sha256": "c00c18a0df2627954b7b4039a107b7bdfe7f9fdcccdbe36b99ea6293bfcdea8f"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_3333.jpg",
+   "bytes": 58267,
+   "sha256": "d2cb213298faa54728c64ee86541c00bb44a59c5a2e9a5d3a8e4f1b41feeae96"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_3753.jpg",
+   "bytes": 58371,
+   "sha256": "8b99352cf1b236a106960eb3c199ce088910a4d99a5a66c446acefe473c5b4de"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_3813.jpg",
+   "bytes": 74629,
+   "sha256": "c6c786b8e34d7a1d9b637e84508835355d01a90409122deaefa0d8fde783c83a"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_4385.jpg",
+   "bytes": 60479,
+   "sha256": "21c363de9b4391445ab5896c35cdbb982b4837adb40a559b0b3064e9a519ff5b"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_4498.jpg",
+   "bytes": 61620,
+   "sha256": "7d63c627810afc1326648af0bd4867ceff5563910e1dcfc5f804cae4cfa38327"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_4557.jpg",
+   "bytes": 55541,
+   "sha256": "f954e0d83216b061c7bb1745ca3cbad0b32a9fe8303faf60bcfcec1381403107"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_5608.jpg",
+   "bytes": 57543,
+   "sha256": "ae09409046735a1aae1014ecdf6730782a2eff447dd253814237ce428377f27d"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_657.jpg",
+   "bytes": 68488,
+   "sha256": "35cfaa3a4b49334c52cb1de23c56f76f9898450291f0a93bcbd7d6f73f83368b"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_6716.jpg",
+   "bytes": 54001,
+   "sha256": "26792f68920c825315a4b94b32323c089eb2c4510e96566051c39274cd0ac686"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_7083.jpg",
+   "bytes": 59694,
+   "sha256": "74ce463e0509866367ef7d4842ad9d2ca5bab706aad1e530ba05e8fd3ddbb8db"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_7805.jpg",
+   "bytes": 52459,
+   "sha256": "a0473844c74058ecf52de3cb83024900c82b52cd1bbbf6d67a90387761ef18d9"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_9076.jpg",
+   "bytes": 59006,
+   "sha256": "7d756732afc31b00fe122918ccd39340806b456e151685eb08c6ecd3566c594c"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_9445.jpg",
+   "bytes": 57444,
+   "sha256": "cf3e6058991e9ee24d2e063f6f617cc1ada099c2a81e9e07231e1623f480bc34"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_9447.jpg",
+   "bytes": 53711,
+   "sha256": "e78f67665e8ed94750cfd6e70213673ffb25d08855e1f7078b24ec1c7e5797ad"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_9575.jpg",
+   "bytes": 55155,
+   "sha256": "6c6bf819167961a7119c159cb9e95e43a7305630f88e4fce8e71e226fc9eeee2"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/images/val/thyrocare_0_9833.jpg",
+   "bytes": 56374,
+   "sha256": "5319e4772ed4e54c334d731329034ffd095d98127bbca7da3c67ba1f22cb8dd9"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val.cache",
+   "bytes": 14564,
+   "sha256": "13d255acd200b49f8e19e919a31e1ae77b3583db341541c7e62c756161c2dc7c"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_1374.txt",
+   "bytes": 2128,
+   "sha256": "0e49ed6d40a5b260ef3976e74074a375f749a4bb5d9edf68ed5b88672e909d3b"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_2505.txt",
+   "bytes": 646,
+   "sha256": "cd7090916bb4622557d482935ce62e424c01fe2c677852a88ed69f619475f784"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_2649.txt",
+   "bytes": 2128,
+   "sha256": "0f3276eddc64028654dd460dd2726e2d2bd15478328b23800b2c0b2e48bb2145"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_2987.txt",
+   "bytes": 456,
+   "sha256": "aae0b88a0c511888ce31c5accdd0d743c74e4633f9602fc8a9949fc9241fa152"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_3333.txt",
+   "bytes": 646,
+   "sha256": "00a2d36545d4963b8a7988267185ce5cb6a3df7305ceed703e0f588dbbc07c79"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_3753.txt",
+   "bytes": 456,
+   "sha256": "36d9f903f20bcd80a9ff25619ee5d46727a1adce40839576808b29b4a0158f79"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_3813.txt",
+   "bytes": 2128,
+   "sha256": "4497fd7e22500462eb052133d8ff38ead998262cc416c333b93c2870276e2842"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_4385.txt",
+   "bytes": 646,
+   "sha256": "a0331ce712a28cb7385b8be35754818e19280acde7695010942dbfc4ea20cccb"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_4498.txt",
+   "bytes": 646,
+   "sha256": "99e2f8bf1ff0e474703348b064ae90c8348c07737fc10f39ba620ebef35e2d1d"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_4557.txt",
+   "bytes": 456,
+   "sha256": "16ecd2255dbabf0b08b64131e5a19f8c17d28eaf1f9dc61e0e2e9a693ddd8bd3"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_5608.txt",
+   "bytes": 456,
+   "sha256": "9c798ff3aa04ad9103ed4cee98c2166391ea42d47c150f4dd05050382e93380f"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_657.txt",
+   "bytes": 2128,
+   "sha256": "42307a505fbebd148bc08303c10de3100b37c21faa98fb746cec63c59e655210"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_6716.txt",
+   "bytes": 646,
+   "sha256": "89d0cb3d9b6d623aa1839af335a9d3b74569a8d0b4466c27d8b1a8d44d71d876"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_7083.txt",
+   "bytes": 456,
+   "sha256": "efaf6da13f77f9555e6bfc04d7fd36024550c1bc635691fb3138d74545a4cfb8"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_7805.txt",
+   "bytes": 646,
+   "sha256": "fb1df1c370b75f0b174604172da9d4d3c1771258bb96261624a8ad2b01849a07"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_9076.txt",
+   "bytes": 646,
+   "sha256": "a516a347566a9949f4ac8c07fedc67573a4adc076d0235fd9f615c8d1ade2b55"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_9445.txt",
+   "bytes": 456,
+   "sha256": "b5f11d25b472815a6ccc587236e2b705892d411081ae902b2756e79a3900fc83"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_9447.txt",
+   "bytes": 646,
+   "sha256": "622de858b923d6b34ab9ec8f728b607a2c460d6c41d54fcb620fcf4a16479b31"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_9575.txt",
+   "bytes": 646,
+   "sha256": "08500020904dd19f6dd8920ca2675c4363b60f51d0c67a8f0f9a573d0e60d446"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/detector/dataset/labels/val/thyrocare_0_9833.txt",
+   "bytes": 646,
+   "sha256": "92d086461c8d95c5840254f36ad9b2d259c252939d90f9388ee31ba0b8692692"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_1374_boxes.jpg",
+   "bytes": 184896,
+   "sha256": "e3bee4667a88d1ca8aafc51177126185d43a9418279ea87dcf9625ea21789676"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_1374_fields.csv",
+   "bytes": 12084,
+   "sha256": "1e3f9eec5c8da31ba2b991543fbec4ceed7f48c091c6ecc3782ee0535b23a004"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_1374_tests.csv",
+   "bytes": 1638,
+   "sha256": "a55248b94247aa0c49d80578e8519b646af487854e3df31c89d92573049c7c4f"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2505_boxes.jpg",
+   "bytes": 122833,
+   "sha256": "cd61a7733b4d40d7c0a8ea700d31737574f191716ae365cb4d8e14eb2dd54140"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2505_fields.csv",
+   "bytes": 3725,
+   "sha256": "1ee8ac3c0760c11cbc6e47f9006e9f69ad7b3283bab9aae63ad2cab00770f403"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2505_tests.csv",
+   "bytes": 678,
+   "sha256": "72fd2f74f5518a5f2cdcd2d1c3c39aac37481d5f8132da68ecd868816aae8e97"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2649_boxes.jpg",
+   "bytes": 170773,
+   "sha256": "6f2d3cafbc6562db2c717e6feffa000f45db53e5c55b35e48ddaacad4cc51ab2"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2649_fields.csv",
+   "bytes": 12078,
+   "sha256": "fe5ac3e09c5425f6480764f95c2f55e6fa44e847a02e84a5d0543f41d2539a12"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2649_tests.csv",
+   "bytes": 1618,
+   "sha256": "b04b45731259a74b6678c1f2e06af32272592ab0a0088dc47a3b6d61f9cb7d36"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2987_boxes.jpg",
+   "bytes": 120926,
+   "sha256": "695285518a49a459dc9041c36cbe394a970ed9979a4bca518a9fc8ebd6e72f3b"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2987_fields.csv",
+   "bytes": 2859,
+   "sha256": "895379a434f6526a634e49e3d4a77dc492e1a8cd3c8c394ada581ab5ce83a5de"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_2987_tests.csv",
+   "bytes": 658,
+   "sha256": "1a510f423d7b73c815c8c29595c2e1cc50e86cae49e7fa20855e1406366c6e11"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3333_boxes.jpg",
+   "bytes": 119799,
+   "sha256": "a8736f6c782ec6bfbc872d791f4ee66a11912ea04ad2dcf2e9338f6790571015"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3333_fields.csv",
+   "bytes": 3705,
+   "sha256": "91d766cd7a16c3ba5aaf79ddb840ad9b3e8547d6b6da7df0f4c66fb4e97985e0"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3333_tests.csv",
+   "bytes": 713,
+   "sha256": "0a1acc0160e91110737ea22a39b6d04fd677aa5a74e5b642657e55cce5254331"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3753_boxes.jpg",
+   "bytes": 117283,
+   "sha256": "e6193aed16be64847504eead1173da887009ceb15a68d1782522b47487cac775"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3753_fields.csv",
+   "bytes": 2543,
+   "sha256": "ae9de6cb59eced6a95354ba529b15ffd2cab566d151a2411a6d34a873a05908a"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3753_tests.csv",
+   "bytes": 609,
+   "sha256": "f56d559d66171648aa09ee5c886929a464c451c28c9ff812dc0ccd0cee142a49"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3813_boxes.jpg",
+   "bytes": 189102,
+   "sha256": "192f19fec21bde3b6f178a41237d6f59b177b23f89a9012c8ddfd67bfb40438e"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3813_fields.csv",
+   "bytes": 12053,
+   "sha256": "a2fdc3e6f6b27a96fcafe8b1e541cff7fd7f4c506569ba1e2eec736bda5764cc"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_3813_tests.csv",
+   "bytes": 1590,
+   "sha256": "5f6f39fde4ece62313f41e2412f7259b3f6ac2ddee5336a5adeb86bce53f7a2a"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4385_boxes.jpg",
+   "bytes": 123866,
+   "sha256": "7450348cb79601bc56d6c17fa614b18fb6690012b303e7cf4596ed39d8e9c56f"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4385_fields.csv",
+   "bytes": 3694,
+   "sha256": "4558437f612cef21ddc392b30100aecfcd27c382cc5b934883545a40d0d9e245"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4385_tests.csv",
+   "bytes": 721,
+   "sha256": "be2728f8496f33b7bdbd57ef417b2ef946cf60f64f704e294b914614dfbc7255"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4498_boxes.jpg",
+   "bytes": 127726,
+   "sha256": "b3404af56d6c27fd3fff323eeddea235d3a6c181ef723e15f306deeb90d78bb6"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4498_fields.csv",
+   "bytes": 3688,
+   "sha256": "3c54f17ea12c501ed2039d75ee082e7a5c92d6d57903fc71ffcf9c910cdbe5cb"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4498_tests.csv",
+   "bytes": 707,
+   "sha256": "f699b3d587acf56876c49180ad14611c27d05475820a557030714262bf1b6f93"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4557_boxes.jpg",
+   "bytes": 112790,
+   "sha256": "650ab6b885a1ee5b1b42519d7c866ca9d305f41a226bbb277ef09101d857a49a"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4557_fields.csv",
+   "bytes": 2874,
+   "sha256": "6d56e5a4cd08508a66cd220d0ebb366b96c3b62700165c8d0ab40860948c318c"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_4557_tests.csv",
+   "bytes": 635,
+   "sha256": "c9fa8fefb5644d5a318fb74dc16fa39019374e9d603f6bd155ec1f029c10c06d"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_5608_boxes.jpg",
+   "bytes": 115294,
+   "sha256": "ac14e952afe51c078b34e93994e4924b1600e2f5c57daf2bad22129dc85f305d"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_5608_fields.csv",
+   "bytes": 2359,
+   "sha256": "9b73be62cac447f6893671dff93de6371414ff629e9e908d7e432b7a6a76ec4a"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_5608_tests.csv",
+   "bytes": 609,
+   "sha256": "a7d94247b28e06e5d66edf19a5972ae08f2967250a77c1ad4622c313f1c4f069"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_657_boxes.jpg",
+   "bytes": 175775,
+   "sha256": "dfbd3b6b6cae02d2e8487b91060a7807aab23019cda8cc6cd429e65f9c8f1c6c"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_657_fields.csv",
+   "bytes": 11980,
+   "sha256": "6aafffc7d8bda437eed2bdeb84f2986c18f4084fd826f7c3e31863bd4d6efbd4"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_657_tests.csv",
+   "bytes": 1610,
+   "sha256": "04b42c14613b9c861bb4ced18f1eb07f73afc30499d8671f42ac671e07bae7dc"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_6716_boxes.jpg",
+   "bytes": 110899,
+   "sha256": "335302884a031505d48205741ba07eec2435a0c3ad19c6723c2b709d9ee42286"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_6716_fields.csv",
+   "bytes": 3714,
+   "sha256": "34e0b5df9053e9307ee633da837b9291a6c903cb4b7148e7180913b482829fc4"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_6716_tests.csv",
+   "bytes": 720,
+   "sha256": "e0b863d4857aa57e0bcf1868db6dc5e333917e69284302a1f3c9cf003a098964"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_7083_boxes.jpg",
+   "bytes": 121405,
+   "sha256": "8cd30dfa717a8531626c1eb21c4e9042054b225d997b6c57557004029ddb46bd"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_7083_fields.csv",
+   "bytes": 2849,
+   "sha256": "08bc85ca665ade6a4d37bb00e03b77f8cdef66d47a242978ecc9b40c7443a8df"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_7083_tests.csv",
+   "bytes": 635,
+   "sha256": "bd148ccdc6db8994e3809d201d572654334971217b9ce9932fe1845ed32caa66"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_7805_boxes.jpg",
+   "bytes": 108726,
+   "sha256": "bf9cc5516dbb9613dc8fb60d99901f187413f175c690c39839ae04fa7f9bfeb7"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_7805_fields.csv",
+   "bytes": 3725,
+   "sha256": "23ee656882526482afb1d5f282a1f249f179d52f16603fe23722c3e0022c1de8"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_7805_tests.csv",
+   "bytes": 711,
+   "sha256": "083a952050bcdc958dfe7d9e89f6bd313cc450133867edef76a3e55ad023ae30"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9076_boxes.jpg",
+   "bytes": 120912,
+   "sha256": "1f2600bd11f7cc4b7c6d20542200fade7f4bcf58c31c18a70ff348d63ca60aef"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9076_fields.csv",
+   "bytes": 3729,
+   "sha256": "12567155d6796ff0109cc4c4dfabbcb9c4ab0a68eae8cb87dce7556e2b165608"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9076_tests.csv",
+   "bytes": 716,
+   "sha256": "e7fca307ff607acaa6040c5d99ad56d4bc98b5f94e5bcd4f68f979bb6f51f6e4"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9445_boxes.jpg",
+   "bytes": 116828,
+   "sha256": "90e05ca148ab7e154c855f9f4b1ec5e1212b21d438e5413f0d6365259f182ee5"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9445_fields.csv",
+   "bytes": 2858,
+   "sha256": "f5155d00a43804f5415a775a064b3b0a3cf6f2903c295ea29774a362a4d3b9bc"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9445_tests.csv",
+   "bytes": 648,
+   "sha256": "206add7dc0b9c87e316ce02fd0e3ecdcee3ccc6cb5c346a3fed6b17d42268933"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9447_boxes.jpg",
+   "bytes": 113230,
+   "sha256": "eca76d3845d4d56f838e55bf2444f73384cfb3d91d248aaffbfdee3db5862002"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9447_fields.csv",
+   "bytes": 3729,
+   "sha256": "f145db775646cb72652d9aa1809980a3e5986f0075f7847c0b2a7f718f9a3a08"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9447_tests.csv",
+   "bytes": 670,
+   "sha256": "0c7ad5d2264b5e03617a6edd68ff2cfe15d435a7de5e08f5b9bab287ed1476da"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9575_boxes.jpg",
+   "bytes": 114681,
+   "sha256": "9883e5ed0ba46bed098a53f919ea532a343cee1e522d6ccc817e8ea64cff5528"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9575_fields.csv",
+   "bytes": 3723,
+   "sha256": "6ca7e2e0a8fbb074f9f3f7dcb5516c7ccfb88112a0bb04d23ceae02fbe74dd2c"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9575_tests.csv",
+   "bytes": 681,
+   "sha256": "95591e5fe979ff8650ff2e690936a2616deed056e47c14e02129b2ce5fdaaca6"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9833_boxes.jpg",
+   "bytes": 115385,
+   "sha256": "afbc198fc0a442269289c5a5ddaf9a70f7beb5cb1b1f6ddf6b45fcaf1759e07f"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9833_fields.csv",
+   "bytes": 3710,
+   "sha256": "490195b1519540f9d000c00c4b0ab2c302964bf2b46473aebc6e8b3b35372275"
+  },
+  {
+   "path": "run_outputs/final_test/run_20261211T062610Z-e90036/pipeline/thyrocare_0_9833_tests.csv",
+   "bytes": 687,
+   "sha256": "e9f31efa7d9e1c1679cedcf20f21e800ee0fbbc6544aab686fe4dd2ccd1e9fbb"
+  }
+ ]
+}

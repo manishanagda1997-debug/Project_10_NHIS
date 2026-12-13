@@ -1,0 +1,5 @@
+run,single_lines_before_cap,training_lines,unique_texts,texts_repeated,lines_with_micro,unique_texts_with_micro,lines_without_lstmf,held_out_boxes,held_out_boxes_with_unseen_text,held_out_unseen_texts
+main,1543,680,85,74,20,2,0,,,
+without_P1,982,522,59,54,0,0,0,697.0,574.0,26.0
+without_P2,759,270,44,33,20,2,0,952.0,935.0,52.0
+without_P3,1345,588,69,63,20,2,0,264.0,198.0,28.0

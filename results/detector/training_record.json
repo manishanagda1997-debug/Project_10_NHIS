@@ -1,0 +1,58 @@
+{
+ "created_utc": "2026-12-12 13:58",
+ "ultralytics": "8.4.215",
+ "torch": "2.14.1+cu130",
+ "gpu": "Tesla T4",
+ "chosen_model": "YOLO26n",
+ "chosen_run": "YOLO26n_main_s42",
+ "threshold": 0.46,
+ "seed_spread": 0.01573695411196141,
+ "train_settings": {
+  "imgsz": 1088,
+  "batch": 8,
+  "nbs": 8,
+  "epochs": 150,
+  "patience": 30,
+  "seed": 42,
+  "deterministic": true,
+  "optimizer": "AdamW",
+  "lr0": 0.000833,
+  "momentum": 0.9,
+  "warmup_bias_lr": 0.0,
+  "fliplr": 0.0,
+  "flipud": 0.0,
+  "mosaic": 0.0,
+  "close_mosaic": 0,
+  "degrees": 0.0,
+  "scale": 0.25,
+  "translate": 0.1,
+  "mixup": 0.0,
+  "copy_paste": 0.0,
+  "cache": false,
+  "workers": 2
+ },
+ "run_code": {
+  "src/detector.py": "11fd2a657df24add2b5d2a7d3a09ee5818c84954bd6f229068a64e402b95fd09",
+  "training_code": "98597da3357153c2a36d170a57f07ed0c5ffc6756836b2ad52d902afb7b5aa36",
+  "ultralytics": "8.4.215",
+  "torch": "2.14.1+cu130"
+ },
+ "weights_sha256": {
+  "YOLOv3u_main_s42": "a78f60e64443ebb64b568f6bda39c5e72099ef614e9ece1583a730387832e9df",
+  "YOLO26n_main_s42": "a29b16d8b55bbe5c809ebb7983e48d8a15443d06cf3a54881689d0f15484e52a",
+  "YOLO26s_main_s42": "da43c5cab0dfba2915d916deac6274e3a8ca6c360df242e6ea2e4bc22cbe1f2c",
+  "YOLO11n_main_s42": "e5a1ff6d11d5d8f772f455c10521e1f2268d4c928c53e79a02d4a0e7b97a38d1",
+  "YOLO11s_main_s42": "5bddde86e7e012c4567754c741289cb650882504945fdb24fc98ca3df04b3606",
+  "YOLO26n_main_s1": "a836bbeeb3bfca932fa2f7e287675b5d95ea78c581cbaa58873dfa985a1ed4eb",
+  "YOLO26n_main_s2": "32155feace0af780e659cea261d2e4ba1284707551590bc74e69f01ddce464fe"
+ },
+ "code_sha256": {
+  "src/detector.py": "11fd2a657df24add2b5d2a7d3a09ee5818c84954bd6f229068a64e402b95fd09",
+  "notebook_cells": "26a272b816114ae20aa885b7666c550eb975ad8a7c75e5d7c69b4d9342694154"
+ },
+ "inputs_sha256": {
+  "data/splits/split_lock.json": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "results/detector/preparation.json": "cd32334d51c0399544e50ec9afe1b81ff237927cf4c543d5b01d31120423a0ba",
+  "results/detector/dataset_manifest.csv": "ebf6a4528457108fe0886b96612df6e561951afe079827ec041ceebbed7af401"
+ }
+}

@@ -1,0 +1,13 @@
+scenario,split,associated,associated_correct,orphan_fields,rows,association_accuracy_assigned,association_coverage,complete,orphan recovery,partial,lost
+all boxes,development,1156,1156,0,289,1.0,1.0,289,0,0,0
+all boxes,validation,260,260,0,65,1.0,1.0,65,0,0,0
+one field box missing,development,3257,3257,16,867,1.0,0.9951115184845707,656,0,211,0
+one field box missing,validation,730,730,5,195,1.0,0.9931972789115646,145,0,50,0
+one test name missing,development,2634,2634,834,867,1.0,0.759515570934256,618,141,108,0
+one test name missing,validation,588,588,192,195,1.0,0.7538461538461538,138,33,24,0
+a whole test row missing,development,2634,2634,54,867,1.0,0.9799107142857143,618,0,54,195
+a whole test row missing,validation,588,588,12,195,1.0,0.98,138,0,12,45
+a value and a unit missing in two rows,development,3078,3078,0,867,1.0,1.0,477,0,390,0
+a value and a unit missing in two rows,validation,690,690,0,195,1.0,1.0,105,0,90,0
+technology column two lines lower,development,1156,1156,0,289,1.0,1.0,289,0,0,0
+technology column two lines lower,validation,260,260,0,65,1.0,1.0,65,0,0,0

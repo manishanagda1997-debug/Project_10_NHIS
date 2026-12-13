@@ -1,0 +1,120 @@
+{
+ "run_id": "20261211T062610Z-e90036",
+ "created_utc": "2026-12-11 06:26:10",
+ "test_photos": {
+  "thyrocare_0_1374.jpg": "953524cb5cbb61882cdc6ccf37e78423a027d81f2e012d1f5d9840544222fda1",
+  "thyrocare_0_2505.jpg": "4e9bca9d25fc9b07563336fda5392eb5a24a07aacaf45057d46c7b509a71d80e",
+  "thyrocare_0_2649.jpg": "4791ad419d9d2b743ed62d311b40c40b02fe3b45ec54eba5d2e4ba9d66922595",
+  "thyrocare_0_2987.jpg": "c00c18a0df2627954b7b4039a107b7bdfe7f9fdcccdbe36b99ea6293bfcdea8f",
+  "thyrocare_0_3333.jpg": "d2cb213298faa54728c64ee86541c00bb44a59c5a2e9a5d3a8e4f1b41feeae96",
+  "thyrocare_0_3753.jpg": "8b99352cf1b236a106960eb3c199ce088910a4d99a5a66c446acefe473c5b4de",
+  "thyrocare_0_3813.jpg": "c6c786b8e34d7a1d9b637e84508835355d01a90409122deaefa0d8fde783c83a",
+  "thyrocare_0_4385.jpg": "21c363de9b4391445ab5896c35cdbb982b4837adb40a559b0b3064e9a519ff5b",
+  "thyrocare_0_4498.jpg": "7d63c627810afc1326648af0bd4867ceff5563910e1dcfc5f804cae4cfa38327",
+  "thyrocare_0_4557.jpg": "f954e0d83216b061c7bb1745ca3cbad0b32a9fe8303faf60bcfcec1381403107",
+  "thyrocare_0_5608.jpg": "ae09409046735a1aae1014ecdf6730782a2eff447dd253814237ce428377f27d",
+  "thyrocare_0_657.jpg": "35cfaa3a4b49334c52cb1de23c56f76f9898450291f0a93bcbd7d6f73f83368b",
+  "thyrocare_0_6716.jpg": "26792f68920c825315a4b94b32323c089eb2c4510e96566051c39274cd0ac686",
+  "thyrocare_0_7083.jpg": "74ce463e0509866367ef7d4842ad9d2ca5bab706aad1e530ba05e8fd3ddbb8db",
+  "thyrocare_0_7805.jpg": "a0473844c74058ecf52de3cb83024900c82b52cd1bbbf6d67a90387761ef18d9",
+  "thyrocare_0_9076.jpg": "7d756732afc31b00fe122918ccd39340806b456e151685eb08c6ecd3566c594c",
+  "thyrocare_0_9445.jpg": "cf3e6058991e9ee24d2e063f6f617cc1ada099c2a81e9e07231e1623f480bc34",
+  "thyrocare_0_9447.jpg": "e78f67665e8ed94750cfd6e70213673ffb25d08855e1f7078b24ec1c7e5797ad",
+  "thyrocare_0_9575.jpg": "6c6bf819167961a7119c159cb9e95e43a7305630f88e4fce8e71e226fc9eeee2",
+  "thyrocare_0_9833.jpg": "5319e4772ed4e54c334d731329034ffd095d98127bbca7da3c67ba1f22cb8dd9"
+ },
+ "test_photos_source": "data/splits/split_manifest.json (image_sha256), locked in data/splits/split_lock.json",
+ "repository_files": {
+  "data/splits/split_lock.json": "b47240bbd343f2e769ad819048262ada5cfc21a0ff6a42edc732d6dd3bf84b0e",
+  "data/splits/split_manifest.json": "9217a237e7520ed1b08563a820c03742b6597db6eb6cf9706bf9d2342a41d654",
+  "data/splits/splits.csv": "1a27b6ca562e0d07ec98461af89eddadda656701f51d0b596130b6a99d87a252",
+  "data/labels/annotations.csv": "df6b0e98184a69b802efae34c385b7402d419a20a7dd2885a92946ee95f9e48f",
+  "data/ground_truth/fields.csv": "cd2975bf36d0867bbeae45f2ed74282933b50f819af5f90ea8d2286eabbbfc73",
+  "data/ground_truth/report_tests.csv": "7620e36b94f01c2d7ba99d8d4fd9fdc363aa1d651eec823ff772729cab3e4ef8",
+  "model/detector.pt": "9464f5761f672e1e685c3e5c4064ece78e62d825cf7c90afb0fb0c3ff0d68720",
+  "model/detector_record.json": "e7a4eb5ca324c6cb21f6721b4399236fdbdd62f1cb6281a3070db9413d19ad68",
+  "results/ocr/ocr_settings.json": "e6fce617ee3f86f2c83e2557069d9b76939426da1835efb40903cf5bca294e8a",
+  "results/pipeline/pipeline_record.json": "f907183a4148ae06f47b77a6a165520d9cf15b2893c90ea3a802c638d201376f",
+  "src/pipeline.py": "0a0821839ed666b6df23506f918180a9bc00c25d8b97effe208ab93c6bf3b56d",
+  "src/ocr.py": "7b535c8e3cfbcf31617fe66a80921593bd1b80e26bf2b8d16770e964ede61bbe",
+  "src/detector.py": "6a785bab926308962d51e0c0005add880ba80e4cf8420d64e5d582a1daf96ee7",
+  "src/evaluation.py": "a0ea944ea8c4aef0b08aca3ce2236d1f3555d0d4ea1a089177bec7900d67a7bb",
+  "src/final_test.py": "f324feeac7e017c4aae5aadec0dde67a61d0683062c5be65826e34c73e311578",
+  "src/fingerprints.py": "3c2bdd8ec7c2d0db02ab0f3edd38b9a15fbbe410618427c75b2feb1c2195471a",
+  "src/utils.py": "37b6a4d2d5e6196a3fae6db5bf65e6dba8ece4820b4ffa2a35bf9d32f5d3498f",
+  "src/paths.py": "d13b1b34e5c6788762dd3df274d8accb61e1127c8b0627407efbc8b55aaed273",
+  "Custom_OCR.py": "850caed3fd0d49d85413296345b5f4b3824922734d10c1d8a94236992a744d77",
+  "requirements.txt": "3ff3034240b622d90275eb09f09c9fedd171abacf4ab39713a489424b9c7f1a1",
+  "notebooks/10_final_test.ipynb": "6077d5ef1d1c4a71ce1d558baba942dd20f27a72956dcad4ca06d0eefe27ee67"
+ },
+ "code_cells_fingerprint": "99a5039f9e0041017f3176bfaabbd901d4152e2f0175cad28487958acd3871fb",
+ "notebook_fingerprint_column": "holds code_cells_fingerprint (code cells only); the column name comes from 03_splits.ipynb",
+ "ocr_model_file": {
+  "path": "checkpoints/tessdata_best/eng.traineddata",
+  "sha256": "8280aed0782fe27257a68ea10fe7ef324ca0f8d85bd2fd145d1c2b560bcb66ba"
+ },
+ "test_labels_sha256": {
+  "fields": "bd8c24ea7be9d94cd87461f8de5a395c9e07e1fe6baf91c9c8ff93b689338f41",
+  "tests": "c047b2b6abf1d494759d73658bd9b534a64bb05293c30f0cbae30f608af0cd1d",
+  "detector_boxes": "bad267cca148c0cf1206d46fe6753d2262af399e89c9295c22bfc2e3879437e4"
+ },
+ "log_hash_groups": {
+  "inference_code_sha256": [
+   "src/pipeline.py",
+   "src/ocr.py",
+   "src/detector.py"
+  ],
+  "evaluation_code_sha256": [
+   "src/evaluation.py",
+   "src/final_test.py"
+  ]
+ },
+ "settings": {
+  "detector_run": "YOLO26n_main_s42",
+  "threshold": 0.7,
+  "imgsz": 1088,
+  "rect": false,
+  "detector_evaluation": {
+   "split": "val",
+   "batch": 8,
+   "conf": 0.001,
+   "iou": 0.7,
+   "imgsz": 1088
+  },
+  "ocr": {
+   "psm": "6",
+   "scale": 4,
+   "blur": false,
+   "threshold": "otsu",
+   "margin": 0,
+   "border": 10,
+   "model": "best",
+   "whitelist_classes": [
+    "value",
+    "unit"
+   ],
+   "rules": [
+    "letters_in_numbers",
+    "letters_in_age",
+    "litre"
+   ]
+  },
+  "confidence_cutoff": 73.0
+ },
+ "versions": {
+  "python": "3.13.18",
+  "tesseract": "5.3.4",
+  "pytesseract": "0.3.13",
+  "ultralytics": "8.4.215",
+  "torch": "2.14.1+cpu",
+  "opencv": "4.14.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+ },
+ "device": {
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "gpu": null,
+  "colab": true
+ }
+}

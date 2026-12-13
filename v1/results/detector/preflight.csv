@@ -1,0 +1,5 @@
+model,gpu,gpu_memory_gb,batch,imgsz,mosaic,cache,overrides,status,peak_memory_gb,second_epoch_seconds
+YOLO26n,Tesla T4,14.6,8,1088,0.0,False,"{""epochs"": 2, ""patience"": 2, ""close_mosaic"": 0}",ok,3.64,4.8
+YOLO26s,Tesla T4,14.6,8,1088,0.0,False,"{""epochs"": 2, ""patience"": 2, ""close_mosaic"": 0}",ok,6.58,5.5
+YOLO11n,Tesla T4,14.6,8,1088,0.0,False,"{""epochs"": 2, ""patience"": 2, ""close_mosaic"": 0}",ok,3.31,4.2
+YOLO11s,Tesla T4,14.6,8,1088,0.0,False,"{""epochs"": 2, ""patience"": 2, ""close_mosaic"": 0}",ok,5.51,5.2

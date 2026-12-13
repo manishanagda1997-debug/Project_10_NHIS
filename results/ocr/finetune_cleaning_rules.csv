@@ -1,0 +1,4 @@
+rule,classes,fields,changed,fixed,broken,kept,selection
+letters_in_numbers,"value, reference_range",264,0,0,0,False,fine-tuned
+letters_in_age,patient_info,45,0,0,0,False,fine-tuned
+litre,unit,179,0,0,0,False,fine-tuned
